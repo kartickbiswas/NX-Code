@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.nexbytex.nxcode.ui.settings.AppearanceSettingsFragment">
+
+    <include layout="@layout/include_screen_toolbar" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/settings_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/nx_spacing_md"
+            android:background="@drawable/bg_panel"
+            android:orientation="vertical"
+            android:padding="@dimen/nx_spacing_md">
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="@string/appearance_section_theme"
+                android:textAllCaps="true" />
+
+            <RadioGroup
+                android:id="@+id/appearance_theme_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/appearance_theme_system"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="@string/appearance_theme_system" />
+
+                <RadioButton
+                    android:id="@+id/appearance_theme_light"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/appearance_theme_light" />
+
+                <RadioButton
+                    android:id="@+id/appearance_theme_dark"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/appearance_theme_dark" />
+            </RadioGroup>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/appearance_section_accent"
+                android:textAllCaps="true" />
+
+            <RadioGroup
+                android:id="@+id/appearance_accent_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/appearance_accent_blue"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:drawableStart="@drawable/bg_accent_blue"
+                    android:drawablePadding="@dimen/nx_spacing_sm"
+                    android:drawableTint="@null"
+                    android:text="@string/appearance_accent_blue" />
+
+                <RadioButton
+                    android:id="@+id/appearance_accent_teal"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawableStart="@drawable/bg_accent_teal"
+                    android:drawablePadding="@dimen/nx_spacing_sm"
+                    android:drawableTint="@null"
+                    android:text="@string/appearance_accent_teal" />
+
+                <RadioButton
+                    android:id="@+id/appearance_accent_green"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawableStart="@drawable/bg_accent_green"
+                    android:drawablePadding="@dimen/nx_spacing_sm"
+                    android:drawableTint="@null"
+                    android:text="@string/appearance_accent_green" />
+
+                <RadioButton
+                    android:id="@+id/appearance_accent_indigo"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawableStart="@drawable/bg_accent_indigo"
+                    android:drawablePadding="@dimen/nx_spacing_sm"
+                    android:drawableTint="@null"
+                    android:text="@string/appearance_accent_indigo" />
+
+                <RadioButton
+                    android:id="@+id/appearance_accent_orange"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawableStart="@drawable/bg_accent_orange"
+                    android:drawablePadding="@dimen/nx_spacing_sm"
+                    android:drawableTint="@null"
+                    android:text="@string/appearance_accent_orange" />
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/appearance_accent_dynamic_note"
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/nx_spacing_md"
+                android:layout_marginTop="4dp"
+                android:text="@string/appearance_accent_dynamic_note"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/appearance_section_interface"
+                android:textAllCaps="true" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/appearance_dynamic_colors"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/appearance_dynamic_colors_sub"
+                app:rowTitle="@string/appearance_dynamic_colors"
+/>
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/appearance_reduce_motion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/appearance_reduce_motion_sub"
+                app:rowTitle="@string/appearance_reduce_motion"
+/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

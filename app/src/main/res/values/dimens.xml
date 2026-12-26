@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <dimen name="nx_spacing_xs">8dp</dimen>
+    <dimen name="nx_spacing_sm">12dp</dimen>
+    <dimen name="nx_spacing_md">16dp</dimen>
+    <dimen name="nx_spacing_lg">24dp</dimen>
+    <dimen name="nx_touch_target_min">48dp</dimen>
+    <dimen name="nx_terminal_text_size">13sp</dimen>
+    <dimen name="nx_corner_sm">12dp</dimen>
+    <dimen name="nx_corner_md">16dp</dimen>
+    <dimen name="nx_corner_lg">24dp</dimen>
+    <dimen name="nx_corner_card">20dp</dimen>
+    <dimen name="nx_border_width">1dp</dimen>
+    <dimen name="nx_row_min_height">72dp</dimen>
+    <dimen name="nx_row_icon_size">40dp</dimen>
+    <dimen name="nx_setup_icon_size">48dp</dimen>
+  <dimen name="nx_spacing_xxs">4dp</dimen>
+  <dimen name="nx_bottom_nav_shell_height">72dp</dimen>
+  <dimen name="nx_bottom_nav_icon">24dp</dimen>
+<dimen name="nx_create_button_width">60dp</dimen>
+<dimen name="nx_create_button_height">60dp</dimen>
+<dimen name="nx_create_button_radius">30dp</dimen>
+  <dimen name="nx_create_button_lift">-16dp</dimen>
+  <dimen name="nx_create_button_elevation">4dp</dimen>
+  <dimen name="nx_nav_notch_width">88dp</dimen>
+  <dimen name="nx_nav_notch_depth">30dp</dimen>
+  <dimen name="nx_nav_notch_top_gap">24dp</dimen>
+  <dimen name="nx_search_height">48dp</dimen>
+  <dimen name="nx_search_corner_radius">20dp</dimen>
+  <dimen name="ide_bottom_nav_height">64dp</dimen>
+  <dimen name="ide_tab_height">48dp</dimen>
+  <dimen name="ide_tab_name_max_width">140dp</dimen>
+  <dimen name="ide_tab_close_width">48dp</dimen>
+  <dimen name="ai_mode_height">56dp</dimen>
+  <dimen name="ai_mode_radius">12dp</dimen>
+  <dimen name="ai_picker_height">240dp</dimen>
+  <dimen name="ai_chip_max_width">180dp</dimen>
+  <dimen name="ai_chip_close_size">48dp</dimen>
+  <dimen name="ai_step_indicator_width">28dp</dimen>
+  <dimen name="settings_row_min_height">64dp</dimen>
+  <dimen name="settings_row_icon_size">24dp</dimen>
+  <dimen name="settings_row_padding_v">10dp</dimen>
+  <dimen name="settings_chevron_size">18dp</dimen>
+    <!-- The About brand plate reuses the splash artwork, so it keeps the same 775x623 ratio and
+         is fitted rather than cropped. -->
+    <dimen name="settings_about_logo_width">168dp</dimen>
+    <dimen name="settings_about_logo_height">135dp</dimen>
+    <dimen name="nx_editor_text_size">13sp</dimen>
+    <dimen name="nx_editor_gutter_padding">8dp</dimen>
+    <!-- Blank kept to the left of the digits. The gutter is a tap target, not decoration, so
+         this is the only slack in front of a line number; the old fixed 8dp on both sides plus a
+         width measured for "9999" left a strip of unused space in front of every number. -->
+    <dimen name="nx_editor_gutter_left_padding">4dp</dimen>
+    <!-- Floor for the strip so a one- or two-digit file still offers a comfortable tap. -->
+    <dimen name="nx_editor_gutter_min_width">32dp</dimen>
+    <dimen name="nx_glass_hairline">1dp</dimen>
+    <dimen name="nx_glass_rim_inset">22dp</dimen>
+    <dimen name="nx_glass_rim_inset_pill">14dp</dimen>
+    <dimen name="nx_glass_bloom_radius">180dp</dimen>
+    <dimen name="nx_shell_glow_radius">420dp</dimen>
+    <dimen name="nx_shell_pool_b_radius">380dp</dimen>
+    <dimen name="nx_shell_pool_c_radius">460dp</dimen>
+    <dimen name="nx_bar_elevation">6dp</dimen>
+    <!-- Content inset inside a parent glass surface. Anything tighter lets text sit on the
+         rounded border, because the corner radius carves the usable box in further than it
+         looks. -->
+    <dimen name="nx_padding_panel">16dp</dimen>
+    <dimen name="nx_gap_child">8dp</dimen>
+    <!-- The brand artwork is a cut-out on a transparent canvas, so there is no plate to crop:
+         the view box follows the artwork's own 775x623 ratio and fitCenter scales it uniformly.
+         Any other ratio would just add dead space around the mark. -->
+    <dimen name="nx_splash_logo_width">240dp</dimen>
+    <dimen name="nx_splash_logo_height">193dp</dimen>
+    <!-- Visible disc of the profile entry; the touch target around it stays 48dp. -->
+    <dimen name="nx_profile_avatar_size">40dp</dimen>
+    <!-- Bottom inset for the Home list. The action button now floats over the list instead of
+         sitting under it, so the last row has to be able to scroll clear of it: 56dp disc,
+         16dp margin on each of its two edges, plus a little slack so a row never touches it. -->
+    <dimen name="nx_home_fab_clearance">88dp</dimen>
+    <!-- A sheet is modal, so it has to sit above the floating action button it came from,
+         which carries the standard 6dp of a bar. -->
+    <dimen name="nx_sheet_elevation">12dp</dimen>
+</resources>

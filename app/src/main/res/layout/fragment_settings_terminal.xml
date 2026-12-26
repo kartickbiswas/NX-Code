@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.nexbytex.nxcode.ui.settings.TerminalSettingsFragment">
+
+    <include layout="@layout/include_screen_toolbar" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/settings_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/nx_spacing_md"
+            android:background="@drawable/bg_panel"
+            android:orientation="vertical"
+            android:padding="@dimen/nx_spacing_md">
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="@string/terminal_settings_section_shell"
+                android:textAllCaps="true" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/terminal_settings_shell"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/terminal_settings_shell_value"
+                app:rowTitle="@string/terminal_settings_shell_title" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/terminal_settings_section_appearance"
+                android:textAllCaps="true" />
+
+            <LinearLayout
+                android:id="@+id/terminal_settings_font_size_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/settings_row_min_height"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/TextAppearance.NXCode.SettingsTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/terminal_settings_font_size"
+                    android:textColor="?attr/colorOnSurface" />
+
+                <Button
+                    android:id="@+id/terminal_settings_font_minus"
+                    style="@style/Widget.NXCode.StepperButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/terminal_settings_cd_decrease"
+                    android:text="@string/settings_stepper_decrease" />
+
+                <TextView
+                    android:id="@+id/terminal_settings_font_value"
+                    style="@style/TextAppearance.NXCode.SettingsTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minWidth="@dimen/nx_touch_target_min"
+                    android:gravity="center"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    tools:text="13 sp" />
+
+                <Button
+                    android:id="@+id/terminal_settings_font_plus"
+                    style="@style/Widget.NXCode.StepperButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/terminal_settings_cd_increase"
+                    android:text="@string/settings_stepper_increase" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="4dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/terminal_settings_section_cursor"
+                android:textAllCaps="true" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="@string/terminal_settings_cursor_style" />
+
+            <RadioGroup
+                android:id="@+id/terminal_settings_cursor_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/terminal_settings_cursor_block"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="@string/terminal_settings_cursor_block" />
+
+                <RadioButton
+                    android:id="@+id/terminal_settings_cursor_underline"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/terminal_settings_cursor_underline" />
+
+                <RadioButton
+                    android:id="@+id/terminal_settings_cursor_bar"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/terminal_settings_cursor_bar" />
+            </RadioGroup>
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="@string/terminal_settings_cursor_note" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/terminal_settings_blink"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/terminal_settings_cursor_blink_sub"
+                app:rowTitle="@string/terminal_settings_cursor_blink" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/terminal_settings_section_session"
+                android:textAllCaps="true" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="@string/terminal_settings_scrollback" />
+
+            <RadioGroup
+                android:id="@+id/terminal_settings_scrollback_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/terminal_settings_scrollback_500"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/terminal_settings_scrollback_500" />
+
+                <RadioButton
+                    android:id="@+id/terminal_settings_scrollback_1000"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/terminal_settings_scrollback_1000" />
+
+                <RadioButton
+                    android:id="@+id/terminal_settings_scrollback_5000"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="@string/terminal_settings_scrollback_5000" />
+
+                <RadioButton
+                    android:id="@+id/terminal_settings_scrollback_10000"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/terminal_settings_scrollback_10000" />
+            </RadioGroup>
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:text="@string/terminal_settings_scrollback_note" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/terminal_settings_session_note" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

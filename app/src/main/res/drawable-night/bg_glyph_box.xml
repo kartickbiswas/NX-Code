@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Icon tile, dark theme. The day theme keeps the flat tone: on a white panel a lit tile has
+  nothing to be lit *by*. In the dark theme a flat translucent rectangle over a dark slab is
+  what makes a row read as a dead box with a neon glyph in it, so the tile becomes a chip of
+  light — the same lifted frost as a selected nav pill — and the glyph turns into ink that
+  sits down into it (see color-night/glyph_box_tint). Still a child: no stroke, no rim, no
+  bloom; the parent panel owns the glass.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:endColor="@color/nx_glyph_tile_bottom"
+        android:startColor="@color/nx_glyph_tile_top"
+        android:type="linear" />
+    <corners android:radius="@dimen/nx_corner_sm" />
+</shape>

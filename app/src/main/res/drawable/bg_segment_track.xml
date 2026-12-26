@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Recessed rail: also the background for single-line find/filter fields. A shade line on
+  the top edge and a light line on the bottom push the surface *into* the panel, which is
+  what makes the selected segment thumb read as raised out of it. There is deliberately no
+  stroke: a groove in the glass reads as an inset, but a stroked groove reads as a second
+  box, and these rails sit inside panels.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/nx_surface_container" />
+            <corners android:radius="@dimen/nx_corner_md" />
+        </shape>
+    </item>
+    <item
+        android:height="@dimen/nx_glass_hairline"
+        android:gravity="top"
+        android:left="@dimen/nx_glass_rim_inset_pill"
+        android:right="@dimen/nx_glass_rim_inset_pill">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:centerColor="@color/nx_recess_shade"
+                android:endColor="@android:color/transparent"
+                android:startColor="@android:color/transparent"
+                android:type="linear" />
+        </shape>
+    </item>
+    <item
+        android:height="@dimen/nx_glass_hairline"
+        android:gravity="bottom"
+        android:left="@dimen/nx_glass_rim_inset_pill"
+        android:right="@dimen/nx_glass_rim_inset_pill">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:centerColor="@color/nx_recess_light"
+                android:endColor="@android:color/transparent"
+                android:startColor="@android:color/transparent"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

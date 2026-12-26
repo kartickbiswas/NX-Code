@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Shape.NXCode.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerSize">@dimen/nx_corner_sm</item>
+    </style>
+
+    <style name="Shape.NXCode.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerSize">@dimen/nx_corner_md</item>
+    </style>
+
+    <style name="Shape.NXCode.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerSize">@dimen/nx_corner_lg</item>
+    </style>
+
+    <style name="Shape.NXCode.Button" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerSize">@dimen/nx_corner_md</item>
+    </style>
+
+    <style name="Shape.NXCode.Search" parent="">
+        <item name="cornerSize">@dimen/nx_search_corner_radius</item>
+    </style>
+</resources>

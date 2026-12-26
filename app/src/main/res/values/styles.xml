@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Widget.NXCode.Button" parent="Widget.Material3.Button">
+        <item name="shapeAppearance">@style/Shape.NXCode.Button</item>
+        <item name="android:minHeight">@dimen/nx_touch_target_min</item>
+        <item name="android:textAppearance">@style/TextAppearance.NXCode.ButtonLabel</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="backgroundTint">@color/nx_button_filled_bg</item>
+    </style>
+
+    <style name="Widget.NXCode.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="shapeAppearance">@style/Shape.NXCode.Button</item>
+        <item name="android:minHeight">@dimen/nx_touch_target_min</item>
+        <item name="android:textAppearance">@style/TextAppearance.NXCode.ButtonLabel</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="Widget.NXCode.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">@dimen/nx_touch_target_min</item>
+        <item name="android:textAppearance">@style/TextAppearance.NXCode.ButtonLabel</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <!-- The Home action button. Material's FAB style retints itself through a theme overlay
+         that maps colorPrimary onto colorPrimaryContainer, which in this app is the brightest
+         tone the accent has; dropping the overlay and pointing at the same filled-button
+         selector is what makes the disc follow the user's chosen accent at the same strength
+         as the rest of the primary actions, ink label and all. -->
+    <style name="Widget.NXCode.FloatingActionButton" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="materialThemeOverlay">@null</item>
+        <item name="backgroundTint">@color/nx_button_filled_bg</item>
+        <item name="tint">?attr/colorOnPrimary</item>
+    </style>
+
+    <style name="Widget.NXCode.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="shapeAppearance">@style/Shape.NXCode.Search</item>
+        <item name="boxBackgroundColor">@color/nx_glass_surface</item>
+        <item name="boxStrokeWidth">@dimen/nx_border_width</item>
+        <item name="android:minHeight">@dimen/nx_touch_target_min</item>
+    </style>
+
+    <style name="ThemeOverlay.NXCode.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="alertDialogStyle">@style/Widget.NXCode.Dialog</item>
+    </style>
+
+    <style name="Widget.NXCode.Dialog" parent="MaterialAlertDialog.Material3">
+        <item name="shapeAppearance">@style/Shape.NXCode.Large</item>
+        <item name="backgroundTint">@color/nx_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.NXCode.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.NXCode.BottomSheet</item>
+    </style>
+
+    <style name="Widget.NXCode.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="shapeAppearance">@style/Shape.NXCode.Large</item>
+        <item name="backgroundTint">@color/nx_surface</item>
+    </style>
+
+    <style name="Widget.NXCode.StoreChip" parent="android:Widget.TextView">
+        <item name="android:minHeight">@dimen/nx_touch_target_min</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/store_chip_text_tint</item>
+        <item name="android:background">@drawable/bg_store_chip</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Widget.NXCode.RadioButton" parent="Widget.Material3.CompoundButton.RadioButton">
+        <item name="android:minHeight">@dimen/nx_touch_target_min</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Widget.NXCode.Switch" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="trackTint">@color/nx_switch_track_tint</item>
+        <item name="thumbTint">@color/nx_switch_thumb_tint</item>
+    </style>
+
+    <style name="Widget.NXCode.StepperButton" parent="Widget.AppCompat.Button">
+        <item name="android:minWidth">@dimen/nx_touch_target_min</item>
+        <item name="android:minHeight">@dimen/nx_touch_target_min</item>
+        <item name="android:background">@drawable/bg_quiet_icon</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+
+    <style name="Widget.NXCode.Button.Uninstall" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">@dimen/nx_touch_target_min</item>
+        <item name="android:textAppearance">@style/TextAppearance.NXCode.ButtonLabel</item>
+        <item name="android:textColor">@color/nx_error</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+    <style name="Widget.NXCode.ExtraKey" parent="android:Widget.TextView">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/nx_touch_target_min</item>
+        <item name="android:minWidth">@dimen/nx_touch_target_min</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingStart">@dimen/nx_spacing_sm</item>
+        <item name="android:paddingEnd">@dimen/nx_spacing_sm</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/extra_key_text</item>
+        <item name="android:background">@drawable/bg_extra_key</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+</resources>

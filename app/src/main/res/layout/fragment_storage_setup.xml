@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context="com.nexbytex.nxcode.ui.setup.StorageSetupFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/nx_spacing_lg">
+
+        <ImageView
+            android:id="@+id/storage_icon"
+            android:layout_width="@dimen/nx_setup_icon_size"
+            android:layout_height="@dimen/nx_setup_icon_size"
+            android:background="@drawable/bg_glyph_box"
+            android:contentDescription="@string/storage_folder_label"
+            android:padding="@dimen/nx_spacing_sm"
+            android:src="@drawable/ic_folder"
+            app:tint="@color/glyph_box_tint" />
+
+        <TextView
+            android:id="@+id/storage_title"
+            style="@style/TextAppearance.NXCode.Headline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_lg"
+            android:accessibilityHeading="true"
+            android:text="@string/storage_title" />
+
+        <TextView
+            android:id="@+id/storage_description"
+            style="@style/TextAppearance.NXCode.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_xs"
+            android:text="@string/storage_description"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+
+        <LinearLayout
+            android:id="@+id/storage_folder_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_lg"
+            android:background="@drawable/bg_panel"
+            android:orientation="vertical"
+            android:padding="@dimen/nx_spacing_md">
+
+            <TextView
+                android:id="@+id/storage_folder_label"
+                style="@style/TextAppearance.NXCode.Label"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/storage_folder_label"
+                android:textColor="?attr/colorPrimary" />
+
+            <TextView
+                android:id="@+id/storage_folder_name"
+                style="@style/TextAppearance.NXCode.Code"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_xs"
+                android:text="@string/storage_folder_name"
+                android:textColor="?attr/colorOnSurface" />
+
+            <TextView
+                android:id="@+id/storage_folder_caption"
+                style="@style/TextAppearance.NXCode.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_xs"
+                android:text="@string/storage_folder_steps"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/storage_choose_folder"
+            style="@style/Widget.NXCode.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_lg"
+            android:minHeight="@dimen/nx_touch_target_min"
+            android:text="@string/storage_choose_folder" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/storage_continue"
+            style="@style/Widget.NXCode.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_xs"
+            android:minHeight="@dimen/nx_touch_target_min"
+            android:text="@string/storage_continue" />
+
+        <TextView
+            android:id="@+id/storage_note"
+            style="@style/TextAppearance.NXCode.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_md"
+            android:text="@string/storage_note"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

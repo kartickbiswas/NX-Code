@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/nx_spacing_xs"
+    android:background="@drawable/bg_panel"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="@drawable/bg_ripple_card"
+    android:orientation="vertical"
+    android:padding="@dimen/nx_spacing_md">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/explore_card_title"
+            style="@style/TextAppearance.NXCode.RowTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="?attr/colorOnSurface"
+            tools:text="Website Starter" />
+
+        <TextView
+            android:id="@+id/explore_card_type"
+            style="@style/TextAppearance.NXCode.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_xs"
+            android:textAllCaps="true"
+            android:textColor="?attr/colorPrimary"
+            tools:text="APP TEMPLATE" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/explore_card_summary"
+        style="@style/TextAppearance.NXCode.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/nx_spacing_xs"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        tools:text="Create a website workspace with HTML, CSS, and JavaScript starter files." />
+
+    <TextView
+        android:id="@+id/explore_card_status"
+        style="@style/TextAppearance.NXCode.Label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/nx_spacing_xs"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        tools:text="Ready to create" />
+
+    <!-- Full-width nested action: a stroke here would echo the card border, so the card's
+         primary action uses the filled button instead. -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/explore_card_action"
+        style="@style/Widget.NXCode.Button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/nx_spacing_sm"
+        tools:text="New project" />
+</LinearLayout>

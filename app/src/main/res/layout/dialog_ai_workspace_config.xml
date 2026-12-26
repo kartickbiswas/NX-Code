@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clipToPadding="false"
+    android:paddingStart="@dimen/nx_spacing_lg"
+    android:paddingTop="@dimen/nx_spacing_sm"
+    android:paddingEnd="@dimen/nx_spacing_lg"
+    android:paddingBottom="@dimen/nx_spacing_md">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <com.nexbytex.nxcode.ui.settings.SettingsRowView
+            android:id="@+id/ai_config_provider"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:rowShowChevron="true"
+            app:rowSubtitle="@string/ai_active_config_empty"
+            app:rowTitle="@string/ai_config_provider" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/nx_glass_border" />
+
+        <com.nexbytex.nxcode.ui.settings.SettingsRowView
+            android:id="@+id/ai_config_model"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:rowShowChevron="true"
+            app:rowSubtitle="@string/ai_config_model_unavailable"
+            app:rowTitle="@string/ai_config_model" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/nx_glass_border" />
+
+        <com.nexbytex.nxcode.ui.settings.SettingsRowView
+            android:id="@+id/ai_config_performance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:rowShowChevron="true"
+            app:rowSubtitle="@string/ai_config_performance_unavailable"
+            app:rowTitle="@string/ai_config_performance" />
+
+        <TextView
+            android:id="@+id/ai_config_note"
+            style="@style/TextAppearance.NXCode.SettingsSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_sm"
+            android:lineSpacingExtra="2dp"
+            android:text="@string/ai_config_note"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+    </LinearLayout>
+</ScrollView>

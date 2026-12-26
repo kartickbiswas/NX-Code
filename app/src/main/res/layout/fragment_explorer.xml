@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app_shell"
+    android:orientation="vertical"
+    tools:context="com.nexbytex.nxcode.ui.explorer.ExplorerFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/nx_spacing_xs"
+        android:layout_marginTop="@dimen/nx_spacing_xxs"
+        android:layout_marginEnd="@dimen/nx_spacing_xs"
+        android:background="@drawable/bg_panel"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/nx_spacing_sm"
+        android:paddingTop="@dimen/nx_spacing_xxs"
+        android:paddingBottom="@dimen/nx_spacing_xxs"
+        android:paddingEnd="@dimen/nx_spacing_xs">
+
+        <TextView
+            android:id="@+id/files_section_label"
+            style="@style/TextAppearance.NXCode.Label"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/ide_files_label"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+
+        <TextView
+            android:id="@+id/files_path"
+            style="@style/TextAppearance.NXCode.Caption"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="end"
+            android:layout_marginEnd="@dimen/nx_spacing_sm"
+            android:ellipsize="middle"
+            android:singleLine="true"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:visibility="gone"
+            tools:text="src/main"
+            tools:visibility="visible" />
+
+        <ImageButton
+            android:id="@+id/files_up"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_quiet_icon"
+            android:contentDescription="@string/explorer_up_cd"
+            android:padding="@dimen/nx_spacing_sm"
+            android:scaleType="center"
+            android:src="@drawable/ic_arrow_back"
+            android:visibility="gone"
+            app:tint="?attr/colorOnSurfaceVariant"
+            tools:visibility="visible" />
+
+        <ImageButton
+            android:id="@+id/files_add"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_quiet_icon"
+            android:contentDescription="@string/files_add_cd"
+            android:padding="@dimen/nx_spacing_sm"
+            android:scaleType="center"
+            android:src="@drawable/ic_add"
+            app:tint="?attr/colorPrimary" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/nx_spacing_xs"
+        android:background="@color/nx_glass_border" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/files_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingStart="@dimen/nx_spacing_xxs"
+            android:paddingEnd="@dimen/nx_spacing_xxs"
+            android:paddingTop="@dimen/nx_spacing_xxs"
+            android:paddingBottom="@dimen/nx_spacing_xs"
+            tools:listitem="@layout/item_explorer_file" />
+
+        <LinearLayout
+            android:id="@+id/files_loading_block"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/nx_spacing_lg"
+            android:visibility="gone">
+
+            <ProgressBar
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:indeterminate="true" />
+
+            <TextView
+                android:id="@+id/files_loading"
+                style="@style/TextAppearance.NXCode.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_sm"
+                android:text="@string/files_loading"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/files_error_block"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/nx_spacing_lg"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/files_error_title"
+                style="@style/TextAppearance.NXCode.RowTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/files_error_title" />
+
+            <TextView
+                android:id="@+id/files_error_state"
+                style="@style/TextAppearance.NXCode.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_xxs"
+                android:gravity="center"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                tools:text="@string/explorer_error_unreadable" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/files_empty_block"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/nx_spacing_lg">
+
+            <TextView
+                android:id="@+id/files_empty_title"
+                style="@style/TextAppearance.NXCode.RowTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/files_empty_title" />
+
+            <TextView
+                android:id="@+id/files_empty_state"
+                style="@style/TextAppearance.NXCode.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_xxs"
+                android:text="@string/files_empty_state"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+
+            <TextView
+                android:id="@+id/files_empty_hint"
+                style="@style/TextAppearance.NXCode.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_xxs"
+                android:gravity="center"
+                android:text="@string/files_empty_hint"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

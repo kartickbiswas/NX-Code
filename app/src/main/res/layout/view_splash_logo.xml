@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/splash_overlay"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nx_splash_background"
+    android:clickable="false"
+    android:focusable="false"
+    tools:ignore="Overdraw">
+
+    <!-- The approved brand artwork already carries the "NX Code" wordmark and the
+         BUILD · CODE · CREATE tagline, so it replaces the text-only placeholder rather than
+         sitting next to a second copy of the name. The name stays on the screen and in the
+         accessibility tree through contentDescription.
+         BrandedSplash fades R.id.splash_logo in and out, so the id has to stay on the visual.
+         The artwork is a cut-out on a transparent canvas and the overlay paints the theme's own
+         background behind it, so there is no plate to clip and nothing may be cropped: fitCenter
+         scales the mark uniformly inside the view box. -->
+    <ImageView
+        android:id="@+id/splash_logo"
+        android:layout_width="@dimen/nx_splash_logo_width"
+        android:layout_height="@dimen/nx_splash_logo_height"
+        android:layout_gravity="center"
+        android:contentDescription="@string/app_name"
+        android:scaleType="fitCenter"
+        android:src="@drawable/nx_splash_logo" />
+
+</FrameLayout>

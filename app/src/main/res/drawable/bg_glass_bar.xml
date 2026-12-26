@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Floating dock for the bottom navigation bars. Same glass language as bg_panel but a
+  wider radius and a stronger single rim, so the bar reads as the slab the tabs sit inside
+  rather than another content card. It is the one element that always floats over scrolling
+  content, so it keeps the most light of any surface in the app.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="@color/nx_bar_glass_bottom"
+                android:startColor="@color/nx_bar_glass_top"
+                android:type="linear" />
+            <stroke
+                android:width="@dimen/nx_border_width"
+                android:color="@color/nx_glass_edge" />
+            <corners android:radius="@dimen/nx_corner_lg" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:centerColor="@android:color/transparent"
+                android:centerY="0.3"
+                android:endColor="@android:color/transparent"
+                android:startColor="@color/nx_glass_inner_light"
+                android:type="linear" />
+            <corners android:radius="@dimen/nx_corner_lg" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.5"
+                android:centerY="0"
+                android:endColor="@android:color/transparent"
+                android:gradientRadius="@dimen/nx_glass_bloom_radius"
+                android:startColor="@color/nx_glass_bloom"
+                android:type="radial" />
+            <corners android:radius="@dimen/nx_corner_lg" />
+        </shape>
+    </item>
+    <item
+        android:height="@dimen/nx_glass_hairline"
+        android:gravity="top"
+        android:left="@dimen/nx_glass_rim_inset"
+        android:right="@dimen/nx_glass_rim_inset">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:centerColor="@color/nx_glass_rim"
+                android:endColor="@android:color/transparent"
+                android:startColor="@android:color/transparent"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

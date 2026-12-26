@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:id="@+id/home_overview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/nx_spacing_lg"
+        android:background="@drawable/bg_panel"
+        android:orientation="vertical"
+        android:padding="@dimen/nx_spacing_md"
+        android:visibility="gone"
+        tools:visibility="visible">
+
+        <TextView
+            style="@style/TextAppearance.NXCode.Label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/home_continue_label"
+            android:textColor="?attr/colorPrimary" />
+
+        <TextView
+            android:id="@+id/home_continue_name"
+            style="@style/TextAppearance.NXCode.Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_xs"
+            android:ellipsize="end"
+            android:maxLines="2"
+            tools:text="My Website" />
+
+        <TextView
+            android:id="@+id/home_continue_detail"
+            style="@style/TextAppearance.NXCode.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_xxs"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            tools:text="#001 · Opened 12 min ago" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/home_continue_action"
+            style="@style/Widget.NXCode.Button.Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_xs"
+            android:text="@string/home_continue_action"
+            app:icon="@drawable/ic_chevron_right"
+            app:iconGravity="textEnd" />
+    </LinearLayout>
+</FrameLayout>

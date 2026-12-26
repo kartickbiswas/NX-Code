@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.nexbytex.nxcode.ui.settings.AiAssistantSettingsFragment">
+
+    <include layout="@layout/include_screen_toolbar" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/settings_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/nx_spacing_md"
+            android:background="@drawable/bg_panel"
+            android:orientation="vertical"
+            android:padding="@dimen/nx_spacing_md">
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="@string/ai_settings_section_general"
+                android:textAllCaps="true" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/ai_settings_enable"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/ai_settings_enable_sub"
+                app:rowTitle="@string/ai_settings_enable" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/ai_settings_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/ai_settings_status_off"
+                app:rowTitle="@string/ai_settings_status_title" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/ai_settings_default_mode" />
+
+            <RadioGroup
+                android:id="@+id/ai_settings_mode_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/ai_settings_mode_chat"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ai_mode_chat" />
+
+                <RadioButton
+                    android:id="@+id/ai_settings_mode_agent"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/ai_mode_agent" />
+            </RadioGroup>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/ai_settings_section_provider"
+                android:textAllCaps="true" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/ai_settings_provider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowShowChevron="true"
+                app:rowSubtitle="@string/ai_settings_provider_none"
+                app:rowTitle="@string/ai_settings_provider" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/ai_settings_api_key"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                app:rowShowChevron="true"
+                app:rowSubtitle="@string/ai_settings_api_key_missing"
+                app:rowTitle="@string/ai_settings_api_key" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/ai_settings_model"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowShowChevron="true"
+                app:rowSubtitle="@string/ai_settings_model_no_provider"
+                app:rowTitle="@string/ai_settings_model" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/ai_settings_refresh_models"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                app:rowShowChevron="true"
+                app:rowSubtitle="@string/ai_settings_refresh_models_sub"
+                app:rowTitle="@string/ai_settings_refresh_models" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/ai_settings_performance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/ai_settings_performance_unsupported"
+                app:rowTitle="@string/ai_settings_performance" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/ai_settings_import_model"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowShowChevron="true"
+                app:rowSubtitle="@string/ai_settings_import_model_hint"
+                app:rowTitle="@string/ai_settings_import_model" />
+
+            <TextView
+                android:id="@+id/ai_settings_cloud_note"
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_xs"
+                android:text="@string/ai_settings_cloud_note"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/ai_settings_section_context"
+                android:textAllCaps="true" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/ai_settings_project_context"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/ai_settings_project_context_sub"
+                app:rowTitle="@string/ai_settings_project_context" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/ai_settings_include_open_file"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/ai_settings_include_open_file_sub"
+                app:rowTitle="@string/ai_settings_include_open_file" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/ai_settings_include_project_files"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/ai_settings_include_project_files_sub"
+                app:rowTitle="@string/ai_settings_include_project_files" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/ai_settings_section_permissions"
+                android:textAllCaps="true" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/ai_settings_permissions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowShowChevron="true"
+                app:rowSubtitle="@string/ai_settings_permissions_sub"
+                app:rowTitle="@string/ai_settings_permissions" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/ai_settings_require_confirmation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/ai_settings_require_confirmation_sub"
+                app:rowTitle="@string/ai_settings_require_confirmation" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/ai_settings_note"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

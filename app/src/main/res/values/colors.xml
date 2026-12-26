@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- The canvas behind everything that is not the shell. It cannot go much deeper than this:
+         success green #137A4B is the lightest label colour in the system, and at 4.5:1 it needs
+         any surface it lands on to stay at or above luminance 0.8302, which is about #E4EDF7.
+         That single number is the ceiling on how dark a light-mode slab may get. -->
+    <color name="nx_background">#E9F0F8</color>
+    <color name="nx_splash_background">#E9F0F8</color>
+    <color name="nx_surface">#FAFCFF</color>
+    <color name="terminal_palette_foreground">#1B1E23</color>
+    <color name="terminal_palette_background">#FFFFFF</color>
+    <color name="terminal_palette_cursor">#1B1E23</color>
+    <color name="nx_surface_container">#E3EDF7</color>
+    <color name="nx_glass_surface">#EBFFFFFF</color>
+    <color name="nx_glass_border">#52728AA3</color>
+    <!-- The slab's own outline. Kept separate from nx_glass_border, which also paints the
+         hairline dividers between panels: the edge of a glass slab and a divider between two
+         pieces of content are different things and the night theme needs them far apart.
+         At 32% the day stroke drew a box around every card, because a line that bright all the
+         way round is what an outlined rectangle looks like. The day edge still has to be a
+         little stronger than the night one: at night the lit rim and the dark base define the
+         slab without help, while in the day a white card on a pale page has no glow to fall
+         back on, so the outline is the only thing separating it from the backdrop at the top
+         of the screen. -->
+    <color name="nx_glass_edge">#33728AA3</color>
+    <!-- Layered glass: light enters the top face and the panel darkens toward its
+         base, so a panel reads as a slab with thickness rather than a flat fill.
+         The day swing is far shorter than the night one, and for two reasons. The label
+         floor above caps how dark a base may get, and — the reason the first day pass
+         looked wrong on the tablet — a card is only ~70dp tall, so a long ramp spends its
+         whole travel inside one row and its lower half drains to grey. A slab that fades
+         into dirt at its base is not glass, it is a dirty card. So the face is a cool
+         near-white that stays a near-white, and the depth is carried by what it sits on.
+         The tint matters as much as the brightness: at #F2FFFFFF over a pale page the fill
+         composited to #FEFEFF, pure white, which is paper. Cooling the face a step keeps
+         the shell's blue in it, which is what makes it read as glass and lets the bloom
+         have somewhere brighter to travel to. -->
+    <color name="nx_glass_surface_top">#F2F8FDFF</color>
+    <color name="nx_glass_surface_bottom">#E6EEF6FB</color>
+    <color name="nx_glass_rim">#FFFFFFFF</color>
+    <!-- Light spilling into the top face of the slab and dying within its upper third.
+         The day theme used to leave this transparent on the theory that the fill already
+         carries the highlight. It does not: on a tall panel the ramp alone leaves everything
+         below the first row on the same tone, and the slab reads flat. -->
+    <color name="nx_glass_inner_light">#26FFFFFF</color>
+    <!-- The 1dp line along the base of a slab. At night it is the slab's thickness. In the
+         day it is a dark hairline under a white card, which the eye reads as a smudge, so it
+         drops to a quarter of the night strength and the shadow under the card does the work. -->
+    <color name="nx_glass_shade">#2614263C</color>
+    <!-- The off-screen light source. Steel-blue at 18% painted a visible grey smear into the
+         top-right of every card, because on a near-white face a coloured bloom is a stain;
+         light on a bright surface has to be brighter than the surface, not bluer than it. -->
+    <color name="nx_glass_bloom">#1A5E86B8</color>
+    <color name="nx_bar_glass_top">#F2F7FDFF</color>
+    <color name="nx_bar_glass_bottom">#E6EEF6FB</color>
+    <color name="nx_recess_shade">#1F14263C</color>
+    <color name="nx_recess_light">#8CFFFFFF</color>
+    <color name="nx_key_top">#FDFEFF</color>
+    <color name="nx_key_bottom">#DCE7F2</color>
+    <color name="nx_key_edge">#2E14263C</color>
+    <color name="nx_sheen_strong">#30FFFFFF</color>
+    <color name="nx_sheen_soft">#1AFFFFFF</color>
+    <!-- The page the slabs float on. This is where the light theme was failing, twice over.
+         A ramp from #F6FAFF to #DFE9F3 is four units of travel, so a white slab had nothing to
+         read against. Deepening only the base fixed the bottom half of the screen and left the
+         top worse: at #EAF2FB the page behind the search field and the first card was the same
+         brightness as the card, and a slab that matches its backdrop is invisible. The whole
+         ramp now starts a full step down, because in the day the only cue a white card has is
+         the colour of the page around it. -->
+    <color name="nx_shell_top">#DCE7F3</color>
+    <color name="nx_shell_bottom">#B4C8DF</color>
+    <color name="nx_shell_glow">#B3FFFFFF</color>
+    <!-- Second and third light pools in the shell. Glass needs something to sit against, and
+         a single top glow leaves most of the screen flat. The day theme used to switch both off
+         on the theory that a bright page is already lit everywhere; it is the colour *travel*
+         they add, not the brightness — a slab needs to pick up a cool cast at one corner and a
+         warm-neutral one at another, or it reads as one grey material everywhere. Pushed to 20%
+         now that the ramp itself is deeper, so the pools still read as pools and not as bands. -->
+    <color name="nx_shell_pool_b">#330E7C86</color>
+    <color name="nx_shell_pool_c">#334B5BC6</color>
+    <!-- Nesting hierarchy: only a parent surface carries gradient + border + rim. Elements
+         sitting inside one read as a flat tone, never as a second glass slab. -->
+    <color name="nx_child_fill">#1414263C</color>
+    <color name="nx_child_fill_active">#2414263C</color>
+    <!-- Selected-control chip and icon tile. The light theme paints both with the accent or a
+         quiet wash in the day drawable, so these only carry values in values-night; the day
+         numbers mirror the child tone so an accidental reference cannot shout. -->
+    <color name="nx_chip_glass_top">#2414263C</color>
+    <color name="nx_chip_glass_bottom">#1414263C</color>
+    <color name="nx_glyph_tile_top">#2414263C</color>
+    <color name="nx_glyph_tile_bottom">#1414263C</color>
+    <color name="nx_on_surface">#14263C</color>
+    <color name="nx_on_surface_secondary">#50657B</color>
+    <color name="nx_outline">#74869A</color>
+    <color name="nx_switch_track_off">#BFC7D5</color>
+    <color name="nx_accent">#1867E0</color>
+    <color name="nx_accent_blue">#1867E0</color>
+    <color name="nx_accent_teal">#0E7C86</color>
+    <color name="nx_accent_green">#167A4B</color>
+    <color name="nx_accent_indigo">#4B5BC6</color>
+    <color name="nx_accent_orange">#B45309</color>
+    <color name="nx_on_accent">#FFFFFF</color>
+    <color name="nx_error">#BF2940</color>
+    <color name="nx_on_error">#FFFFFF</color>
+    <color name="nx_success">#137A4B</color>
+    <color name="nx_warning">#886000</color>
+    <color name="editor_palette_background">#FFFFFF</color>
+    <color name="editor_palette_foreground">#14263C</color>
+    <color name="editor_palette_line_number">#637489</color>
+    <color name="editor_palette_keyword">#8250DF</color>
+    <color name="editor_palette_string">#0A7C42</color>
+    <color name="editor_palette_comment">#637489</color>
+    <color name="editor_palette_number">#B45309</color>
+    <color name="editor_palette_tag">#1867E0</color>
+    <color name="editor_palette_type">#0B69A3</color>
+    <color name="editor_find_match_background">#33F2B238</color>
+    <color name="editor_find_active_background">#80F2B238</color>
+    <!-- Translucent accent blue so selected text stays readable over the palette. -->
+    <color name="editor_selection_highlight">#401867E0</color>
+    <!-- Optional overlays: the current-line band and the whitespace marks. Both are
+         derived from the editor palette so they read as "behind the text" in either
+         theme instead of as new accent colors. -->
+    <color name="editor_current_line">#141B1E23</color>
+    <color name="editor_whitespace_mark">#8C9AA3B0</color>
+    <!-- Dim behind an opened bottom sheet, at Material's standard modal strength. -->
+    <color name="nx_scrim">#52000000</color>
+</resources>

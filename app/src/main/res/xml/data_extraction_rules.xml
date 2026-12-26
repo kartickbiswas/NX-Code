@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Android auto-backup and device-transfer policy for API 31+.
+   Mirrors backup_rules.xml (API 26-30); keep both files in sync.
+
+   Only settings files are transferred. The workspace database and private file
+   storage (editor drafts/sessions, models, plugins, terminal state) are excluded
+   by omission. Secrets and install-specific approvals are excluded explicitly.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="sharedpref" path="." />
+
+        <exclude domain="sharedpref" path="nx_ai_credentials.xml" />
+        <exclude domain="sharedpref" path="nx_ai_permissions.xml" />
+        <exclude domain="sharedpref" path="nx_local_model_prefs.xml" />
+        <exclude domain="sharedpref" path="nx_plugin_prefs.xml" />
+    </cloud-backup>
+
+    <device-transfer>
+        <include domain="sharedpref" path="." />
+
+        <exclude domain="sharedpref" path="nx_ai_credentials.xml" />
+        <exclude domain="sharedpref" path="nx_ai_permissions.xml" />
+        <exclude domain="sharedpref" path="nx_local_model_prefs.xml" />
+        <exclude domain="sharedpref" path="nx_plugin_prefs.xml" />
+    </device-transfer>
+</data-extraction-rules>

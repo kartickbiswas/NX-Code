@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_project_settings"
+        android:title="@string/screen_project_settings" />
+
+    <item
+        android:id="@+id/menu_project_details"
+        android:title="@string/menu_project_details" />
+
+    <item
+        android:id="@+id/menu_locate_folder"
+        android:title="@string/menu_locate_folder" />
+
+    <item
+        android:id="@+id/menu_repair_metadata"
+        android:title="@string/menu_repair_metadata" />
+
+    <item
+        android:id="@+id/menu_refresh"
+        android:title="@string/menu_refresh" />
+
+    <item
+        android:id="@+id/menu_remove_record"
+        android:title="@string/menu_remove_record" />
+</menu>

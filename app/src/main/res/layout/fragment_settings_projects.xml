@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.nexbytex.nxcode.ui.settings.ProjectsSettingsFragment">
+
+    <include layout="@layout/include_screen_toolbar" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/settings_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/nx_spacing_md"
+            android:background="@drawable/bg_panel"
+            android:orientation="vertical"
+            android:padding="@dimen/nx_spacing_md">
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="@string/projects_section_restoration"
+                android:textAllCaps="true" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/projects_remember_last"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/projects_remember_last_sub"
+                app:rowTitle="@string/projects_remember_last" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/projects_restore_files"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/projects_restore_files_sub"
+                app:rowTitle="@string/projects_restore_files" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/projects_show_missing"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/projects_show_missing_sub"
+                app:rowTitle="@string/projects_show_missing" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/projects_validate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/workspace_validate_sub"
+                app:rowTitle="@string/workspace_validate" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/projects_section_list"
+                android:textAllCaps="true" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="@string/projects_sort_by" />
+
+            <RadioGroup
+                android:id="@+id/projects_sort_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/projects_sort_last_opened"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/projects_sort_last_opened" />
+
+                <RadioButton
+                    android:id="@+id/projects_sort_recent_modified"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/home_sort_recent_modified" />
+
+                <RadioButton
+                    android:id="@+id/projects_sort_name"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/home_sort_name" />
+
+                <RadioButton
+                    android:id="@+id/projects_sort_created"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/home_sort_created" />
+
+                <RadioButton
+                    android:id="@+id/projects_sort_status"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/projects_sort_status" />
+            </RadioGroup>
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/workspace_note"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

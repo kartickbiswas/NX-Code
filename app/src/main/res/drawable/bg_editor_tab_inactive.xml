@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Unselected editor tab: deliberately surface-free. Inactive tabs stay quiet against the active
+  one through the dimmer label in editor_tab_text_tint; only press feedback distinguishes them.
+-->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="?attr/colorControlHighlight">
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/white" />
+            <corners android:radius="@dimen/nx_corner_sm" />
+        </shape>
+    </item>
+</ripple>

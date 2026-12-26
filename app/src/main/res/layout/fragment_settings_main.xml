@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.nexbytex.nxcode.ui.settings.GlobalSettingsFragment">
+
+    <include layout="@layout/include_screen_toolbar" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/settings_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/nx_spacing_md">
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/nx_spacing_xs"
+                android:accessibilityHeading="true"
+                android:text="@string/settings_section_general" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_panel"
+                android:orientation="vertical"
+                android:padding="@dimen/nx_padding_panel">
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/settings_row_appearance"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_palette"
+                    app:rowShowChevron="true"
+                    app:rowSubtitle="@string/settings_appearance_sub"
+                    app:rowTitle="@string/settings_appearance" />
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/settings_row_language"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_language"
+                    app:rowShowChevron="true"
+                    app:rowSubtitle="@string/settings_language_sub"
+                    app:rowTitle="@string/settings_language" />
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/settings_row_notifications"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_notifications"
+                    app:rowShowChevron="true"
+                    app:rowSubtitle="@string/settings_notifications_sub"
+                    app:rowTitle="@string/settings_notifications" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_lg"
+                android:layout_marginBottom="@dimen/nx_spacing_xs"
+                android:accessibilityHeading="true"
+                android:text="@string/settings_section_editor" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_panel"
+                android:orientation="vertical"
+                android:padding="@dimen/nx_padding_panel">
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/settings_row_editor"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_code"
+                    app:rowShowChevron="true"
+                    app:rowSubtitle="@string/settings_editor_sub"
+                    app:rowTitle="@string/settings_editor" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_lg"
+                android:layout_marginBottom="@dimen/nx_spacing_xs"
+                android:accessibilityHeading="true"
+                android:text="@string/settings_section_ai" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_panel"
+                android:orientation="vertical"
+                android:padding="@dimen/nx_padding_panel">
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/settings_row_ai_assistant"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_ai"
+                    app:rowShowChevron="true"
+                    app:rowSubtitle="@string/settings_ai_assistant_sub"
+                    app:rowTitle="@string/settings_ai_assistant" />
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/settings_row_ai_permissions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_shield"
+                    app:rowShowChevron="true"
+                    app:rowSubtitle="@string/settings_ai_permissions_sub"
+                    app:rowTitle="@string/settings_ai_permissions" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_lg"
+                android:layout_marginBottom="@dimen/nx_spacing_xs"
+                android:accessibilityHeading="true"
+                android:text="@string/settings_section_projects" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_panel"
+                android:orientation="vertical"
+                android:padding="@dimen/nx_padding_panel">
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/settings_row_projects"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_folder"
+                    app:rowShowChevron="true"
+                    app:rowSubtitle="@string/settings_projects_sub"
+                    app:rowTitle="@string/settings_projects" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_lg"
+                android:layout_marginBottom="@dimen/nx_spacing_xs"
+                android:accessibilityHeading="true"
+                android:text="@string/settings_section_storage" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_panel"
+                android:orientation="vertical"
+                android:padding="@dimen/nx_padding_panel">
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/settings_row_storage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_storage"
+                    app:rowShowChevron="true"
+                    app:rowSubtitle="@string/settings_storage_sub"
+                    app:rowTitle="@string/settings_storage" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_lg"
+                android:layout_marginBottom="@dimen/nx_spacing_xs"
+                android:accessibilityHeading="true"
+                android:text="@string/settings_section_plugins" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_panel"
+                android:orientation="vertical"
+                android:padding="@dimen/nx_padding_panel">
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/settings_row_plugins"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_extension"
+                    app:rowShowChevron="true"
+                    app:rowSubtitle="@string/settings_plugins_sub"
+                    app:rowTitle="@string/settings_plugins" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_lg"
+                android:layout_marginBottom="@dimen/nx_spacing_xs"
+                android:accessibilityHeading="true"
+                android:text="@string/settings_section_terminal" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_panel"
+                android:orientation="vertical"
+                android:padding="@dimen/nx_padding_panel">
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/settings_row_terminal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_terminal"
+                    app:rowShowChevron="true"
+                    app:rowSubtitle="@string/settings_terminal_sub"
+                    app:rowTitle="@string/settings_terminal" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_lg"
+                android:layout_marginBottom="@dimen/nx_spacing_xs"
+                android:accessibilityHeading="true"
+                android:text="@string/settings_section_about" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_panel"
+                android:orientation="vertical"
+                android:padding="@dimen/nx_padding_panel">
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/settings_row_about"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_info"
+                    app:rowShowChevron="true"
+                    app:rowSubtitle="@string/settings_about_sub"
+                    app:rowTitle="@string/settings_about" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

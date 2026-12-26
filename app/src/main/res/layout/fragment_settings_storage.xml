@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.nexbytex.nxcode.ui.settings.StorageSettingsFragment">
+
+    <include layout="@layout/include_screen_toolbar" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/settings_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/nx_spacing_md"
+            android:background="@drawable/bg_panel"
+            android:orientation="vertical"
+            android:padding="@dimen/nx_spacing_md">
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="@string/storage_section_overview"
+                android:textAllCaps="true" />
+
+            <TextView
+                android:id="@+id/storage_overview_value"
+                style="@style/TextAppearance.NXCode.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:gravity="center_vertical"
+                android:text="@string/storage_info_unavailable"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+
+            <TextView
+                android:id="@+id/storage_location_status"
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/storage_location_status_checking" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="4dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/storage_section_location"
+                android:textAllCaps="true" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/storage_change_location"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowShowChevron="true"
+                app:rowSubtitle="@string/storage_change_location_sub"
+                app:rowTitle="@string/storage_change_location" />
+
+            <TextView
+                android:id="@+id/storage_location_guidance"
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:visibility="gone"
+                tools:text="@string/storage_location_guidance_no_permission" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/storage_location_change_note"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/storage_section_backup"
+                android:textAllCaps="true" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/storage_backup_provider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowShowChevron="true"
+                app:rowSubtitle="@string/storage_backup_provider_value"
+                app:rowTitle="@string/storage_backup_provider" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/storage_backup_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/storage_backup_not_connected"
+                app:rowTitle="@string/storage_backup_status" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_xs"
+                android:orientation="vertical">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/storage_backup_now"
+                    style="@style/Widget.NXCode.Button"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/storage_backup_now" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/storage_restore_backup"
+                    style="@style/Widget.NXCode.Button.Outlined"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/nx_spacing_xs"
+                    android:text="@string/storage_restore_backup" />
+            </LinearLayout>
+
+            <ProgressBar
+                android:id="@+id/storage_backup_progress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:indeterminate="true"
+                android:visibility="gone" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/storage_backup_note"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  The only background a child element may use inside a parent glass surface: a flat tone,
+  no stroke, no gradient, no rim. The parent owns the glass; children own the press.
+-->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="?attr/colorControlHighlight">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/nx_child_fill" />
+            <corners android:radius="@dimen/nx_corner_sm" />
+        </shape>
+    </item>
+    <!-- Without an explicit mask the ripple is bounded by the content outline, which only
+         tracks the rounded corners on newer platforms; on others it squares off. -->
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/white" />
+            <corners android:radius="@dimen/nx_corner_sm" />
+        </shape>
+    </item>
+</ripple>

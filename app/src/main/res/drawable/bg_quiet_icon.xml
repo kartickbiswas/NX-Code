@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Press feedback for icon-only controls that already sit inside a chip or card: the ripple
+  stays clipped to a rounded square and adds no surface of its own.
+-->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="?attr/colorControlHighlight">
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/white" />
+            <corners android:radius="@dimen/nx_corner_sm" />
+        </shape>
+    </item>
+</ripple>

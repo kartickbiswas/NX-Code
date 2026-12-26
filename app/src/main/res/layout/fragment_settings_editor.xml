@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.nexbytex.nxcode.ui.settings.EditorSettingsFragment">
+
+    <include layout="@layout/include_screen_toolbar" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/settings_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/nx_spacing_md"
+            android:background="@drawable/bg_panel"
+            android:orientation="vertical"
+            android:padding="@dimen/nx_spacing_md">
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="@string/editor_section_editor"
+                android:textAllCaps="true" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/editor_word_wrap"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/editor_word_wrap_sub"
+                app:rowTitle="@string/editor_word_wrap" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/editor_line_numbers"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowChecked="true"
+                app:rowSubtitle="@string/editor_line_numbers_sub"
+                app:rowTitle="@string/editor_line_numbers" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/editor_syntax_highlight"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowChecked="true"
+                app:rowSubtitle="@string/editor_syntax_highlight_sub"
+                app:rowTitle="@string/editor_syntax_highlight" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/editor_section_display"
+                android:textAllCaps="true" />
+
+            <LinearLayout
+                android:id="@+id/editor_font_size_row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/settings_row_min_height"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/TextAppearance.NXCode.SettingsTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/editor_font_size"
+                    android:textColor="?attr/colorOnSurface" />
+
+                <Button
+                    android:id="@+id/editor_font_size_minus"
+                    style="@style/Widget.NXCode.StepperButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/editor_font_size_cd_decrease"
+                    android:text="@string/settings_stepper_decrease" />
+
+                <TextView
+                    android:id="@+id/editor_font_size_value"
+                    style="@style/TextAppearance.NXCode.SettingsTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minWidth="@dimen/nx_touch_target_min"
+                    android:gravity="center"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    tools:text="13 sp" />
+
+                <Button
+                    android:id="@+id/editor_font_size_plus"
+                    style="@style/Widget.NXCode.StepperButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="@string/editor_font_size_cd_increase"
+                    android:text="@string/settings_stepper_increase" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/editor_font_size_bounds"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/editor_indentation"
+                android:textAllCaps="true" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="@string/editor_tab_size" />
+
+            <RadioGroup
+                android:id="@+id/editor_tab_size_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/editor_tab_size_2"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/editor_tab_size_2" />
+
+                <RadioButton
+                    android:id="@+id/editor_tab_size_4"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/nx_spacing_md"
+                    android:checked="true"
+                    android:text="@string/editor_tab_size_4" />
+
+                <RadioButton
+                    android:id="@+id/editor_tab_size_8"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/nx_spacing_md"
+                    android:text="@string/editor_tab_size_8" />
+            </RadioGroup>
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/editor_indentation" />
+
+            <RadioGroup
+                android:id="@+id/editor_indentation_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/editor_indentation_spaces"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="@string/editor_indent_spaces" />
+
+                <RadioButton
+                    android:id="@+id/editor_indentation_tabs"
+                    style="@style/Widget.NXCode.RadioButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/editor_indent_tabs" />
+            </RadioGroup>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/editor_section_behavior"
+                android:textAllCaps="true" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/editor_auto_indent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/editor_auto_indent_sub"
+                app:rowTitle="@string/editor_auto_indent" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/editor_auto_close_brackets"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/editor_auto_close_brackets_sub"
+                app:rowTitle="@string/editor_auto_close_brackets" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/editor_auto_close_quotes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/editor_auto_close_quotes_sub"
+                app:rowTitle="@string/editor_auto_close_quotes" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/editor_highlight_current_line"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/editor_highlight_line_sub"
+                app:rowTitle="@string/editor_highlight_line" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsSwitchRowView
+                android:id="@+id/editor_show_whitespace"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowSubtitle="@string/editor_show_whitespace_sub"
+                app:rowTitle="@string/editor_show_whitespace" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

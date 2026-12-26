@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/home_no_match"
+    style="@style/TextAppearance.NXCode.Body"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/nx_spacing_sm"
+    android:background="@drawable/bg_panel"
+    android:padding="@dimen/nx_spacing_md"
+    android:text="@string/home_no_match"
+    android:textColor="?attr/colorOnSurfaceVariant" />

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Segment thumb. Sits inside bg_segment_track, which is a groove cut into the surface rather
+  than another box, so the thumb is a flat accent fill with sheen over it and no rim of its
+  own.
+-->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="?attr/colorControlHighlight">
+    <item>
+        <selector>
+            <item android:state_selected="true">
+                <layer-list>
+                    <item>
+                        <shape android:shape="rectangle">
+                            <solid android:color="?attr/colorPrimary" />
+                            <corners android:radius="@dimen/nx_corner_sm" />
+                        </shape>
+                    </item>
+                    <item>
+                        <shape android:shape="rectangle">
+                            <gradient
+                                android:angle="270"
+                                android:endColor="@android:color/transparent"
+                                android:startColor="@color/nx_sheen_strong"
+                                android:type="linear" />
+                            <corners android:radius="@dimen/nx_corner_sm" />
+                        </shape>
+                    </item>
+                </layer-list>
+            </item>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@android:color/transparent" />
+                    <corners android:radius="@dimen/nx_corner_sm" />
+                </shape>
+            </item>
+        </selector>
+    </item>
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/white" />
+            <corners android:radius="@dimen/nx_corner_sm" />
+        </shape>
+    </item>
+</ripple>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="nx_background">#081321</color>
+    <color name="nx_splash_background">#081321</color>
+    <color name="nx_surface">#132238</color>
+    <color name="nx_surface_container">#182A40</color>
+    <!-- The terminal paints its own surface, so its palette must carry night values
+         too; without these the terminal renders a light slab inside the dark IDE. -->
+    <color name="terminal_palette_foreground">#DCE9F5</color>
+    <color name="terminal_palette_background">#0A1826</color>
+    <color name="terminal_palette_cursor">#DCE9F5</color>
+    <color name="nx_glass_surface">#C7182A40</color>
+    <!-- Dividers between pieces of content stay legible; the outline of a glass slab does not.
+         A slab in the dark theme is defined by its top rim and its bottom edge, so the stroke
+         around it drops to a whisper — a uniform bright outline is what makes fake glass read
+         as an outlined box. -->
+    <color name="nx_glass_border">#527E9CB8</color>
+    <color name="nx_glass_edge">#1F7E9CB8</color>
+    <!-- Layered glass. The slab has to read as *lighter than what it covers*, so the fill is
+         a third of ice-blue at the top falling to a steel navy at the base: over the shell
+         (#0B1B2C) that composites to about #334E65 -> #1A2E42. The falloff is deliberately
+         compressed. A long ramp looked right on a short card and wrong on a full-height panel,
+         where the lower two thirds drained to near-black and each row sat on a different tone;
+         repeated down a list it read as banding. The lift is still unmistakable at the top. -->
+    <color name="nx_glass_surface_top">#4D8FC4E8</color>
+    <color name="nx_glass_surface_bottom">#3B4C6E8C</color>
+    <color name="nx_glass_rim">#80DCEFFF</color>
+    <!-- The spill of light into the upper face. Held back from 12% to 8% because on a tall
+         panel the two stops stacked — ramp plus spill — and the top band glowed while the
+         rest of the slab went flat. -->
+    <color name="nx_glass_inner_light">#14FFFFFF</color>
+    <color name="nx_glass_shade">#A6020810</color>
+    <color name="nx_glass_bloom">#2427BFFF</color>
+    <color name="nx_bar_glass_top">#59A9C8E4</color>
+    <color name="nx_bar_glass_bottom">#5914263C</color>
+    <color name="nx_recess_shade">#80020A14</color>
+    <color name="nx_recess_light">#1F7E9CB8</color>
+    <color name="nx_key_top">#24405E</color>
+    <color name="nx_key_bottom">#132338</color>
+    <color name="nx_key_edge">#B3050E18</color>
+    <color name="nx_sheen_strong">#22FFFFFF</color>
+    <color name="nx_sheen_soft">#11FFFFFF</color>
+    <color name="nx_shell_top">#0B1B2C</color>
+    <color name="nx_shell_bottom">#050B14</color>
+    <!-- Three light pools, not one. Glass only means anything where there is light to
+         refract, and a single glow in the top corner left most of the dark screen sitting
+         on flat navy — which is why every panel looked like an outlined box rather than a
+         slab. Blue above, teal mid-left, violet below: enough colour travel for a panel to
+         pick up a different cast depending on where it lands. -->
+    <color name="nx_shell_glow">#3327BFFF</color>
+    <color name="nx_shell_pool_b">#2E50D7DA</color>
+    <color name="nx_shell_pool_c">#33B2A0FF</color>
+    <!-- Nesting hierarchy: only a parent surface carries gradient + border + rim. Elements
+         sitting inside one read as a flat tone, never as a second glass slab. -->
+    <color name="nx_child_fill">#24A8CCE8</color>
+    <color name="nx_child_fill_active">#33A8CCE8</color>
+    <!-- A selected control in the dark theme is a chip of *light*, not a chip of accent. A
+         solid neon pill on a dark dock is the single thing that most breaks the glass illusion,
+         and the glyph on top of it is unreadable because the accent is already as bright as
+         white. So the chip is a lit slab the ink sits down into, and the accent goes back to
+         being the colour of the shell's light instead of the colour of every control. -->
+    <color name="nx_chip_glass_top">#8CD6EBFA</color>
+    <color name="nx_chip_glass_bottom">#66BDDCF2</color>
+    <color name="nx_glyph_tile_top">#73A8CCE8</color>
+    <color name="nx_glyph_tile_bottom">#66A8CCE8</color>
+    <color name="nx_on_surface">#F3F7FC</color>
+    <!-- Vibrant label, in Apple's sense: a translucent white that picks up whatever material
+         it lands on instead of a fixed grey. At 75% it holds 4.5:1 on the lightest part of a
+         glass panel and stays well above it on the shell. -->
+    <color name="nx_on_surface_secondary">#BFDCE8F5</color>
+    <color name="nx_outline">#617990</color>
+    <color name="nx_switch_track_off">#4F657C</color>
+    <color name="nx_accent">#27BFFF</color>
+    <color name="nx_accent_blue">#27BFFF</color>
+    <color name="nx_accent_teal">#50D7DA</color>
+    <color name="nx_accent_green">#36D6A0</color>
+    <color name="nx_accent_indigo">#B2A0FF</color>
+    <color name="nx_accent_orange">#FFC56E</color>
+    <color name="nx_on_accent">#081321</color>
+    <!-- Error text has to survive the lightest part of a glass panel, which in the dark theme
+         is now genuinely light. The saturated red that read well on flat navy falls to 3.0:1
+         there, so the night error is the lighter Material error tone instead. -->
+    <color name="nx_error">#FFB4AB</color>
+    <color name="nx_on_error">#081321</color>
+    <color name="nx_success">#36D6A0</color>
+    <color name="nx_warning">#FFC56E</color>
+    <color name="editor_palette_background">#0A1424</color>
+    <color name="editor_palette_foreground">#F3F7FC</color>
+    <color name="editor_palette_line_number">#8C9FB6</color>
+    <color name="editor_palette_keyword">#BEA5FF</color>
+    <color name="editor_palette_string">#7FD8B0</color>
+    <color name="editor_palette_comment">#8C9FB6</color>
+    <color name="editor_palette_number">#FFC56E</color>
+    <color name="editor_palette_tag">#52C9FF</color>
+    <color name="editor_palette_type">#68D6D5</color>
+    <color name="editor_find_match_background">#40FFC857</color>
+    <color name="editor_find_active_background">#99FFC857</color>
+    <!-- Translucent accent blue so selected text stays readable over the palette. -->
+    <color name="editor_selection_highlight">#4D4DA1FF</color>
+    <!-- Optional overlays: the current-line band and the whitespace marks. Both are
+         derived from the editor palette so they read as "behind the text" in either
+         theme instead of as new accent colors. -->
+    <color name="editor_current_line">#14E6EAF2</color>
+    <color name="editor_whitespace_mark">#8C6B7484</color>
+    <!-- A night sheet is lighter than everything behind it, so the dim can work harder:
+         pressing the list back is what makes the slab read as lifted off the shell. -->
+    <color name="nx_scrim">#99000000</color>
+</resources>

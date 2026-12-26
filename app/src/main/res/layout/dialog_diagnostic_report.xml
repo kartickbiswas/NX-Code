@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/nx_spacing_lg"
+    android:paddingTop="@dimen/nx_spacing_xs"
+    android:paddingEnd="@dimen/nx_spacing_lg"
+    android:scrollbars="vertical">
+
+    <!-- Monospace and selectable: the report is meant to be read here, copied and
+         pasted into an issue tracker without reformatting. -->
+    <TextView
+        android:id="@+id/diagnostic_report_body"
+        style="@style/TextAppearance.NXCode.Code"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:lineSpacingExtra="2dp"
+        android:textColor="?attr/colorOnSurface"
+        android:textIsSelectable="true" />
+</ScrollView>

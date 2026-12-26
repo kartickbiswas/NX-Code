@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Home heading row. The title and subtitle have to stay inside the RecyclerView's scroll
+  surface (HomeScrollTest pins that), so the top-bar actions live here rather than in a
+  separate toolbar.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:baselineAligned="false"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/home_title"
+            style="@style/TextAppearance.NXCode.Headline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityHeading="true"
+            android:text="@string/home_heading_title" />
+
+        <TextView
+            android:id="@+id/home_subtitle"
+            style="@style/TextAppearance.NXCode.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_xxs"
+            android:text="@string/home_heading_subtitle"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+    </LinearLayout>
+
+    <!-- No unread badge: NX Code posts system notifications but keeps no in-app inbox, so a
+         count would have nothing honest to report. -->
+    <ImageButton
+        android:id="@+id/home_notifications_action"
+        android:layout_width="@dimen/nx_touch_target_min"
+        android:layout_height="@dimen/nx_touch_target_min"
+        android:background="@drawable/bg_quiet_icon"
+        android:contentDescription="@string/cd_home_notifications"
+        android:scaleType="center"
+        android:src="@drawable/ic_notifications"
+        app:tint="?attr/colorOnSurfaceVariant" />
+
+    <ImageButton
+        android:id="@+id/home_profile_action"
+        android:layout_width="@dimen/nx_touch_target_min"
+        android:layout_height="@dimen/nx_touch_target_min"
+        android:layout_marginStart="@dimen/nx_spacing_xxs"
+        android:background="@drawable/bg_profile_avatar"
+        android:contentDescription="@string/cd_home_profile"
+        android:scaleType="center"
+        android:src="@drawable/ic_person"
+        app:tint="?attr/colorOnSurfaceVariant" />
+</LinearLayout>

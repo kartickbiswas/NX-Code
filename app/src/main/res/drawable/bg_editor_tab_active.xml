@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Active editor tab: the filename sits directly on the editor surface, so selection is carried
+  by a thin accent underline plus the brighter label in editor_tab_text_tint — no filled box and
+  no border, which would re-create the card the strip itself replaced. The underline is inset
+  past the tab's own padding so it reads as belonging to the name, not the close button.
+-->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="?attr/colorControlHighlight">
+    <item
+        android:gravity="bottom"
+        android:height="2dp"
+        android:left="@dimen/nx_spacing_sm"
+        android:right="@dimen/nx_spacing_xs">
+        <shape android:shape="rectangle">
+            <solid android:color="?attr/colorPrimary" />
+        </shape>
+    </item>
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/white" />
+            <corners android:radius="@dimen/nx_corner_sm" />
+        </shape>
+    </item>
+</ripple>

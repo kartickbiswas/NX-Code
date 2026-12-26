@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  The shared glass slab. Five layers, read top to bottom:
+  1. a vertical fill so light lands on the top face and the glass deepens toward the base,
+  2. light spilling into the upper third of that face and dying before the middle,
+  3. a soft bloom from the top-right, standing in for an off-screen light source,
+  4. a specular hairline on the upper edge,
+  5. a contact shade on the lower edge that reads as the slab's thickness.
+  The hairlines are inset past the corner radius so they never spill over the round.
+  The outline is deliberately faint: a glass slab in the dark theme is defined by the lit
+  edge along its top and the dark edge along its bottom, and a bright stroke all the way
+  round is what makes an outlined box look like an attempt at glass.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="@color/nx_glass_surface_bottom"
+                android:startColor="@color/nx_glass_surface_top"
+                android:type="linear" />
+            <stroke
+                android:width="@dimen/nx_border_width"
+                android:color="@color/nx_glass_edge" />
+            <corners android:radius="@dimen/nx_corner_card" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:centerColor="@android:color/transparent"
+                android:centerY="0.3"
+                android:endColor="@android:color/transparent"
+                android:startColor="@color/nx_glass_inner_light"
+                android:type="linear" />
+            <corners android:radius="@dimen/nx_corner_card" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.9"
+                android:centerY="0.04"
+                android:endColor="@android:color/transparent"
+                android:gradientRadius="@dimen/nx_glass_bloom_radius"
+                android:startColor="@color/nx_glass_bloom"
+                android:type="radial" />
+            <corners android:radius="@dimen/nx_corner_card" />
+        </shape>
+    </item>
+    <item
+        android:height="@dimen/nx_glass_hairline"
+        android:gravity="top"
+        android:left="@dimen/nx_glass_rim_inset"
+        android:right="@dimen/nx_glass_rim_inset">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:centerColor="@color/nx_glass_rim"
+                android:endColor="@android:color/transparent"
+                android:startColor="@android:color/transparent"
+                android:type="linear" />
+        </shape>
+    </item>
+    <item
+        android:height="@dimen/nx_glass_hairline"
+        android:gravity="bottom"
+        android:left="@dimen/nx_glass_rim_inset"
+        android:right="@dimen/nx_glass_rim_inset">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:centerColor="@color/nx_glass_shade"
+                android:endColor="@android:color/transparent"
+                android:startColor="@android:color/transparent"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

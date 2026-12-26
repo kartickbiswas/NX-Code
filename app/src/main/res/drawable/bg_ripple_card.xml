@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Press feedback for a tappable card. Applied as android:foreground over a bg_panel surface,
+  so the mask has to follow the card radius or the highlight squares off the rounded corners.
+-->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="?attr/colorControlHighlight">
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/white" />
+            <corners android:radius="@dimen/nx_corner_card" />
+        </shape>
+    </item>
+</ripple>

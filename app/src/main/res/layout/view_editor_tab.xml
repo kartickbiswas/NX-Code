@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/nx_touch_target_min"
+    android:layout_marginEnd="@dimen/nx_spacing_xxs"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/nx_spacing_sm"
+    android:paddingEnd="@dimen/nx_spacing_xxs">
+
+    <TextView
+        android:id="@+id/tab_name"
+        style="@style/TextAppearance.NXCode.Code"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/nx_spacing_xs"
+        android:paddingBottom="@dimen/nx_spacing_xs"
+        android:ellipsize="middle"
+        android:maxWidth="@dimen/ide_tab_name_max_width"
+        android:singleLine="true"
+        android:textColor="@color/editor_tab_text_tint"
+        tools:text="index.html" />
+
+    <ImageButton
+        android:id="@+id/tab_close"
+        android:layout_width="@dimen/nx_touch_target_min"
+        android:layout_height="@dimen/nx_touch_target_min"
+        android:background="@drawable/bg_quiet_icon"
+        android:contentDescription="@string/cd_editor_close_tab"
+        android:scaleType="center"
+        android:src="@drawable/ic_close"
+        app:tint="?attr/colorOnSurfaceVariant" />
+</LinearLayout>

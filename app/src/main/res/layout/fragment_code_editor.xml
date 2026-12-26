@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/editor_palette_background"
+    android:orientation="vertical"
+    tools:context="com.nexbytex.nxcode.ui.editor.CodeEditorFragment">
+
+    <!-- The tab row sits directly on the editor surface. A glass card here put a box inside a
+         box: the strip already ends in a full-width hairline, so that line is the separation.
+         No bottom padding, so the active tab's underline lands on the hairline. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/nx_spacing_xs"
+        android:paddingTop="@dimen/nx_spacing_xs"
+        android:paddingEnd="@dimen/nx_spacing_xs"
+        android:paddingBottom="0dp">
+
+        <HorizontalScrollView
+            android:id="@+id/editor_tab_strip"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fillViewport="false"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/editor_tab_container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingEnd="@dimen/nx_spacing_xxs" />
+        </HorizontalScrollView>
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="@color/nx_glass_border" />
+
+        <ImageButton
+            android:id="@+id/editor_undo"
+            android:layout_width="@dimen/nx_touch_target_min"
+            android:layout_height="@dimen/nx_touch_target_min"
+            android:background="@drawable/bg_quiet_icon"
+            android:contentDescription="@string/cd_editor_undo"
+            android:enabled="false"
+            android:scaleType="center"
+            android:src="@drawable/ic_undo"
+            app:tint="@color/editor_history_action_tint" />
+
+        <ImageButton
+            android:id="@+id/editor_redo"
+            android:layout_width="@dimen/nx_touch_target_min"
+            android:layout_height="@dimen/nx_touch_target_min"
+            android:background="@drawable/bg_quiet_icon"
+            android:contentDescription="@string/cd_editor_redo"
+            android:enabled="false"
+            android:scaleType="center"
+            android:src="@drawable/ic_redo"
+            app:tint="@color/editor_history_action_tint" />
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="@color/nx_glass_border" />
+
+        <ImageButton
+            android:id="@+id/editor_tab_add"
+            android:layout_width="@dimen/nx_touch_target_min"
+            android:layout_height="@dimen/nx_touch_target_min"
+            android:background="@drawable/bg_quiet_icon"
+            android:contentDescription="@string/cd_editor_new_tab"
+            android:scaleType="center"
+            android:src="@drawable/ic_add"
+            app:tint="?attr/colorPrimary" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/nx_glass_border" />
+
+    <LinearLayout
+        android:id="@+id/editor_find_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/nx_spacing_xxs"
+        android:background="@drawable/bg_panel"
+        android:paddingStart="@dimen/nx_spacing_xs"
+        android:paddingTop="@dimen/nx_spacing_xs"
+        android:paddingEnd="@dimen/nx_spacing_xs"
+        android:orientation="vertical"
+        android:visibility="gone"
+        tools:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/nx_spacing_xxs"
+            android:paddingEnd="@dimen/nx_spacing_xxs">
+
+            <EditText
+                android:id="@+id/editor_find_query"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:layout_weight="1"
+                android:background="@drawable/bg_segment_track"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="@font/inter_regular"
+                android:hint="@string/editor_find_hint"
+                android:imeOptions="actionSearch"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:paddingStart="@dimen/nx_spacing_xs"
+                android:paddingEnd="@dimen/nx_spacing_xs"
+                android:singleLine="true"
+                android:textColor="?attr/colorOnSurface"
+                android:textColorHint="?attr/colorOnSurfaceVariant"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/editor_find_count"
+                style="@style/TextAppearance.NXCode.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/nx_spacing_xxs"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:maxLines="1"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                tools:text="1/3" />
+
+            <ToggleButton
+                android:id="@+id/editor_find_case"
+                style="@style/Widget.NXCode.StepperButton"
+                android:layout_width="@dimen/nx_touch_target_min"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:background="@drawable/bg_extra_key"
+                android:padding="@dimen/nx_spacing_xxs"
+                android:contentDescription="@string/cd_editor_find_case"
+                android:textOff="@string/editor_find_case"
+                android:textOn="@string/editor_find_case"
+                android:textColor="@color/editor_find_case_text"
+                android:textSize="13sp" />
+
+            <ImageButton
+                android:id="@+id/editor_find_previous"
+                android:layout_width="@dimen/nx_touch_target_min"
+                android:layout_height="@dimen/nx_touch_target_min"
+                android:background="@drawable/bg_quiet_icon"
+                android:contentDescription="@string/cd_editor_find_previous"
+                android:scaleType="center"
+                android:src="@drawable/ic_find_previous"
+                app:tint="?attr/colorOnSurfaceVariant" />
+
+            <ImageButton
+                android:id="@+id/editor_find_next"
+                android:layout_width="@dimen/nx_touch_target_min"
+                android:layout_height="@dimen/nx_touch_target_min"
+                android:background="@drawable/bg_quiet_icon"
+                android:contentDescription="@string/cd_editor_find_next"
+                android:scaleType="center"
+                android:src="@drawable/ic_find_next"
+                app:tint="?attr/colorOnSurfaceVariant" />
+
+            <ImageButton
+                android:id="@+id/editor_find_close"
+                android:layout_width="@dimen/nx_touch_target_min"
+                android:layout_height="@dimen/nx_touch_target_min"
+                android:background="@drawable/bg_quiet_icon"
+                android:contentDescription="@string/cd_editor_find_close"
+                android:scaleType="center"
+                android:src="@drawable/ic_close"
+                app:tint="?attr/colorOnSurfaceVariant" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/nx_spacing_xxs"
+            android:paddingEnd="@dimen/nx_spacing_xxs"
+            android:paddingBottom="@dimen/nx_spacing_xxs">
+
+            <EditText
+                android:id="@+id/editor_replace_query"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:layout_weight="1"
+                android:background="@drawable/bg_segment_track"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="@font/inter_regular"
+                android:hint="@string/editor_replace_hint"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:paddingStart="@dimen/nx_spacing_xs"
+                android:paddingEnd="@dimen/nx_spacing_xs"
+                android:singleLine="true"
+                android:textColor="?attr/colorOnSurface"
+                android:textColorHint="?attr/colorOnSurfaceVariant"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/editor_replace"
+                style="@style/Widget.NXCode.Button.Outlined"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:textSize="12sp"
+                android:contentDescription="@string/cd_editor_replace"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:minWidth="0dp"
+                android:paddingStart="@dimen/nx_spacing_xs"
+                android:paddingEnd="@dimen/nx_spacing_xs"
+                android:text="@string/editor_replace" />
+
+            <Button
+                android:id="@+id/editor_replace_all"
+                style="@style/Widget.NXCode.Button.Outlined"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:textSize="12sp"
+                android:layout_marginStart="@dimen/nx_spacing_xxs"
+                android:contentDescription="@string/cd_editor_replace_all"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:minWidth="0dp"
+                android:paddingStart="@dimen/nx_spacing_xs"
+                android:paddingEnd="@dimen/nx_spacing_xs"
+                android:text="@string/editor_replace_all" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/nx_glass_border" />
+
+    <FrameLayout
+        android:id="@+id/editor_content"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/editor_empty_state"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/nx_spacing_lg">
+
+            <TextView
+                android:id="@+id/editor_empty_title"
+                style="@style/TextAppearance.NXCode.RowTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/editor_empty_title" />
+
+            <TextView
+                android:id="@+id/editor_empty_hint"
+                style="@style/TextAppearance.NXCode.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_xxs"
+                android:gravity="center"
+                android:text="@string/editor_empty_hint"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/editor_placeholder"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <com.nexbytex.nxcode.ui.editor.EditorSurfaceView
+                android:id="@+id/editor_surface"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:scrollbars="vertical|horizontal" />
+
+            <LinearLayout
+                android:id="@+id/editor_status_bar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/nx_surface_container"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="@dimen/nx_spacing_sm"
+                android:paddingEnd="@dimen/nx_spacing_xxs">
+
+                <TextView
+                    android:id="@+id/editor_active_file"
+                    style="@style/TextAppearance.NXCode.Code"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:ellipsize="middle"
+                    android:singleLine="true"
+                    tools:text="index.html" />
+
+                <TextView
+                    android:id="@+id/editor_language"
+                    style="@style/TextAppearance.NXCode.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/nx_spacing_sm"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    tools:text="HTML" />
+
+                <ImageButton
+                    android:id="@+id/editor_find"
+                    android:layout_width="@dimen/nx_touch_target_min"
+                    android:layout_height="@dimen/nx_touch_target_min"
+                    android:background="@drawable/bg_quiet_icon"
+                    android:contentDescription="@string/cd_editor_find"
+                    android:scaleType="center"
+                    android:src="@drawable/ic_search"
+                    app:tint="?attr/colorPrimary" />
+
+                <ImageButton
+                    android:id="@+id/editor_zoom"
+                    android:layout_width="@dimen/nx_touch_target_min"
+                    android:layout_height="@dimen/nx_touch_target_min"
+                    android:background="@drawable/bg_quiet_icon"
+                    android:contentDescription="@string/cd_editor_zoom"
+                    android:scaleType="center"
+                    android:src="@drawable/ic_zoom_in"
+                    app:tint="?attr/colorPrimary" />
+
+                <ImageButton
+                    android:id="@+id/editor_save"
+                    android:layout_width="@dimen/nx_touch_target_min"
+                    android:layout_height="@dimen/nx_touch_target_min"
+                    android:background="@drawable/bg_quiet_icon"
+                    android:contentDescription="@string/cd_editor_save"
+                    android:scaleType="center"
+                    android:src="@drawable/ic_save"
+                    app:tint="?attr/colorPrimary" />
+
+                <ImageButton
+                    android:id="@+id/editor_run"
+                    android:layout_width="@dimen/nx_touch_target_min"
+                    android:layout_height="@dimen/nx_touch_target_min"
+                    android:background="@drawable/bg_quiet_icon"
+                    android:contentDescription="@string/cd_editor_run"
+                    android:scaleType="center"
+                    android:src="@drawable/ic_run"
+                    app:tint="?attr/colorPrimary" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="nx_splash_hold_ms">1150</integer>
+    <integer name="nx_splash_fade_in_ms">280</integer>
+    <integer name="nx_splash_fade_out_ms">350</integer>
+</resources>

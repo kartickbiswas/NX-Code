@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?><!-- Appearance swatch; see bg_accent_blue for the rim rationale. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/nx_accent_teal" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:angle="270"
+                android:endColor="@android:color/transparent"
+                android:startColor="@color/nx_sheen_strong"
+                android:type="linear" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <stroke
+                android:width="@dimen/nx_border_width"
+                android:color="@color/nx_glass_border" />
+        </shape>
+    </item>
+</layer-list>

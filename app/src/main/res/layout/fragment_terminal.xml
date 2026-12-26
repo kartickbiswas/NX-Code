@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app_shell"
+    android:orientation="vertical"
+    tools:context="com.nexbytex.nxcode.ui.terminal.TerminalFragment">
+
+    <!-- Toolbar: back, title + workspace, session picker, new, more. Flat on the app backdrop:
+         the hairline below is what separates it from the session area. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="@dimen/nx_spacing_xs">
+
+        <ImageButton
+            android:id="@+id/terminal_back_action"
+            android:layout_width="@dimen/nx_touch_target_min"
+            android:layout_height="@dimen/nx_touch_target_min"
+            android:background="@drawable/bg_quiet_icon"
+            android:contentDescription="@string/back_cd"
+            android:scaleType="center"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="?attr/colorOnSurfaceVariant" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/nx_spacing_xxs"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/terminal_title"
+                style="@style/TextAppearance.NXCode.RowTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/screen_terminal" />
+
+            <TextView
+                android:id="@+id/terminal_workspace_name"
+                style="@style/TextAppearance.NXCode.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                tools:text="My Project" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/terminal_session_count"
+            style="@style/TextAppearance.NXCode.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/nx_touch_target_min"
+            android:gravity="center"
+            android:minWidth="@dimen/nx_spacing_lg"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            tools:text="1" />
+
+        <ImageButton
+            android:id="@+id/terminal_sessions_action"
+            android:layout_width="@dimen/nx_touch_target_min"
+            android:layout_height="@dimen/nx_touch_target_min"
+            android:background="@drawable/bg_quiet_icon"
+            android:contentDescription="@string/terminal_sessions_cd"
+            android:scaleType="center"
+            android:src="@drawable/ic_arrow_drop_down"
+            app:tint="?attr/colorOnSurfaceVariant" />
+
+        <ImageButton
+            android:id="@+id/terminal_new_action"
+            android:layout_width="@dimen/nx_touch_target_min"
+            android:layout_height="@dimen/nx_touch_target_min"
+            android:background="@drawable/bg_quiet_icon"
+            android:contentDescription="@string/cd_terminal_new"
+            android:scaleType="center"
+            android:src="@drawable/ic_add"
+            app:tint="?attr/colorPrimary" />
+
+        <ImageButton
+            android:id="@+id/terminal_menu_action"
+            android:layout_width="@dimen/nx_touch_target_min"
+            android:layout_height="@dimen/nx_touch_target_min"
+            android:background="@drawable/bg_quiet_icon"
+            android:contentDescription="@string/cd_terminal_menu"
+            android:scaleType="center"
+            android:src="@drawable/ic_more_vert"
+            app:tint="?attr/colorOnSurfaceVariant" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/nx_glass_border" />
+
+    <!-- Status strip: shown for exited/failed sessions -->
+    <TextView
+        android:id="@+id/terminal_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/nx_surface"
+        android:fontFamily="@font/inter_regular"
+        android:gravity="center_vertical"
+        android:minHeight="@dimen/nx_touch_target_min"
+        android:paddingStart="@dimen/nx_spacing_md"
+        android:paddingTop="@dimen/nx_spacing_xs"
+        android:paddingEnd="@dimen/nx_spacing_md"
+        android:paddingBottom="@dimen/nx_spacing_xs"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        android:textSize="12sp"
+        android:visibility="gone"
+        tools:text="Exited (0)"
+        tools:visibility="visible" />
+
+    <View
+        android:id="@+id/terminal_status_divider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/nx_glass_border"
+        android:visibility="gone" />
+
+    <!-- Workspace sync strip: tap for per-file details -->
+    <TextView
+        android:id="@+id/terminal_sync_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:clickable="true"
+        android:contentDescription="@string/cd_terminal_sync_status"
+        android:fontFamily="@font/inter_regular"
+        android:focusable="true"
+        android:gravity="center_vertical"
+        android:minHeight="@dimen/nx_touch_target_min"
+        android:paddingStart="@dimen/nx_spacing_md"
+        android:paddingTop="@dimen/nx_spacing_xs"
+        android:paddingEnd="@dimen/nx_spacing_md"
+        android:paddingBottom="@dimen/nx_spacing_xs"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        android:textSize="12sp"
+        android:visibility="gone"
+        tools:text="Synced: 2 pulled, 1 pushed, 0 deleted"
+        tools:visibility="visible" />
+
+    <View
+        android:id="@+id/terminal_sync_status_divider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/nx_glass_border"
+        android:visibility="gone" />
+
+    <!-- Terminal screen: single Canvas view, no row list. Edge-to-edge inside the content
+         region — Termux derives its grid from getWidth(), so side margins would silently
+         cost columns instead of framing the viewport. -->
+    <com.nexbytex.nxcode.ui.terminal.TerminalView
+        android:id="@+id/terminal_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/terminal_palette_background" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/nx_glass_border" />
+
+    <!-- Extra-key bar (scrollable), sits above the keyboard -->
+    <HorizontalScrollView
+        android:id="@+id/terminal_key_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/nx_surface"
+        android:fillViewport="false"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/terminal_key_row"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/nx_spacing_xs"
+            android:paddingTop="@dimen/nx_spacing_xxs"
+            android:paddingEnd="@dimen/nx_spacing_xs"
+            android:paddingBottom="@dimen/nx_spacing_xxs">
+
+            <TextView
+                android:id="@+id/terminal_key_esc"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_esc" />
+
+            <TextView
+                android:id="@+id/terminal_key_tab"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_tab" />
+
+            <TextView
+                android:id="@+id/terminal_key_ctrl"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_ctrl" />
+
+            <TextView
+                android:id="@+id/terminal_key_alt"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_alt" />
+
+            <TextView
+                android:id="@+id/terminal_key_up"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_up" />
+
+            <TextView
+                android:id="@+id/terminal_key_down"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_down" />
+
+            <TextView
+                android:id="@+id/terminal_key_left"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_left" />
+
+            <TextView
+                android:id="@+id/terminal_key_right"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_right" />
+
+            <TextView
+                android:id="@+id/terminal_key_slash"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_slash" />
+
+            <TextView
+                android:id="@+id/terminal_key_minus"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_minus" />
+
+            <TextView
+                android:id="@+id/terminal_key_underscore"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_underscore" />
+
+            <TextView
+                android:id="@+id/terminal_key_pipe"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_pipe" />
+
+            <TextView
+                android:id="@+id/terminal_key_tilde"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_tilde" />
+
+            <TextView
+                android:id="@+id/terminal_key_home"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_home" />
+
+            <TextView
+                android:id="@+id/terminal_key_end"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_end" />
+
+            <TextView
+                android:id="@+id/terminal_key_pgup"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_pgup" />
+
+            <TextView
+                android:id="@+id/terminal_key_pgdn"
+                style="@style/Widget.NXCode.ExtraKey"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xxs"
+                android:minWidth="@dimen/nx_touch_target_min"
+                android:minHeight="@dimen/nx_touch_target_min"
+                android:paddingTop="@dimen/nx_spacing_xs"
+                android:paddingBottom="@dimen/nx_spacing_xs"
+                android:fontFamily="monospace"
+                android:focusable="true"
+                android:text="@string/terminal_key_pgdn" />
+        </LinearLayout>
+    </HorizontalScrollView>
+</LinearLayout>

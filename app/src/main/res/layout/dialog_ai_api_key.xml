@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/nx_spacing_lg"
+    android:paddingTop="@dimen/nx_spacing_sm"
+    android:paddingBottom="@dimen/nx_spacing_sm"
+    android:paddingEnd="@dimen/nx_spacing_lg">
+
+    <EditText
+        android:id="@+id/ai_api_key_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_segment_track"
+        android:fontFamily="@font/inter_regular"
+        android:padding="@dimen/nx_spacing_md"
+        android:textSize="14sp"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/colorOnSurfaceVariant"
+        android:hint="@string/ai_settings_api_key_hint"
+        android:importantForAutofill="no"
+        android:inputType="textPassword"
+        android:maxLength="4096"
+        android:minHeight="@dimen/nx_touch_target_min"
+        android:singleLine="true" />
+</FrameLayout>

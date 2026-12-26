@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One release-note row. The bullet is added as a BulletSpan in code so wrapped
+     lines keep a hanging indent instead of stacking under the dot. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/whats_new_item"
+    style="@style/TextAppearance.NXCode.Body"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/nx_spacing_sm"
+    android:lineSpacingExtra="2dp"
+    android:textColor="?attr/colorOnSurfaceVariant"
+    android:textIsSelectable="true" />

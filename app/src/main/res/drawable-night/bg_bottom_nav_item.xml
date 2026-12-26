@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Selected tab pill, dark theme. The day theme fills it with the accent because on a pale bar
+  a coloured pill is the clearest affordance. On a dark dock the same fill becomes a slab of
+  neon and the glyph on top of it has no contrast, so the pill is instead a chip of light: the
+  bar's own frost, lifted toward its top face, with the shadow it throws on the dock along its
+  base. It stays a child element — no stroke, no border, no bloom; the dock owns the glass.
+  The glyph over it is ink (color/bottom_nav_item_tint resolves to nx_on_accent at night).
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:angle="270"
+                        android:endColor="@color/nx_chip_glass_bottom"
+                        android:startColor="@color/nx_chip_glass_top"
+                        android:type="linear" />
+                    <corners android:radius="@dimen/nx_corner_md" />
+                </shape>
+            </item>
+            <item
+                android:height="@dimen/nx_glass_hairline"
+                android:gravity="bottom"
+                android:left="@dimen/nx_glass_rim_inset_pill"
+                android:right="@dimen/nx_glass_rim_inset_pill">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/nx_recess_shade" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:drawable="@android:color/transparent" />
+</selector>

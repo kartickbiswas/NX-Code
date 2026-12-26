@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="56dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:focusable="true"
+    android:paddingStart="@dimen/nx_spacing_sm"
+    android:paddingEnd="@dimen/nx_spacing_xxs"
+    android:paddingTop="@dimen/nx_spacing_xxs"
+    android:paddingBottom="@dimen/nx_spacing_xxs"
+    android:foreground="@drawable/bg_ripple_row"
+    tools:context="com.nexbytex.nxcode.ui.explorer.ExplorerFragment">
+
+    <ImageView
+        android:id="@+id/explorer_row_icon"
+        android:layout_width="@dimen/nx_row_icon_size"
+        android:layout_height="@dimen/nx_row_icon_size"
+        android:contentDescription="@string/explorer_row_file_cd"
+        android:padding="@dimen/nx_spacing_xs"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_folder"
+        tools:src="@drawable/ic_description" />
+
+    <TextView
+        android:id="@+id/explorer_row_name"
+        style="@style/TextAppearance.NXCode.Code"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/nx_spacing_sm"
+        android:layout_weight="1"
+        android:ellipsize="middle"
+        android:singleLine="true"
+        android:textColor="?attr/colorOnSurface"
+        tools:text="index.html" />
+
+    <ImageButton
+        android:id="@+id/explorer_row_more"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_quiet_icon"
+        android:contentDescription="@string/explorer_more_cd"
+        android:padding="@dimen/nx_spacing_sm"
+        android:scaleType="center"
+        android:src="@drawable/ic_more_vert" />
+
+</LinearLayout>

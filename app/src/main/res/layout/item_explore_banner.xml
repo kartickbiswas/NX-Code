@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/nx_spacing_xs"
+    android:layout_marginBottom="@dimen/nx_spacing_xs"
+    android:background="@drawable/bg_panel"
+    android:orientation="vertical"
+    android:padding="@dimen/nx_spacing_md">
+
+    <TextView
+        style="@style/TextAppearance.NXCode.SettingsTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/explore_install_banner_title"
+        android:textColor="?attr/colorOnSurface" />
+
+    <TextView
+        style="@style/TextAppearance.NXCode.SettingsSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/nx_spacing_xxs"
+        android:text="@string/explore_install_banner_message"
+        android:textColor="?attr/colorOnSurfaceVariant" />
+
+    <!-- A stroke here would echo the card's own glass border, so the card's primary action
+         uses the filled button instead. -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/explore_banner_install"
+        style="@style/Widget.NXCode.Button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/nx_spacing_sm"
+        android:text="@string/explore_install_action" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/explore_banner_manage"
+        style="@style/Widget.NXCode.Button.Text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/explore_manage_action" />
+</LinearLayout>

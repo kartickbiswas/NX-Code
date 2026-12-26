@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:id="@+id/sort_group">
+
+        <item
+            android:id="@+id/menu_sort_recent_opened"
+            android:title="@string/home_sort_recent_opened" />
+
+        <item
+            android:id="@+id/menu_sort_recent_modified"
+            android:title="@string/home_sort_recent_modified" />
+
+        <item
+            android:id="@+id/menu_sort_name"
+            android:title="@string/home_sort_name" />
+
+        <item
+            android:id="@+id/menu_sort_created"
+            android:title="@string/home_sort_created" />
+
+        <item
+            android:id="@+id/menu_sort_status"
+            android:title="@string/projects_sort_status" />
+    </group>
+</menu>

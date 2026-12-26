@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/nx_spacing_sm"
+    android:background="@drawable/bg_panel"
+    android:foreground="@drawable/bg_ripple_card"
+    android:clickable="true"
+    android:focusable="true"
+    android:minHeight="@dimen/nx_row_min_height"
+    android:paddingStart="@dimen/nx_padding_panel"
+    android:paddingTop="@dimen/nx_spacing_sm"
+    android:paddingEnd="@dimen/nx_padding_panel"
+    android:paddingBottom="@dimen/nx_spacing_sm">
+
+    <FrameLayout
+        android:id="@+id/row_icon_box"
+        android:layout_width="@dimen/nx_row_icon_size"
+        android:layout_height="@dimen/nx_row_icon_size"
+        android:background="@drawable/bg_glyph_box"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/row_icon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:padding="@dimen/nx_spacing_xs"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_android"
+            android:visibility="gone"
+            app:tint="@color/glyph_box_tint"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/row_glyph"
+            style="@style/TextAppearance.NXCode.Code"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:importantForAccessibility="no"
+            android:text="@string/visual_symbol_code"
+            android:textColor="@color/glyph_box_tint"
+            tools:visibility="visible" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/row_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/nx_spacing_sm"
+        android:layout_marginEnd="@dimen/nx_spacing_xs"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/row_menu"
+        app:layout_constraintStart_toEndOf="@id/row_icon_box"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/row_number"
+            style="@style/TextAppearance.NXCode.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            tools:text="#001" />
+
+        <TextView
+            android:id="@+id/row_name"
+            style="@style/TextAppearance.NXCode.RowTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_xxs"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="?attr/colorOnSurface"
+            tools:text="My Website" />
+
+        <TextView
+            android:id="@+id/row_description"
+            style="@style/TextAppearance.NXCode.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:visibility="gone"
+            tools:text="Portfolio site with project showcase and contact form."
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/row_meta"
+            style="@style/TextAppearance.NXCode.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_xxs"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            tools:text="Website · Ready · Modified 12 min ago" />
+
+        <TextView
+            android:id="@+id/row_status_hint"
+            style="@style/TextAppearance.NXCode.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_xxs"
+            android:textColor="@color/nx_warning"
+            android:visibility="gone"
+            tools:text="Folder not found. Use Locate Folder to reconnect."
+            tools:visibility="visible" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/row_menu"
+        android:layout_width="@dimen/nx_touch_target_min"
+        android:layout_height="@dimen/nx_touch_target_min"
+        android:background="@drawable/bg_quiet_icon"
+        android:contentDescription="@string/row_actions_default"
+        android:padding="@dimen/nx_spacing_sm"
+        android:scaleType="center"
+        android:src="@drawable/ic_more_vert"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

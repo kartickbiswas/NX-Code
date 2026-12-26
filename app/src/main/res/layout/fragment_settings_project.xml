@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.nexbytex.nxcode.ui.settings.ProjectSettingsFragment">
+
+    <include layout="@layout/include_screen_toolbar" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/settings_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/nx_spacing_md"
+            android:background="@drawable/bg_panel"
+            android:orientation="vertical"
+            android:padding="@dimen/nx_spacing_md">
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="@string/overview_label"
+                android:textAllCaps="true" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/project_settings_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowShowChevron="true"
+                app:rowTitle="@string/create_label_name" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/project_settings_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowShowChevron="true"
+                app:rowTitle="@string/create_label_description" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/project_settings_type"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowShowChevron="true"
+                app:rowTitle="@string/open_label_type" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/project_settings_section_info"
+                android:textAllCaps="true" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/project_settings_number"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowTitle="@string/project_settings_row_number" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/project_settings_id"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowTitle="@string/project_settings_row_id" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/project_settings_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowTitle="@string/project_settings_row_status" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/project_settings_created"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowTitle="@string/project_settings_row_created" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/project_settings_modified"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowTitle="@string/project_settings_row_modified" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/project_settings_last_opened"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowTitle="@string/project_settings_row_last_opened" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/project_settings_section_storage"
+                android:textAllCaps="true" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/project_settings_location"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowTitle="@string/project_settings_row_location" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                android:id="@+id/project_settings_project_header"
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/project_settings_section_project"
+                android:textAllCaps="true" />
+
+            <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                android:id="@+id/project_settings_entry"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:rowShowChevron="true"
+                app:rowTitle="@string/create_label_entry" />
+
+            <TextView
+                android:id="@+id/project_settings_type_note"
+                style="@style/TextAppearance.NXCode.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:visibility="gone"
+                tools:text="No project-specific settings are available for this project type yet." />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                android:id="@+id/project_settings_config_header"
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/project_settings_section_configuration"
+                android:textAllCaps="true" />
+
+            <TextView
+                android:id="@+id/project_settings_config_note"
+                style="@style/TextAppearance.NXCode.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="@string/project_settings_config_readonly"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+
+            <TextView
+                android:id="@+id/project_settings_config_empty"
+                style="@style/TextAppearance.NXCode.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/project_settings_no_values"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+
+            <LinearLayout
+                android:id="@+id/project_settings_config_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <View
+                android:id="@+id/project_settings_settings_divider"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="@color/nx_glass_border" />
+
+            <TextView
+                android:id="@+id/project_settings_settings_header"
+                style="@style/TextAppearance.NXCode.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/project_settings_section_settings"
+                android:textAllCaps="true" />
+
+            <TextView
+                android:id="@+id/project_settings_settings_empty"
+                style="@style/TextAppearance.NXCode.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/project_settings_no_values"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+
+            <LinearLayout
+                android:id="@+id/project_settings_settings_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/workspace_note"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

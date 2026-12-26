@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  The bottom sheet slab. Same five-layer glass recipe as bg_panel, with two differences that
+  the sheet's job forces:
+  1. the corners are rounded on the top edge only, because the sheet rises from the bottom of
+     the screen and a bottom radius would float it off the edge it is anchored to;
+  2. an opaque base tone sits under the translucent fill. The list scrolls behind a sheet, so
+     the glass here is a *finish* on top of a surface that has to keep its two row labels
+     legible over any content, not a window onto the content.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/nx_surface_container" />
+            <corners
+                android:topLeftRadius="@dimen/nx_corner_lg"
+                android:topRightRadius="@dimen/nx_corner_lg" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="@color/nx_glass_surface_bottom"
+                android:startColor="@color/nx_glass_surface_top"
+                android:type="linear" />
+            <corners
+                android:topLeftRadius="@dimen/nx_corner_lg"
+                android:topRightRadius="@dimen/nx_corner_lg" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:centerColor="@android:color/transparent"
+                android:centerY="0.3"
+                android:endColor="@android:color/transparent"
+                android:startColor="@color/nx_glass_inner_light"
+                android:type="linear" />
+            <corners
+                android:topLeftRadius="@dimen/nx_corner_lg"
+                android:topRightRadius="@dimen/nx_corner_lg" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.9"
+                android:centerY="0.04"
+                android:endColor="@android:color/transparent"
+                android:gradientRadius="@dimen/nx_glass_bloom_radius"
+                android:startColor="@color/nx_glass_bloom"
+                android:type="radial" />
+            <corners
+                android:topLeftRadius="@dimen/nx_corner_lg"
+                android:topRightRadius="@dimen/nx_corner_lg" />
+        </shape>
+    </item>
+    <item
+        android:height="@dimen/nx_glass_hairline"
+        android:gravity="top"
+        android:left="@dimen/nx_glass_rim_inset"
+        android:right="@dimen/nx_glass_rim_inset">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:centerColor="@color/nx_glass_rim"
+                android:endColor="@android:color/transparent"
+                android:startColor="@android:color/transparent"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

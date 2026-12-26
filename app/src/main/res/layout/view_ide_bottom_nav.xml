@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ide_nav_items"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/ide_bottom_nav_height"
+    android:background="@drawable/bg_glass_bar"
+    android:elevation="@dimen/nx_bar_elevation"
+    android:baselineAligned="false"
+    android:orientation="horizontal"
+    android:padding="@dimen/nx_spacing_xs">
+    <!-- 8dp plus the item's own 16dp radius keeps the selected pill concentric with the
+         dock's 24dp corners, so the label and the highlight cannot sit on the border. -->
+
+    <LinearLayout
+        android:id="@+id/ide_nav_files"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:paddingTop="@dimen/nx_spacing_xxs"
+        android:paddingBottom="@dimen/nx_spacing_xxs"
+        android:layout_weight="1"
+        android:background="@drawable/bg_ide_nav_item"
+        android:clickable="true"
+        android:contentDescription="@string/cd_open_files"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="@dimen/nx_bottom_nav_icon"
+            android:layout_height="@dimen/nx_bottom_nav_icon"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_folder"
+            app:tint="@color/ide_nav_item_tint" />
+
+        <TextView
+            style="@style/TextAppearance.NXCode.BottomNav"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="@string/ide_nav_files"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/ide_nav_item_tint" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ide_nav_editor"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:paddingTop="@dimen/nx_spacing_xxs"
+        android:paddingBottom="@dimen/nx_spacing_xxs"
+        android:layout_weight="1"
+        android:background="@drawable/bg_ide_nav_item"
+        android:clickable="true"
+        android:contentDescription="@string/cd_open_editor"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="@dimen/nx_bottom_nav_icon"
+            android:layout_height="@dimen/nx_bottom_nav_icon"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_code"
+            app:tint="@color/ide_nav_item_tint" />
+
+        <TextView
+            style="@style/TextAppearance.NXCode.BottomNav"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="@string/ide_nav_editor"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/ide_nav_item_tint" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ide_nav_terminal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:paddingTop="@dimen/nx_spacing_xxs"
+        android:paddingBottom="@dimen/nx_spacing_xxs"
+        android:layout_weight="1"
+        android:background="@drawable/bg_ide_nav_item"
+        android:clickable="true"
+        android:contentDescription="@string/cd_open_terminal"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="@dimen/nx_bottom_nav_icon"
+            android:layout_height="@dimen/nx_bottom_nav_icon"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_terminal"
+            app:tint="@color/ide_nav_item_tint" />
+
+        <TextView
+            style="@style/TextAppearance.NXCode.BottomNav"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="@string/ide_nav_terminal"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/ide_nav_item_tint" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ide_nav_ai"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:paddingTop="@dimen/nx_spacing_xxs"
+        android:paddingBottom="@dimen/nx_spacing_xxs"
+        android:layout_weight="1"
+        android:background="@drawable/bg_ide_nav_item"
+        android:clickable="true"
+        android:contentDescription="@string/cd_open_ai"
+        android:focusable="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="@dimen/nx_bottom_nav_icon"
+            android:layout_height="@dimen/nx_bottom_nav_icon"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_ai"
+            app:tint="@color/ide_nav_item_tint" />
+
+        <TextView
+            style="@style/TextAppearance.NXCode.BottomNav"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="@string/ide_nav_ai"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/ide_nav_item_tint" />
+    </LinearLayout>
+</LinearLayout>

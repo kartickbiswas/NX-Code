@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="rowTitle" format="string" />
+    <attr name="rowSubtitle" format="string" />
+    <attr name="rowIcon" format="reference" />
+    <attr name="rowShowChevron" format="boolean" />
+    <attr name="rowChecked" format="boolean" />
+
+    <declare-styleable name="SettingsRowView">
+        <attr name="rowTitle" />
+        <attr name="rowSubtitle" />
+        <attr name="rowIcon" />
+        <attr name="rowShowChevron" />
+    </declare-styleable>
+
+    <declare-styleable name="SettingsSwitchRowView">
+        <attr name="rowTitle" />
+        <attr name="rowSubtitle" />
+        <attr name="rowChecked" />
+    </declare-styleable>
+</resources>

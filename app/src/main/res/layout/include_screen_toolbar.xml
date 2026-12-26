@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.appbar.MaterialToolbar xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/screen_toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="?attr/actionBarSize"
+    android:background="@drawable/bg_toolbar_glass"
+    android:elevation="0dp"
+    app:contentInsetStart="@dimen/nx_spacing_md"
+    app:contentInsetEnd="@dimen/nx_spacing_md"
+    app:titleTextAppearance="@style/TextAppearance.NXCode.Title"
+    app:titleTextColor="?attr/colorOnSurface"
+    app:subtitleTextColor="?attr/colorOnSurfaceVariant"
+    app:navigationIconTint="?attr/colorOnSurface" />

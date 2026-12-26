@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  The same selector, held back at night. A full-alpha accent slab is the loudest thing on a
+  dark screen and it is the one control with no glass structure at all; at 74% the shell shows
+  through and the fill becomes a translucent accent plate instead of a neon block. 0.74 is the
+  floor where every accent still carries its dark ink label above 4.5:1 on the darkest backdrop
+  the button can land on.
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:alpha="0.12"
+        android:color="?attr/colorOnSurface"
+        android:state_enabled="false" />
+    <item
+        android:alpha="0.74"
+        android:color="?attr/colorPrimary" />
+</selector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Glyph inside a bg_glyph_box tile. Light theme: the tile is a quiet wash, so the accent is
+  the only thing that gives the row any colour. Dark theme overrides this to ink, because the
+  tile there is a lit chip and an accent that bright has no contrast against it.
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="?attr/colorPrimary" />
+</selector>

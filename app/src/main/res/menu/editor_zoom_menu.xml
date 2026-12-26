@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/editor_zoom_current"
+        android:enabled="false"
+        android:title="@string/editor_zoom" />
+    <item
+        android:id="@+id/editor_zoom_in"
+        android:title="@string/editor_zoom_in" />
+    <item
+        android:id="@+id/editor_zoom_out"
+        android:title="@string/editor_zoom_out" />
+    <item
+        android:id="@+id/editor_zoom_reset"
+        android:title="@string/editor_zoom_reset" />
+</menu>

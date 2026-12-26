@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.nexbytex.nxcode.ui.settings.AboutSettingsFragment">
+
+    <include layout="@layout/include_screen_toolbar" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/settings_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="false">
+
+        <!-- Three parent glass surfaces, one per reading group. Rows inside them stay flat:
+             the panel owns the glass, the rows only own the press. -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/nx_spacing_md">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_panel"
+                android:orientation="vertical"
+                android:padding="@dimen/nx_padding_panel">
+
+                <!-- The same cut-out artwork as the branded splash, fitted rather than cropped.
+                     It sits directly on the panel glass, so there is no plate to round. -->
+                <ImageView
+                    android:id="@+id/about_logo"
+                    android:layout_width="@dimen/settings_about_logo_width"
+                    android:layout_height="@dimen/settings_about_logo_height"
+                    android:layout_gravity="center_horizontal"
+                    android:contentDescription="@string/about_cd_logo"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/nx_splash_logo" />
+
+                <TextView
+                    android:id="@+id/about_name"
+                    style="@style/TextAppearance.NXCode.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/nx_spacing_sm"
+                    android:text="@string/app_name" />
+
+                <TextView
+                    android:id="@+id/about_tagline"
+                    style="@style/TextAppearance.NXCode.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/nx_spacing_xxs"
+                    android:gravity="center"
+                    android:text="@string/about_tagline"
+                    android:textColor="?attr/colorOnSurfaceVariant" />
+
+                <TextView
+                    android:id="@+id/about_us_heading"
+                    style="@style/TextAppearance.NXCode.SectionHeader"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/nx_spacing_lg"
+                    android:text="@string/about_us"
+                    android:textAllCaps="true" />
+
+                <TextView
+                    android:id="@+id/about_us_body"
+                    style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/nx_spacing_xxs"
+                    android:text="@string/about_us_body"
+                    android:textColor="?attr/colorOnSurfaceVariant" />
+
+                <TextView
+                    android:id="@+id/about_us_publisher"
+                    style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/nx_spacing_sm"
+                    android:text="@string/about_us_publisher"
+                    android:textColor="?attr/colorOnSurfaceVariant" />
+
+                <TextView
+                    android:id="@+id/about_us_unrecorded"
+                    style="@style/TextAppearance.NXCode.SettingsSubtitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/nx_spacing_sm"
+                    android:text="@string/about_us_unrecorded"
+                    android:textColor="?attr/colorOnSurfaceVariant" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/nx_glass_hairline"
+                    android:layout_marginTop="@dimen/nx_spacing_md"
+                    android:background="@color/nx_glass_border" />
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/about_version"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/nx_spacing_xxs"
+                    app:rowIcon="@drawable/ic_info"
+                    app:rowSubtitle="@string/about_value_unknown"
+                    app:rowTitle="@string/about_version" />
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/about_build"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_code"
+                    app:rowSubtitle="@string/about_value_unknown"
+                    app:rowTitle="@string/about_build" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_md"
+                android:background="@drawable/bg_panel"
+                android:orientation="vertical"
+                android:padding="@dimen/nx_padding_panel">
+
+                <TextView
+                    style="@style/TextAppearance.NXCode.SectionHeader"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/nx_spacing_xxs"
+                    android:text="@string/about_section_release"
+                    android:textAllCaps="true" />
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/about_check_updates"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_update"
+                    app:rowSubtitle="@string/about_check_updates_unavailable"
+                    app:rowTitle="@string/about_check_updates" />
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/about_whats_new"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_sparkle"
+                    app:rowShowChevron="true"
+                    app:rowSubtitle="@string/about_whats_new_sub"
+                    app:rowTitle="@string/about_whats_new" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_md"
+                android:background="@drawable/bg_panel"
+                android:orientation="vertical"
+                android:padding="@dimen/nx_padding_panel">
+
+                <TextView
+                    style="@style/TextAppearance.NXCode.SectionHeader"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/nx_spacing_xxs"
+                    android:text="@string/about_section_information"
+                    android:textAllCaps="true" />
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/about_documentation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_language"
+                    app:rowSubtitle="@string/about_documentation_unavailable"
+                    app:rowTitle="@string/settings_documentation" />
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/about_privacy"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_shield"
+                    app:rowSubtitle="@string/about_privacy_unavailable"
+                    app:rowTitle="@string/about_privacy" />
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/about_terms"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_description"
+                    app:rowSubtitle="@string/about_terms_unavailable"
+                    app:rowTitle="@string/about_terms" />
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/about_licenses"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_code"
+                    app:rowShowChevron="true"
+                    app:rowSubtitle="@string/about_licenses_sub"
+                    app:rowTitle="@string/settings_licenses" />
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/about_report_problem"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_bug"
+                    app:rowShowChevron="true"
+                    app:rowSubtitle="@string/about_report_problem_sub"
+                    app:rowTitle="@string/settings_report_problem" />
+
+                <com.nexbytex.nxcode.ui.settings.SettingsRowView
+                    android:id="@+id/about_follow_us"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:rowIcon="@drawable/ic_send"
+                    app:rowSubtitle="@string/about_follow_us_unavailable"
+                    app:rowTitle="@string/about_follow_us" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

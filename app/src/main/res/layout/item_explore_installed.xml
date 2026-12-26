@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/nx_spacing_xs"
+    android:background="@drawable/bg_panel"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="@drawable/bg_ripple_card"
+    android:minHeight="@dimen/nx_row_min_height"
+    android:paddingStart="@dimen/nx_spacing_md"
+    android:paddingTop="@dimen/nx_spacing_sm"
+    android:paddingEnd="@dimen/nx_spacing_md"
+    android:paddingBottom="@dimen/nx_spacing_sm">
+
+    <FrameLayout
+        android:id="@+id/explore_installed_icon_box"
+        android:layout_width="@dimen/nx_row_icon_size"
+        android:layout_height="@dimen/nx_row_icon_size"
+        android:background="@drawable/bg_glyph_box"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@null"
+            android:padding="@dimen/nx_spacing_xs"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_extension"
+            app:tint="@color/glyph_box_tint" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/nx_spacing_sm"
+        android:layout_marginEnd="@dimen/nx_spacing_xs"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/explore_installed_chevron"
+        app:layout_constraintStart_toEndOf="@id/explore_installed_icon_box"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/explore_installed_name"
+            style="@style/TextAppearance.NXCode.RowTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="?attr/colorOnSurface"
+            tools:text="Website Project Type" />
+
+        <TextView
+            android:id="@+id/explore_installed_meta"
+            style="@style/TextAppearance.NXCode.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_xxs"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            tools:text="Enabled · Built-in · v1.0.0" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/explore_installed_chevron"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:contentDescription="@null"
+        android:src="@drawable/ic_chevron_right"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="?attr/colorOnSurfaceVariant" />
+</androidx.constraintlayout.widget.ConstraintLayout>

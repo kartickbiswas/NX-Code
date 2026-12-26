@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.NXCode" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="colorPrimary">@color/nx_accent</item>
+        <item name="colorOnPrimary">@color/nx_on_accent</item>
+        <item name="colorSurface">@color/nx_surface</item>
+        <item name="colorSurfaceContainer">@color/nx_surface_container</item>
+        <item name="colorSurfaceVariant">@color/nx_surface_container</item>
+        <item name="colorOnSurface">@color/nx_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/nx_on_surface_secondary</item>
+        <item name="colorOutline">@color/nx_outline</item>
+        <item name="colorError">@color/nx_error</item>
+        <item name="colorOnError">@color/nx_on_error</item>
+        <item name="android:colorBackground">@color/nx_background</item>
+        <!-- The glass panels are translucent, so the shell behind them is what gives them
+             depth. A flat colour makes every panel read as a solid fill. -->
+        <item name="android:windowBackground">@drawable/bg_app_shell</item>
+        <item name="android:textColorPrimary">@color/nx_on_surface</item>
+        <item name="android:textColorSecondary">@color/nx_on_surface_secondary</item>
+        <item name="shapeAppearanceSmallComponent">@style/Shape.NXCode.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/Shape.NXCode.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/Shape.NXCode.Large</item>
+        <item name="colorSurfaceContainerLow">@color/nx_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/nx_surface_container</item>
+        <item name="colorSurfaceContainerHighest">@color/nx_surface_container</item>
+        <item name="colorOutlineVariant">@color/nx_glass_border</item>
+        <item name="materialButtonStyle">@style/Widget.NXCode.Button</item>
+        <item name="textInputStyle">@style/Widget.NXCode.TextInputLayout</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.NXCode.Dialog</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.NXCode.BottomSheet</item>
+    </style>
+
+    <style name="Theme.NXCode" parent="Base.Theme.NXCode" />
+
+    <style name="ThemeOverlay.NXCode.Accent.Blue" parent="">
+        <item name="colorPrimary">@color/nx_accent_blue</item>
+        <item name="colorOnPrimary">@color/nx_on_accent</item>
+        <item name="colorPrimaryContainer">@color/nx_accent_blue</item>
+        <item name="colorOnPrimaryContainer">@color/nx_on_accent</item>
+        <item name="colorControlActivated">@color/nx_accent_blue</item>
+        <item name="colorAccent">@color/nx_accent_blue</item>
+    </style>
+
+    <style name="ThemeOverlay.NXCode.Accent.Teal" parent="">
+        <item name="colorPrimary">@color/nx_accent_teal</item>
+        <item name="colorOnPrimary">@color/nx_on_accent</item>
+        <item name="colorPrimaryContainer">@color/nx_accent_teal</item>
+        <item name="colorOnPrimaryContainer">@color/nx_on_accent</item>
+        <item name="colorControlActivated">@color/nx_accent_teal</item>
+        <item name="colorAccent">@color/nx_accent_teal</item>
+    </style>
+
+    <style name="ThemeOverlay.NXCode.Accent.Green" parent="">
+        <item name="colorPrimary">@color/nx_accent_green</item>
+        <item name="colorOnPrimary">@color/nx_on_accent</item>
+        <item name="colorPrimaryContainer">@color/nx_accent_green</item>
+        <item name="colorOnPrimaryContainer">@color/nx_on_accent</item>
+        <item name="colorControlActivated">@color/nx_accent_green</item>
+        <item name="colorAccent">@color/nx_accent_green</item>
+    </style>
+
+    <style name="ThemeOverlay.NXCode.Accent.Indigo" parent="">
+        <item name="colorPrimary">@color/nx_accent_indigo</item>
+        <item name="colorOnPrimary">@color/nx_on_accent</item>
+        <item name="colorPrimaryContainer">@color/nx_accent_indigo</item>
+        <item name="colorOnPrimaryContainer">@color/nx_on_accent</item>
+        <item name="colorControlActivated">@color/nx_accent_indigo</item>
+        <item name="colorAccent">@color/nx_accent_indigo</item>
+    </style>
+
+    <style name="ThemeOverlay.NXCode.Accent.Orange" parent="">
+        <item name="colorPrimary">@color/nx_accent_orange</item>
+        <item name="colorOnPrimary">@color/nx_on_accent</item>
+        <item name="colorPrimaryContainer">@color/nx_accent_orange</item>
+        <item name="colorOnPrimaryContainer">@color/nx_on_accent</item>
+        <item name="colorControlActivated">@color/nx_accent_orange</item>
+        <item name="colorAccent">@color/nx_accent_orange</item>
+    </style>
+
+    <style name="Theme.NXCode.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/nx_splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+        <item name="postSplashScreenTheme">@style/Theme.NXCode</item>
+        <item name="android:windowBackground">@color/nx_splash_background</item>
+    </style>
+</resources>

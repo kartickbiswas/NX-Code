@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Ambient app shell, used as the window background. Glass only reads as glass when there
+  is something behind it, so the shell gives every panel light to sit against: a vertical
+  ramp plus three large pools of colour. In the light theme the page is bright everywhere
+  and only the first pool carries any colour at all, so the extra layers are transparent
+  there and the shell renders exactly as it always did.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="@color/nx_shell_bottom"
+                android:startColor="@color/nx_shell_top"
+                android:type="linear" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.22"
+                android:centerY="0.06"
+                android:endColor="@android:color/transparent"
+                android:gradientRadius="@dimen/nx_shell_glow_radius"
+                android:startColor="@color/nx_shell_glow"
+                android:type="radial" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.04"
+                android:centerY="0.46"
+                android:endColor="@android:color/transparent"
+                android:gradientRadius="@dimen/nx_shell_pool_b_radius"
+                android:startColor="@color/nx_shell_pool_b"
+                android:type="radial" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.92"
+                android:centerY="1.0"
+                android:endColor="@android:color/transparent"
+                android:gradientRadius="@dimen/nx_shell_pool_c_radius"
+                android:startColor="@color/nx_shell_pool_c"
+                android:type="radial" />
+        </shape>
+    </item>
+</layer-list>

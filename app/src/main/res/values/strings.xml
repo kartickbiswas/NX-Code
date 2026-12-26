@@ -1,0 +1,1340 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">NX Code</string>
+    <string name="home_heading_title">NX Code</string>
+    <string name="home_heading_subtitle">Your next idea starts here.</string>
+    <string name="cd_home_notifications">Notification settings</string>
+    <string name="cd_home_profile">App profile and About</string>
+    <string name="home_projects_label">Projects</string>
+    <string name="home_empty_title">Make something great.</string>
+    <string name="home_empty_message">Create your first project, or open an existing folder. Your workspace stays on your device.</string>
+    <string name="home_search_hint">Search projects</string>
+    <string name="home_no_match">No matching projects</string>
+    <string name="home_no_visible_projects">Missing projects are hidden. Turn on Show Missing Projects in Settings to see them; their records are kept.</string>
+    <string name="home_sort">Sort</string>
+    <string name="home_sort_recent_opened">Recently opened</string>
+    <string name="home_sort_recent_modified">Recently modified</string>
+    <string name="home_sort_name">Name</string>
+    <string name="home_sort_created">Created</string>
+
+    <string name="menu_open">Open</string>
+    <string name="menu_rename">Rename</string>
+    <string name="menu_locate_folder">Locate Folder</string>
+    <string name="menu_repair_metadata">Repair metadata</string>
+    <string name="menu_remove_record">Remove from NX Code</string>
+    <string name="menu_delete">Delete files</string>
+
+    <string name="confirm_remove_title">Remove “%1$s” from NX Code?</string>
+    <string name="confirm_remove_message">The workspace record is removed from NX Code. Your project folder and files are not deleted, and the folder can be added again later.</string>
+    <string name="confirm_remove_action">Remove</string>
+    <string name="confirm_delete_title">Delete files for “%1$s”?</string>
+    <string name="confirm_delete_message">This permanently deletes the workspace folder and every file inside it from this device, then removes the workspace from NX Code. This cannot be undone.</string>
+    <string name="confirm_delete_action">Delete files</string>
+    <string name="confirm_delete_location">Location: %1$s</string>
+    <string name="confirm_cancel">Cancel</string>
+    <string name="dialog_ok">OK</string>
+    <string name="confirm_close_title">Close %1$s?</string>
+    <string name="confirm_close_message">Unsaved changes in open editor tabs will be lost.</string>
+    <string name="confirm_close_action">Close</string>
+
+    <string name="menu_project_details">Project details</string>
+    <string name="menu_close_project">Close project</string>
+
+    <string name="project_details_title">Project details</string>
+    <string name="project_details_format">Number: %1$s\nID: %2$s\nType: %3$s\nStatus: %4$s\nCreated: %5$s\nModified: %6$s\nLast opened: %7$s</string>
+    <string name="project_details_location">Location: %1$s</string>
+
+    <string name="row_actions_cd">Actions for %1$s</string>
+    <string name="row_actions_default">Project actions</string>
+    <string name="toast_not_ready">Not ready yet</string>
+    <string name="toast_project_renamed">Project renamed</string>
+    <string name="toast_project_refreshing">Refreshing project status…</string>
+
+    <string name="status_ready">Ready</string>
+    <string name="status_missing">Missing</string>
+    <string name="status_offline">Offline</string>
+    <string name="status_storage_unavailable">Storage unavailable</string>
+    <string name="status_needs_attention">Needs attention</string>
+    <string name="time_just_now">just now</string>
+    <string name="time_minutes_ago">%d min ago</string>
+    <string name="time_yesterday">yesterday</string>
+    <string name="time_date_format">MMM d, yyyy</string>
+    <plurals name="time_hours_ago">
+        <item quantity="one">%d hour ago</item>
+        <item quantity="other">%d hours ago</item>
+    </plurals>
+    <plurals name="time_days_ago">
+        <item quantity="one">%d day ago</item>
+        <item quantity="other">%d days ago</item>
+    </plurals>
+
+
+    <string name="bottom_nav_home">Home</string>
+    <string name="bottom_nav_projects">Project</string>
+    <string name="bottom_nav_create">Create</string>
+    <string name="bottom_nav_plugins">Store</string>
+    <string name="bottom_nav_settings">Settings</string>
+    <string name="bottom_nav_create_cd">Create project</string>
+
+    <string name="overview_label">Overview</string>
+    <string name="metric_total_projects">Total Projects</string>
+    <string name="metric_active_project">Active Project</string>
+    <string name="metric_backup_status">Backup</string>
+    <string name="metric_storage">Storage</string>
+    <string name="overview_backup_status">Not configured</string>
+    <string name="overview_storage_status">Local</string>
+    <string name="overview_active_none">No active project</string>
+
+    <string name="projects_subtitle">Manage your development workspaces.</string>
+    <string name="projects_section">Workspaces</string>
+
+    <string name="row_meta_format">%1$s · %2$s · %3$s</string>
+    <string name="row_meta_format_no_type">%1$s · %2$s</string>
+
+    <string name="screen_storage_setup">Storage Setup</string>
+    <string name="screen_home">Home</string>
+    <string name="screen_create_project">Create Project</string>
+    <string name="screen_open_existing_project">Open Existing Project</string>
+    <string name="screen_ide_workspace">IDE Workspace</string>
+    <string name="screen_explorer">Explorer</string>
+    <string name="screen_code_editor">Code Editor</string>
+    <string name="screen_terminal">Terminal</string>
+    <string name="screen_preview">Preview</string>
+    <string name="screen_ai_assistant">AI Assistant</string>
+    <string name="screen_ai_agent">AI Agent</string>
+    <string name="screen_ai_permissions">AI Permissions</string>
+    <string name="screen_project_settings">Project Settings</string>
+    <string name="screen_empty_state">Empty State</string>
+    <string name="screen_error_state">Error State</string>
+    <string name="screen_loading_state">Loading State</string>
+
+    <string name="storage_title">Set up your workspace</string>
+    <string name="storage_description">NX Code needs access to a folder where your projects will be stored.</string>
+    <string name="storage_choose_folder">Choose Workspace Folder</string>
+    <string name="storage_continue">Continue</string>
+    <string name="storage_note">You can change this later in Settings.</string>
+    <string name="storage_folder_label">Workspace folder</string>
+    <string name="storage_folder_name">Not selected yet</string>
+    <string name="storage_folder_caption">Projects will be stored here.</string>
+    <string name="storage_folder_steps">1. Tap Choose Workspace Folder\n2. Select or create a folder for your projects\n3. Tap Use this folder, then Allow</string>
+
+    <string name="visual_symbol_code">&lt;/&gt;</string>
+    <string name="visual_project_2_type">Android</string>
+    <string name="create_section_details">Project Details</string>
+    <string name="create_label_name">Project Name</string>
+    <string name="create_hint_name">My Project</string>
+    <string name="create_name_required">Required</string>
+    <string name="create_error_name_required">Project name is required</string>
+    <string name="create_label_description">Description</string>
+    <string name="create_hint_description">Describe your project (optional)</string>
+    <string name="create_section_type">Development Type</string>
+    <string name="create_section_configuration">Configuration</string>
+    <string name="create_label_technology">Technology</string>
+    <string name="create_label_entry">Entry file</string>
+    <string name="create_label_package">Package name</string>
+    <string name="create_label_min_sdk">Minimum SDK</string>
+    <string name="create_hint_entry">index.html</string>
+    <string name="create_hint_package">com.example.myproject</string>
+    <string name="create_config_blank">No additional configuration required.</string>
+    <string name="create_section_workspace">Workspace</string>
+    <string name="create_workspace_title">NX Code Workspace</string>
+    <string name="create_workspace_caption">Choose where this project will be stored</string>
+    <string name="back_cd">Back</string>
+
+    <string-array name="create_development_types">
+        <item>Blank Workspace</item>
+        <item>Website</item>
+        <item>Android App</item>
+        <item>Node.js</item>
+        <item>Python</item>
+    </string-array>
+    <string-array name="create_android_min_sdk">
+        <item>26 - Android 8.0</item>
+        <item>28 - Android 9.0</item>
+        <item>31 - Android 12</item>
+    </string-array>
+    <string-array name="create_technology_website">
+        <item>HTML + CSS + JavaScript</item>
+    </string-array>
+    <string-array name="create_technology_android">
+        <item>Java</item>
+        <item>Kotlin</item>
+    </string-array>
+    <string-array name="create_technology_node">
+        <item>JavaScript</item>
+        <item>TypeScript</item>
+    </string-array>
+    <string-array name="create_technology_python">
+        <item>Python</item>
+    </string-array>
+
+    <string name="open_section_folder">Project Folder</string>
+    <string name="open_folder_support">Select an existing project folder to open in NX Code.</string>
+    <string name="open_select_folder">Select Folder</string>
+    <string name="open_select_folder_cd">Select project folder</string>
+    <string name="open_section_selected">Selected Folder</string>
+    <string name="open_no_folder">No folder selected</string>
+    <string name="open_no_folder_hint">Choose a project folder to continue.</string>
+    <string name="open_section_info">Project Information</string>
+    <string name="open_label_type">Project Type</string>
+    <string name="open_label_location">Location</string>
+    <string name="open_value_empty">—</string>
+    <string name="open_section_status">Project Status</string>
+    <string name="open_status_empty">No project selected</string>
+    <string name="open_status_hint">Select a project folder to inspect it.</string>
+    <string name="open_status_ready">Project folder ready to open.</string>
+    <string name="open_status_ready_hint">Review the project details, then open it.</string>
+    <string name="open_action">Open Project</string>
+    <string name="open_action_cd">Open project</string>
+
+    <string name="cd_open_editor">Open Code Editor</string>
+    <string name="cd_open_terminal">Open Terminal</string>
+    <string name="cd_open_ai">Open AI Assistant</string>
+    <string name="toast_feature_later">This feature isn’t available yet.</string>
+
+    <string name="ide_nav_files">Files</string>
+    <string name="ide_nav_editor">Editor</string>
+    <string name="ide_nav_terminal">Terminal</string>
+    <string name="ide_nav_ai">AI</string>
+    <string name="cd_open_files">Open Files</string>
+
+    <string name="ide_files_label">FILES</string>
+    <string name="files_empty_title">Project Files</string>
+    <string name="files_empty_state">No files loaded</string>
+    <string name="files_empty_hint">Project files will appear here.</string>
+    <string name="files_add_cd">New file or folder</string>
+    <string name="menu_new_file">New File</string>
+    <string name="menu_new_folder">New Folder</string>
+    <string name="explorer_new_file_title">New File</string>
+    <string name="explorer_new_folder_title">New Folder</string>
+    <string name="explorer_new_file_hint">filename.js</string>
+    <string name="explorer_new_folder_hint">folder name</string>
+    <string name="explorer_action_create">Create</string>
+    <string name="explorer_error_name_required">Enter a name.</string>
+    <string name="explorer_error_name_invalid">Name cannot contain / \\ : * ? \" &lt; &gt; |</string>
+    <string name="explorer_error_name_too_long">Name is too long.</string>
+    <string name="explorer_error_name_reserved">Names like “.” and “..” are not allowed.</string>
+    <string name="explorer_error_name_exists">That name is already used in this folder.</string>
+    <string name="explorer_row_folder_cd">Folder</string>
+    <string name="explorer_row_file_cd">File</string>
+    <string name="toast_file_created">Created %1$s</string>
+    <string name="toast_create_failed">Couldn’t create it. Check storage access and try again.</string>
+    <string name="toast_op_failed">That didn’t work. Check storage access and try again.</string>
+    <string name="toast_rename_failed">Couldn’t rename it. Check storage access and try again.</string>
+    <string name="toast_renamed">Renamed %1$s to %2$s</string>
+    <string name="toast_delete_failed">Couldn’t delete it. Check storage access and try again.</string>
+    <string name="toast_deleted">Deleted %1$s</string>
+    <string name="toast_copied">Copied %1$s</string>
+    <string name="toast_moved">Moved %1$s</string>
+    <string name="toast_copy_pending">Copy %1$s — open a folder and use Paste.</string>
+    <string name="toast_move_pending">Move %1$s — open a folder and use Paste.</string>
+    <string name="explorer_editor_pending">File preview isn’t available yet.</string>
+    <string name="explorer_error_unreadable">This folder can’t be read. Storage access may have been revoked.</string>
+    <string name="explorer_error_protected">The workspace file can’t be changed or deleted.</string>
+    <string name="explorer_error_paste_same_folder">Choose a different folder to paste into.</string>
+    <string name="explorer_more_cd">More actions</string>
+    <string name="files_loading">Loading…</string>
+    <string name="files_error_title">Can’t open this folder</string>
+    <string name="explorer_up_cd">Back to parent folder</string>
+    <string name="menu_copy">Copy</string>
+    <string name="menu_move">Move</string>
+    <string name="menu_refresh">Refresh</string>
+    <string name="explorer_rename_title">Rename</string>
+    <string name="explorer_action_rename">Rename</string>
+    <string name="explorer_delete_title">Delete “%1$s”?</string>
+    <string name="explorer_delete_message">This permanently deletes it from this device.</string>
+    <string name="explorer_action_delete">Delete</string>
+    <string name="explorer_paste_here">Paste here</string>
+
+    <string name="editor_empty_title">No file open</string>
+    <string name="editor_empty_hint">Open a file from Files to begin editing.</string>
+    <string name="editor_untitled_prefix">untitled-</string>
+    <string name="cd_editor_new_tab">New tab</string>
+    <string name="cd_editor_close_tab">Close tab</string>
+    <string name="cd_editor_undo">Undo</string>
+    <string name="cd_editor_redo">Redo</string>
+    <string name="editor_unsaved_title">Save changes?</string>
+    <string name="editor_unsaved_message">“%1$s” has unsaved changes. Save them before closing?</string>
+    <string name="editor_unsaved_save">Save</string>
+    <string name="editor_unsaved_discard">Discard</string>
+    <string name="editor_unsaved_keep_open">Keep open</string>
+    <string name="menu_save_all">Save all</string>
+    <string name="cd_editor_save">Save file</string>
+    <string name="cd_editor_zoom">Editor zoom</string>
+    <string name="cd_editor_zoom_value">Editor zoom, %1$d sp</string>
+    <string name="editor_zoom">Editor zoom</string>
+    <string name="editor_zoom_current">Font size: %1$d sp</string>
+    <string name="editor_zoom_in">Zoom in</string>
+    <string name="editor_zoom_out">Zoom out</string>
+    <string name="editor_zoom_reset">Reset zoom</string>
+    <string name="editor_zoom_reset_to">Reset zoom (%1$d sp)</string>
+    <string name="toast_save_failed">Couldn’t save this file. Check storage access and try again.</string>
+    <string name="toast_file_saved">File saved successfully</string>
+    <string name="editor_save_as_title">Save as</string>
+    <string name="editor_save_as_action">Save</string>
+    <string name="editor_save_as_root">Workspace root</string>
+    <string name="editor_save_as_destination">Folder: %1$s</string>
+    <string name="editor_save_as_folder_unavailable">The selected folder is unavailable. Choose another folder in Files.</string>
+    <string name="editor_drafts_recovered">Recovered %1$d unsaved draft(s).</string>
+    <string name="editor_drafts_recovered_conflicts">Unsaved drafts were recovered. Files that changed on disk were reopened separately so they cannot be overwritten.</string>
+    <string name="editor_drafts_corrupted">Some saved drafts were damaged and could not be recovered.</string>
+    <string name="editor_drafts_not_persisted">Couldn’t save your unsaved drafts locally.</string>
+    <string name="editor_drafts_limit_reached">Some unsaved drafts exceeded the recovery limit and may not survive a restart. Save your work to keep it.</string>
+    <string name="editor_draft_recovered_suffix"> (recovered)</string>
+    <string name="editor_draft_file_conflict">%1$s changed on disk. Your unsaved edits were kept in a separate tab instead of overwriting the file.</string>
+    <string name="editor_file_too_large">This file is too large to open in the editor (limit 4 MB). Use another tool for large or binary files.</string>
+    <string name="editor_file_binary">This looks like a binary file, so it can’t be opened as text.</string>
+
+    <!-- Editor find and replace -->
+    <string name="cd_editor_find">Find and replace</string>
+    <string name="editor_find_hint">Find</string>
+    <string name="editor_replace_hint">Replace with</string>
+    <string name="editor_find_case">Aa</string>
+    <string name="cd_editor_find_case">Match case</string>
+    <string name="cd_editor_find_previous">Previous match</string>
+    <string name="cd_editor_find_next">Next match</string>
+    <string name="cd_editor_find_close">Close find</string>
+    <string name="editor_find_count">%1$d/%2$d</string>
+    <string name="editor_find_no_matches">No matches</string>
+    <string name="editor_replace">Replace</string>
+    <string name="editor_replace_all">All</string>
+    <string name="cd_editor_replace">Replace current match</string>
+    <string name="cd_editor_replace_all">Replace all matches</string>
+    <string name="editor_replace_all_done">Replaced %1$d occurrences</string>
+
+    <!-- Editor Run + website preview -->
+    <string name="cd_editor_run">Run</string>
+    <string name="cd_editor_run_unavailable">Run unavailable: %1$s</string>
+    <string name="run_no_target">This workspace has no runnable target.</string>
+    <string name="run_unsupported_nodejs">Node.js execution isn’t supported in NX Code yet.</string>
+    <string name="run_unsupported_python">Python execution isn’t supported in NX Code yet.</string>
+    <string name="run_unsupported_android">Android app builds aren’t supported from the editor yet.</string>
+    <string name="run_no_entry">No entry point found. Add an index.html file, or set one in project settings.</string>
+    <string name="run_workspace_unavailable">This workspace can’t be read right now. It may be missing or offline.</string>
+    <string name="run_blocked_navigation">External links are blocked in preview.</string>
+    <string name="run_preview_error_title">Preview unavailable</string>
+    <string name="run_preview_load_failed">This page couldn’t be loaded from workspace files.</string>
+    <string name="cd_preview_close">Close preview</string>
+
+    <string name="ai_intro_hint">Ask about your project, code, or errors.</string>
+    <string name="ai_input_hint">Ask AI…</string>
+    <string name="cd_ai_send">Send message</string>
+    <string name="cd_ai_attach">Add context</string>
+
+
+    <!-- Terminal -->
+    <string name="cd_terminal_new">New terminal session</string>
+    <string name="cd_terminal_menu">Terminal menu</string>
+    <string name="terminal_banner_title">NX Code Terminal</string>
+    <string name="terminal_banner_cwd">cwd: %1$s</string>
+    <string name="terminal_status_running">running</string>
+    <string name="terminal_line_exit">[exit %1$d]</string>
+    <string name="terminal_line_interrupted">[interrupted]</string>
+    <string name="terminal_start_failed">Failed to start process: %1$s</string>
+    <string name="terminal_shell_start_failed">Shell could not start: %1$s</string>
+    <string name="terminal_already_running">A command is already running. Stop it first.</string>
+    <string name="terminal_blocked">Blocked by terminal policy: %1$s</string>
+    <string name="terminal_blocked_agent_default">agent commands require permission</string>
+    <string name="terminal_menu_clear">Clear output</string>
+    <string name="terminal_menu_close">Close session</string>
+
+    <!-- Terminal 2.0 -->
+    <string name="terminal_sessions_cd">Switch terminal session</string>
+    <string name="terminal_status_exited">Exited (%1$d)</string>
+    <string name="terminal_selection_title">Select text</string>
+    <string name="terminal_action_copy">Copy</string>
+    <string name="terminal_action_select_all">Select all</string>
+    <string name="terminal_action_paste">Paste</string>
+    <string name="terminal_menu_reset">Reset terminal</string>
+    <string name="terminal_menu_settings">Terminal settings</string>
+    <string name="terminal_menu_sync">Sync project files</string>
+    <string name="terminal_sync_in_progress">Syncing project files…</string>
+    <!-- Three independent counts cannot be expressed with one plural resource. -->
+    <string name="terminal_sync_complete" tools:ignore="PluralsCandidate">Synced: %1$d pulled, %2$d pushed, %3$d deleted</string>
+    <string name="terminal_sync_up_to_date">Project files are up to date</string>
+    <plurals name="terminal_sync_conflicts">
+        <item quantity="one">%1$d file changed in both places and was left untouched</item>
+        <item quantity="other">%1$d files changed in both places and were left untouched</item>
+    </plurals>
+    <string name="terminal_sync_no_workspace">Terminal is using a private sandbox: this workspace has no project folder</string>
+    <string name="terminal_sync_storage_missing">Workspace folder is missing; terminal files were not synced</string>
+    <string name="terminal_sync_storage_permission">Workspace access was revoked; terminal files were not synced</string>
+    <string name="terminal_sync_provider_error">Workspace storage could not be read; terminal files were not synced</string>
+    <string name="terminal_sync_failed">Sync failed: %1$s</string>
+    <string name="terminal_sync_unknown_error">unknown error</string>
+    <string name="terminal_sync_scan_incomplete">Some folders could not be read, so deletions were skipped.</string>
+    <plurals name="terminal_sync_skipped">
+        <item quantity="one">%1$d file was skipped.</item>
+        <item quantity="other">%1$d files were skipped.</item>
+    </plurals>
+    <plurals name="terminal_sync_recovered">
+        <item quantity="one">%1$d item from the previous project was set aside.</item>
+        <item quantity="other">%1$d items from the previous project were set aside.</item>
+    </plurals>
+    <string name="terminal_sync_details_title">Sync details</string>
+    <string name="cd_terminal_sync_status">Terminal project sync status. Tap for details.</string>
+    <string name="cd_terminal_screen">Terminal screen</string>
+    <string name="cd_state_active">%1$s active</string>
+    <string name="terminal_key_esc">ESC</string>
+    <string name="terminal_key_tab">TAB</string>
+    <string name="terminal_key_ctrl">CTRL</string>
+    <string name="terminal_key_alt">ALT</string>
+    <string name="terminal_key_up">↑</string>
+    <string name="terminal_key_down">↓</string>
+    <string name="terminal_key_left">←</string>
+    <string name="terminal_key_right">→</string>
+    <string name="terminal_key_slash">/</string>
+    <string name="terminal_key_minus">-</string>
+    <string name="terminal_key_underscore">_</string>
+    <string name="terminal_key_pipe">|</string>
+    <string name="terminal_key_tilde">~</string>
+    <string name="terminal_key_home">HOME</string>
+    <string name="terminal_key_end">END</string>
+    <string name="terminal_key_pgup">PGUP</string>
+    <string name="terminal_key_pgdn">PGDN</string>
+
+    <!-- AI modes -->
+    <string name="ai_mode_chat">Chat</string>
+    <string name="ai_mode_agent">Agent</string>
+    <string name="ai_role_you">You</string>
+    <string name="ai_role_assistant">AI</string>
+    <string name="ai_copy_code">Copy</string>
+    <string name="cd_ai_copy_code">Copy code</string>
+    <string name="ai_code_copied">Code copied.</string>
+    <string name="ai_provider_unavailable">AI provider not connected. Select a provider and configure it in Settings → AI Assistant, then enable AI.</string>
+    <string name="ai_disabled_message">AI Assistant is turned off. Enable it in Settings → AI Assistant.</string>
+    <string name="ai_chat_error">Request failed: %1$s</string>
+    <string name="ai_error_provider_missing">The selected AI provider is no longer installed. Choose a provider in Settings → AI Assistant.</string>
+    <string name="ai_error_provider_unavailable">The AI provider is not ready. Check Settings → AI Assistant.</string>
+    <string name="ai_error_invalid_request">The message could not be sent as an AI request.</string>
+    <string name="ai_error_generation_failed">The AI provider could not complete this request.</string>
+    <string name="ai_error_runtime_unsupported">On-device AI is not supported on this device (the runtime requires an arm64-v8a or x86_64 build).</string>
+    <string name="ai_error_model_incompatible">The imported model format is not supported by the on-device runtime.</string>
+    <string name="ai_error_model_missing">The imported model file is missing. Import it again in Settings → AI Assistant.</string>
+    <string name="ai_error_insufficient_memory">There is not enough free memory to run this model. Close other apps or use a smaller model.</string>
+    <string name="ai_empty_response">The model returned an empty response. Try again or re-import the model.</string>
+    <string name="ai_agent_title" tools:ignore="UnusedResources">Agent Mode</string>
+    <string name="ai_agent_greeting" tools:ignore="UnusedResources">What would you like me to do?</string>
+    <string name="ai_agent_input_hint">Describe a task…</string>
+    <string name="ai_agent_stop">Stop</string>
+    <string name="ai_agent_scope_hint">One model turn per task. Workspace tools run only when you tap them and only read data; the agent cannot edit files or run commands.</string>
+    <string name="ai_agent_workspace_required">Open a project before sending an agent task.</string>
+    <string name="ai_agent_workspace_missing">This project’s folder is unavailable. Recover it from the project list and try again.</string>
+    <string name="ai_agent_start_failed">The agent task could not be started.</string>
+    <string name="ai_agent_timed_out">The agent task reached its time limit and was stopped.</string>
+    <string name="ai_agent_tools_need_task">Workspace tools become available after the agent completes a response.</string>
+    <string name="ai_agent_tool_busy">Wait for the running tool to finish.</string>
+    <string name="ai_agent_tool_file_required">Enter a file name inside the workspace.</string>
+    <string name="ai_agent_tool_no_open_file">Open a file in the editor before using this tool.</string>
+    <string name="ai_agent_tool_unsupported">That workspace tool is not available.</string>
+    <string name="ai_agent_tool_output_label">Tool output</string>
+    <string name="ai_agent_tools_label">Workspace tools (read-only)</string>
+    <string name="ai_agent_tool_read_file">Read file</string>
+    <string name="ai_agent_tool_workspace_info">Workspace info</string>
+    <string name="ai_agent_tool_inspect">Open file</string>
+    <string name="ai_agent_tool_read_title">Reading %1$s</string>
+    <string name="ai_agent_tool_info_title">Inspecting workspace</string>
+    <string name="ai_agent_tool_inspect_title">Inspecting open file</string>
+    <string name="ai_agent_tool_file_dialog_title">Read workspace file</string>
+    <string name="ai_agent_tool_file_hint">File name in the workspace root</string>
+    <string name="ai_agent_tool_file_action">Read</string>
+    <string name="ai_agent_activity_task">Task submitted</string>
+    <string name="ai_agent_activity_waiting">Waiting for the model</string>
+    <string name="ai_agent_activity_context">Reading attached context</string>
+    <string name="ai_agent_activity_completed">Response received</string>
+    <string name="ai_agent_activity_failed">Task failed</string>
+    <string name="ai_agent_activity_stopped">Stopped</string>
+    <string name="ai_agent_activity_approval">Approval: %1$s</string>
+    <string name="ai_agent_approval_title">Allow this tool?</string>
+    <string name="ai_agent_approval_tool">Tool: %1$s</string>
+    <string name="ai_agent_approval_permission">Permission: %1$s</string>
+    <string name="ai_agent_approval_target">File: %1$s</string>
+    <string name="ai_agent_approval_reason">Reason: %1$s</string>
+    <string name="ai_agent_approval_allow">Allow</string>
+    <string name="ai_agent_approval_deny">Deny</string>
+    <string name="ai_agent_permission_workspace_read">Read files in this project</string>
+    <string name="ai_step_done">✓</string>
+    <string name="ai_step_running">●</string>
+    <string name="ai_step_pending">○</string>
+    <string name="ai_step_failed">✗</string>
+
+    <!-- AI Chat screen -->
+    <string name="ai_chat_empty_hint">Ask questions about your project, code, errors, or development tasks.</string>
+    <string name="ai_suggest_explain_project">Explain this project</string>
+    <string name="ai_suggest_find_bug">Find a bug</string>
+    <string name="ai_suggest_explain_selected">Explain selected code</string>
+    <string name="ai_suggest_help_feature">Help me build a feature</string>
+    <string name="ai_generating">Generating…</string>
+    <string name="cd_ai_mode_chat">Chat mode</string>
+    <string name="cd_ai_mode_agent">Agent mode</string>
+    <string name="cd_ai_error_dismiss">Dismiss error</string>
+    <string name="cd_ai_stop_chat">Stop generating</string>
+
+    <!-- AI Agent screen -->
+    <string name="ai_agent_empty_hint">Describe a development task and the agent can work through it.</string>
+    <string name="ai_task_fix_bug">Fix a bug</string>
+    <string name="ai_task_create_component">Create a component</string>
+    <string name="ai_task_refactor_code">Refactor code</string>
+    <string name="ai_task_run_tests">Run tests</string>
+    <string name="ai_task_analyze_error">Analyze an error</string>
+    <string name="ai_agent_progress">Progress</string>
+    <string name="ai_status_idle">Idle</string>
+    <string name="ai_status_running">Running</string>
+    <string name="ai_status_waiting">Waiting for confirmation</string>
+    <string name="ai_status_completed">Completed</string>
+    <string name="ai_status_failed">Failed</string>
+    <string name="ai_status_stopped">Stopped</string>
+    <string name="ai_agent_command_label">Running command</string>
+    <string name="ai_agent_view_terminal">View Terminal</string>
+    <string name="cd_ai_view_terminal">View terminal</string>
+    <string name="cd_ai_stop_agent">Stop agent</string>
+    <string name="ai_agent_confirm_modify">Agent wants to modify</string>
+    <string name="ai_agent_confirm_changes">Changes:</string>
+    <string name="ai_confirmation_review">Review</string>
+    <string name="ai_confirmation_reject">Reject</string>
+    <string name="ai_confirmation_apply">Apply</string>
+    <string name="cd_ai_review_changes">Review changes</string>
+    <string name="cd_ai_reject_changes">Reject changes</string>
+    <string name="cd_ai_apply_changes">Apply changes</string>
+    <string name="ai_confirmation_rejected">Request rejected.</string>
+    <string name="ai_confirmation_applied">Confirmation recorded. Automatic file edits are not available in this build.</string>
+    <string name="ai_agent_command_format">$ %1$s</string>
+    <string name="ai_context_label">Context</string>
+    <string name="ai_context_editor">Open editor file</string>
+    <string name="ai_context_selection">Selected code</string>
+    <string name="ai_context_selection_label">Selection in %1$s</string>
+    <string name="ai_context_file_outside">That file belongs to a different workspace.</string>
+    <string name="ai_context_busy">Wait for the current response to finish.</string>
+    <string name="ai_context_files">Project files</string>
+    <string name="ai_context_terminal">Terminal output</string>
+    <string name="ai_context_remove">Remove context</string>
+    <string name="ai_context_added">Context added: %1$s</string>
+    <string name="ai_context_replaced">Context updated: %1$s</string>
+    <string name="ai_context_files_added">%1$d files added as context.</string>
+    <string name="ai_context_no_open_file">Open a file in the editor first.</string>
+    <string name="ai_context_no_selection">Select code in the editor first.</string>
+    <string name="ai_context_editor_unavailable">The editor is not available right now.</string>
+    <string name="ai_context_workspace_missing">Open a project to share its files.</string>
+    <string name="ai_context_no_terminal">No terminal session is available for this project.</string>
+    <string name="ai_context_terminal_empty">The terminal has no output to share yet.</string>
+    <string name="ai_context_terminal_unreadable">The terminal output could not be read.</string>
+    <string name="ai_context_pick_title">Add project files</string>
+    <string name="ai_context_pick_root">Workspace root</string>
+    <string name="ai_context_pick_up">Up</string>
+    <string name="ai_context_pick_add">Add</string>
+    <string name="ai_context_pick_add_count">Add (%1$d)</string>
+    <string name="ai_context_pick_empty">No supported text files in this folder.</string>
+    <string name="ai_context_pick_unavailable">This folder can’t be read. Storage access may have been revoked.</string>
+    <string name="ai_context_none_included">None of the selected context could be included: %1$s</string>
+    <string name="ai_context_partial_included">%1$d of %2$d context items included. Not included: %3$s</string>
+    <string name="ai_context_failed">Could not prepare the selected context.</string>
+    <string name="ai_context_reason_unavailable">nothing available</string>
+    <string name="ai_context_reason_missing">file no longer exists</string>
+    <string name="ai_context_reason_no_permission">workspace permission missing</string>
+    <string name="ai_context_reason_unreadable">could not be read</string>
+    <string name="ai_context_reason_changed">content changed after selection</string>
+    <string name="ai_context_reason_excluded">excluded as sensitive</string>
+    <string name="ai_context_reason_unsupported">unsupported or binary file</string>
+    <string name="ai_context_reason_empty">file is empty</string>
+    <string name="ai_context_reason_omitted">context size limit reached</string>
+    <string name="ai_context_reason_out_of_scope">belongs to another workspace</string>
+    <string name="ai_context_reason_cancelled">cancelled</string>
+    <string name="ai_attach_files">Attach files…</string>
+    <string name="ai_attach_no_picker">No system document picker is available on this device.</string>
+    <string name="ai_attach_reading">Reading files…</string>
+    <string name="ai_attach_busy">Wait until the selected files finish reading.</string>
+    <string name="ai_attach_added_detail">Added %1$s (%2$s)</string>
+    <string name="ai_attach_document_label">%1$s · %2$s</string>
+    <string name="ai_attach_skipped">%1$s not attached: %2$s</string>
+    <string name="ai_attach_too_many">Only the first %1$d files were read.</string>
+    <string name="ai_attach_batch_limit">Adding it would exceed the %1$d-character attachment limit; remove an attachment first.</string>
+    <string name="ai_attach_reason_image">images are not supported by the AI request path yet</string>
+    <string name="ai_attach_reason_pdf">PDF text extraction is not available in this build</string>
+    <string name="ai_attach_reason_binary">binary content — only plain text and source files are supported</string>
+    <string name="ai_attach_reason_empty">the file is empty</string>
+    <string name="ai_attach_reason_too_large">larger than the %1$d-character attachment limit</string>
+    <string name="ai_attach_reason_encoding">the text encoding could not be read</string>
+    <string name="ai_attach_reason_unreadable">the file could not be read</string>
+    <string name="ai_attach_reason_no_permission">access was denied</string>
+    <string name="ai_attach_reason_missing">the file no longer exists</string>
+    <string name="ai_attach_reason_sensitive">file names that may contain credentials are blocked</string>
+
+    <!-- AI active configuration -->
+    <string name="ai_active_config_empty">No AI provider selected — tap to configure</string>
+    <string name="ai_active_config_loading">Loading this workspace\'s AI configuration…</string>
+    <string name="ai_active_config_provider">%1$s</string>
+    <string name="ai_active_config_full">%1$s · %2$s · %3$s</string>
+    <string name="ai_active_config_full_no_performance">%1$s · %2$s · performance not supported</string>
+    <string name="ai_perf_fast">Fast</string>
+    <string name="ai_perf_balanced">Balanced</string>
+    <string name="ai_perf_deep">Deep</string>
+    <string name="ai_config_dialog_title">Workspace AI</string>
+    <string name="ai_config_provider">Provider</string>
+    <string name="ai_config_model">Model</string>
+    <string name="ai_config_performance">Performance</string>
+    <string name="ai_config_use_app_default">App default (%1$s)</string>
+    <string name="ai_config_model_default">Provider default</string>
+    <string name="ai_config_model_unavailable">This provider has no model selection</string>
+    <string name="ai_config_performance_unavailable">Not supported — this provider ignores performance levels</string>
+    <string name="ai_config_performance_app_default">App default (%1$s)</string>
+    <string name="ai_config_note">This selection is saved for this workspace. API keys are configured once in Settings → AI Assistant and are never copied into workspace files.</string>
+    <string name="ai_config_saved">Workspace AI settings saved.</string>
+    <string name="ai_config_save">Save</string>
+    <string name="ai_config_workspace_required">Open a project to configure workspace AI settings.</string>
+    <string name="ai_config_save_failed">Could not save the workspace AI settings. Try again.</string>
+    <string name="ai_config_still_loading">This workspace\'s AI configuration is still loading. Try again in a moment.</string>
+    <string name="ai_config_provider_requires_key">%1$s (API key required)</string>
+
+    <!-- Settings: main screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_general">GENERAL</string>
+    <string name="settings_section_editor">EDITOR</string>
+    <string name="settings_section_ai">AI ASSISTANT</string>
+    <string name="settings_section_projects">PROJECT &amp; WORKSPACE</string>
+    <string name="settings_section_storage">STORAGE</string>
+    <string name="settings_section_plugins">PLUGINS</string>
+    <string name="settings_section_terminal">TERMINAL</string>
+    <string name="settings_section_about">ABOUT</string>
+
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_appearance_sub">Theme, colors, and interface appearance</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_sub">English (only available language)</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_notifications_sub">AI completion alerts and delivery status</string>
+    <string name="settings_editor">Editor</string>
+    <string name="settings_editor_sub">Code editor behavior and appearance</string>
+    <string name="settings_ai_assistant">AI Assistant</string>
+    <string name="settings_ai_assistant_sub">AI behavior, provider, and assistance settings</string>
+    <string name="settings_ai_permissions">AI Permissions</string>
+    <string name="settings_ai_permissions_sub">Control what AI can access and modify</string>
+    <string name="settings_projects">Projects &amp; Workspaces</string>
+    <string name="settings_projects_sub">Restoration, validation, and list order</string>
+    <string name="settings_storage">Storage</string>
+    <string name="settings_storage_sub">Manage local project storage</string>
+    <string name="settings_plugins">Plugins</string>
+    <string name="settings_plugins_sub">Manage installed plugins and extensions</string>
+    <string name="settings_terminal">Terminal</string>
+    <string name="settings_terminal_sub">Terminal behavior and appearance</string>
+    <string name="settings_about">About NX Code</string>
+    <string name="settings_about_sub">Version, licenses, and application information</string>
+
+    <!-- Settings: screen titles -->
+    <string name="screen_appearance">Appearance</string>
+    <string name="screen_language_settings">Language</string>
+    <string name="screen_notifications_settings">Notifications</string>
+    <string name="screen_editor_settings">Editor</string>
+    <string name="screen_ai_settings">AI Assistant</string>
+    <string name="screen_projects_settings">Projects &amp; Workspaces</string>
+    <string name="screen_storage_settings">Storage</string>
+    <string name="screen_terminal_settings">Terminal</string>
+    <string name="screen_plugins_settings">Plugins</string>
+    <string name="screen_about">About NX Code</string>
+
+    <!-- Settings: appearance -->
+    <string name="appearance_section_theme">Theme</string>
+    <string name="appearance_theme_system">System default</string>
+    <string name="appearance_theme_light">Light</string>
+    <string name="appearance_theme_dark">Dark</string>
+    <string name="appearance_section_accent">Accent Color</string>
+    <string name="appearance_accent_blue">Blue</string>
+    <string name="appearance_accent_teal">Teal</string>
+    <string name="appearance_accent_green">Green</string>
+    <string name="appearance_accent_indigo">Indigo</string>
+    <string name="appearance_accent_orange">Orange</string>
+    <string name="appearance_accent_dynamic_note">Dynamic Colors overrides the accent color</string>
+    <string name="appearance_section_interface">Interface</string>
+    <string name="appearance_dynamic_colors">Dynamic Colors</string>
+    <string name="appearance_dynamic_colors_sub">Apply wallpaper-based color theming</string>
+    <string name="appearance_dynamic_colors_unsupported">Requires Android 12 or later</string>
+    <string name="appearance_reduce_motion">Reduce Motion</string>
+    <string name="appearance_reduce_motion_sub">Skip splash fades and entrance animations</string>
+
+    <!-- Settings: editor -->
+    <string name="editor_section_editor">EDITOR</string>
+    <string name="editor_word_wrap">Word Wrap</string>
+    <string name="editor_word_wrap_sub">Wrap long lines to the viewport</string>
+    <string name="editor_line_numbers">Show Line Numbers</string>
+    <string name="editor_line_numbers_sub">Display line numbers in the gutter</string>
+    <string name="editor_syntax_highlight">Syntax Highlighting</string>
+    <string name="editor_syntax_highlight_sub">Colorize code according to language syntax</string>
+    <string name="editor_highlight_line">Highlight Current Line</string>
+    <string name="editor_highlight_line_sub">Outline the line the cursor is on</string>
+    <string name="editor_show_whitespace">Show Whitespace</string>
+    <string name="editor_show_whitespace_sub">Render spaces and tabs visibly</string>
+    <string name="editor_auto_indent">Auto Indent</string>
+    <string name="editor_auto_indent_sub">Indent new lines automatically</string>
+    <string name="editor_auto_save">Auto Save</string>
+    <string name="editor_auto_save_sub">Save changes automatically</string>
+    <string name="editor_section_behavior">BEHAVIOR</string>
+    <string name="editor_auto_close_brackets">Auto Close Brackets</string>
+    <string name="editor_auto_close_brackets_sub">Insert closing brackets automatically</string>
+    <string name="editor_auto_close_quotes">Auto Close Quotes</string>
+    <string name="editor_auto_close_quotes_sub">Insert closing quotes automatically</string>
+    <string name="editor_format_on_save">Format on Save</string>
+    <string name="editor_format_on_save_sub">Format the file when saving</string>
+    <string name="editor_section_display">DISPLAY</string>
+    <string name="editor_font_size">Editor Font Size</string>
+    <string name="editor_font_size_value">%1$d sp</string>
+    <string name="editor_font_size_cd_decrease">Decrease editor font size</string>
+    <string name="editor_font_size_cd_increase">Increase editor font size</string>
+    <string name="editor_font_size_bounds">Allowed font size range: 10 to 24 sp</string>
+    <string name="editor_font_family">Editor Font</string>
+    <string name="editor_font_inter">Inter</string>
+    <string name="editor_font_monospace">System monospace</string>
+    <string name="editor_tab_size">Tab Size</string>
+    <string name="editor_tab_size_2">2</string>
+    <string name="editor_tab_size_4">4</string>
+    <string name="editor_tab_size_8">8</string>
+    <string name="editor_indentation">Indentation</string>
+    <string name="editor_indent_spaces">Spaces</string>
+    <string name="editor_indent_tabs">Tabs</string>
+
+    <!-- Settings: language -->
+    <string name="language_section">APP LANGUAGE</string>
+    <string name="language_english">English</string>
+    <string name="language_only_available">Only available language</string>
+    <string name="language_note">English is the only language included in this build. NX Code uses it regardless of your device language and never changes your device settings, so the system default resolves to English. Additional languages will appear only when complete translations are available.</string>
+
+    <!-- Settings: notifications -->
+    <string name="notifications_section">NOTIFICATIONS</string>
+    <string name="notifications_master">Enable Notifications</string>
+    <string name="notifications_master_sub">Master switch for every NX Code notification</string>
+    <string name="notifications_ai">AI Assistant</string>
+    <string name="notifications_ai_sub">Alert when a chat or agent turn finishes or fails</string>
+    <string name="notifications_status_title">System Notification Status</string>
+    <string name="notifications_status_ready">Ready — notifications can be delivered</string>
+    <string name="notifications_status_master_off">Off — the master switch turns every notification off</string>
+    <string name="notifications_status_permission">Blocked — notification permission is not granted. Tap to open Android settings.</string>
+    <string name="notifications_status_app_disabled">Blocked — notifications are turned off for NX Code. Tap to open Android settings.</string>
+    <string name="notifications_status_channel_disabled">Blocked — the AI Assistant channel is turned off. Tap to open Android settings.</string>
+    <string name="notifications_status_settings_unavailable">Android notification settings are not available on this device</string>
+    <string name="notifications_note">Only the AI assistant produces notifications right now: a chat or agent turn finishing or failing. The text is fixed and never contains prompts, replies, source code, file names or workspace names, so an alert shown on the lock screen cannot leak project content. The AI panel is not notified while you are looking at it. Android 13 and later asks for notification permission the first time you enable notifications here.</string>
+    <string name="notifications_section_planned">PLANNED</string>
+    <string name="notifications_planned_build">Build and Test Tasks</string>
+    <string name="notifications_planned_build_sub">Planned — build and test jobs do not run in the background yet</string>
+    <string name="notifications_planned_downloads">Downloads</string>
+    <string name="notifications_planned_downloads_sub">Planned — model and plugin imports finish before leaving their screen</string>
+
+    <!-- Notification channel and content -->
+    <string name="notification_channel_ai">AI Assistant</string>
+    <string name="notification_channel_ai_desc">Alerts when an AI chat or agent turn finishes or fails</string>
+    <string name="notification_ai_completed_title">AI response ready</string>
+    <string name="notification_ai_completed_text">The assistant finished its response. Tap to open it.</string>
+    <string name="notification_ai_failed_title">AI request failed</string>
+    <string name="notification_ai_failed_text">The assistant could not finish. Tap to see the error.</string>
+
+    <!-- Settings: AI -->
+    <string name="ai_settings_section_general">GENERAL</string>
+    <string name="ai_settings_enable">Enable AI Assistant</string>
+    <string name="ai_settings_enable_sub">Saved preference; requests still need an available provider</string>
+    <string name="ai_settings_status_title">Status</string>
+    <string name="ai_settings_status_off">Off — no AI requests are made.</string>
+    <string name="ai_settings_status_no_provider">Unavailable — no AI provider is installed.</string>
+    <string name="ai_settings_status_provider_not_selected">Unavailable — select an AI provider.</string>
+    <string name="ai_settings_status_provider_missing">Unavailable — the saved provider is not installed.</string>
+    <string name="ai_settings_status_provider_unavailable">Unavailable — %1$s is not ready.</string>
+    <string name="ai_settings_status_ready">Provider available — %1$s is ready.</string>
+    <string name="ai_settings_default_mode">Default Mode</string>
+    <string name="ai_settings_section_provider">PROVIDER</string>
+    <string name="ai_settings_provider">AI Provider</string>
+    <string name="ai_settings_provider_none">No provider available</string>
+    <string name="ai_settings_provider_none_selected">No provider selected</string>
+    <string name="ai_settings_provider_missing_saved">Saved provider is not installed</string>
+    <string name="ai_settings_provider_unavailable_format">%1$s (unavailable)</string>
+    <string name="ai_settings_provider_ready_format">%1$s</string>
+    <string name="ai_settings_provider_picker_title">Select AI provider</string>
+    <string name="ai_settings_no_provider_message">NX Code never bundles or downloads models. Import a compatible .litertlm file below to enable on-device chat, or select a remote provider and add its API key.</string>
+    <string name="ai_settings_provider_unavailable_toast">Provider selected. Add its API key below to enable requests.</string>
+    <string name="ai_settings_provider_local_unavailable_toast">Provider selected. Import a model below to enable requests.</string>
+    <string name="ai_settings_api_key">API Key</string>
+    <string name="ai_settings_api_key_missing">Not configured — add a key to enable this provider</string>
+    <string name="ai_settings_api_key_saved">Configured — stored encrypted on this device</string>
+    <string name="ai_settings_api_key_dialog_title">%1$s API key</string>
+    <string name="ai_settings_api_key_hint">Paste the API key</string>
+    <string name="ai_settings_api_key_save">Save</string>
+    <string name="ai_settings_api_key_remove">Remove</string>
+    <string name="ai_settings_api_key_saved_toast">API key stored securely.</string>
+    <string name="ai_settings_api_key_removed_toast">API key removed.</string>
+    <string name="ai_settings_api_key_failed">The API key could not be stored securely.</string>
+    <string name="ai_settings_api_key_empty">Enter an API key.</string>
+    <string name="ai_settings_api_key_remove_title">Remove API key?</string>
+    <string name="ai_settings_api_key_remove_message">Requests to this provider will fail until a new key is added.</string>
+    <string name="ai_settings_performance">Performance</string>
+    <string name="ai_settings_performance_value_format">%1$s — %2$s</string>
+    <string name="ai_settings_performance_unsupported">Not supported — this provider ignores performance levels</string>
+    <string name="ai_settings_performance_picker_title">Default performance level</string>
+    <string name="ai_settings_perf_fast">Fast</string>
+    <string name="ai_settings_perf_balanced">Balanced</string>
+    <string name="ai_settings_perf_deep">Deep</string>
+    <string name="ai_settings_perf_fast_desc">Shortest answers, lowest latency</string>
+    <string name="ai_settings_perf_balanced_desc">Normal answers (recommended)</string>
+    <string name="ai_settings_perf_deep_desc">More reasoning, slower responses</string>
+    <string name="ai_settings_model_picker_title">Select model</string>
+    <string name="ai_settings_model_default_format">Provider default (%1$s)</string>
+    <string name="ai_settings_cloud_note">Remote providers send your messages and attached context over HTTPS to the provider you select. API keys use Android Keystore-backed encryption. Local AI sends nothing off the device.</string>
+    <string name="ai_settings_import_model">Local Model</string>
+    <string name="ai_settings_import_model_hint">No model imported — tap to choose a .litertlm file</string>
+    <string name="ai_settings_import_modeling">Importing and verifying model…</string>
+    <string name="ai_settings_import_model_ready_format">%1$s — %2$s</string>
+    <string name="ai_settings_import_model_failed">Import failed. Tap to try another .litertlm file.</string>
+    <string name="ai_settings_import_model_unavailable">Model import is not available</string>
+    <string name="ai_settings_import_error_unsupported">Import failed — only .litertlm model files are supported.</string>
+    <string name="ai_settings_import_error_empty">Import failed — the selected file is empty.</string>
+    <string name="ai_settings_import_error_read">Import failed — the file could not be read.</string>
+    <string name="ai_settings_import_error_storage">Import failed — not enough free storage.</string>
+    <string name="ai_settings_import_error_corrupt">Import failed — the file failed integrity verification.</string>
+    <string name="ai_settings_import_error_unavailable">Model import is not available right now.</string>
+    <string name="ai_settings_import_error_unknown">Import failed — the model could not be installed.</string>
+    <string name="ai_settings_import_success">Model imported and verified.</string>
+    <string name="ai_settings_model">Model</string>
+    <string name="ai_settings_model_no_provider">No provider connected</string>
+    <string name="ai_settings_model_unavailable">Model selection is not available</string>
+    <string name="ai_settings_model_stale_format">%1$s (not available — refresh or choose another model)</string>
+    <string name="ai_settings_model_stale_entry_format">%1$s (not available)</string>
+    <string name="ai_settings_refresh_models">Refresh Models</string>
+    <string name="ai_settings_refresh_models_sub">Check which models this API key can use</string>
+    <string name="ai_settings_refresh_models_checking">Checking available models…</string>
+    <string name="ai_settings_refresh_models_success_format">%1$d compatible models found.</string>
+    <string name="ai_settings_refresh_models_none">No models that support text generation were returned. Try again later.</string>
+    <string name="ai_settings_refresh_models_failed_title">Could not refresh models</string>
+    <string name="ai_settings_refresh_models_no_key">Add an API key before refreshing models.</string>
+    <string name="ai_settings_refresh_models_no_compatible">No compatible models are available. Refresh models or choose another provider.</string>
+    <string name="ai_settings_section_context">CONTEXT</string>
+    <string name="ai_settings_project_context">Project Context</string>
+    <string name="ai_settings_project_context_sub">Attach the current workspace name to AI requests</string>
+    <string name="ai_settings_include_open_file">Include Open File</string>
+    <string name="ai_settings_include_open_file_sub">Add the file open in the editor to every message, unsaved edits included</string>
+    <string name="ai_settings_include_project_files">Include Project Files</string>
+    <string name="ai_settings_include_project_files_sub">Add the project files chosen with Add project files to every message</string>
+    <string name="ai_context_chip_open_file_auto">Open file (auto)</string>
+    <string name="ai_context_chip_project_files_auto">Project files: %1$d (auto)</string>
+    <string name="ai_settings_section_permissions">PERMISSIONS</string>
+    <string name="ai_settings_permissions">AI Permissions</string>
+    <string name="ai_settings_permissions_sub">Manage agent tool permissions</string>
+    <string name="ai_settings_require_confirmation">Require Confirmation</string>
+    <string name="ai_settings_require_confirmation_sub">Ask before each agent tool run, even when the permission is saved</string>
+    <string name="ai_settings_note">Local models run entirely on-device. Remote providers are contacted only when you select one and add its API key. Agent Mode sends one task turn to the selected provider; its workspace tools are read-only and run only when you invoke them.</string>
+
+    <!-- Settings: AI permissions -->
+    <string name="ai_perm_section_project">PROJECT ACCESS</string>
+    <string name="ai_perm_read">Read Project Files</string>
+    <string name="ai_perm_read_sub">Allow implemented read-only agent tools to inspect project files.</string>
+    <string name="ai_perm_write">Write Project Files</string>
+    <string name="ai_perm_write_sub">Unavailable — no file-writing tool is implemented.</string>
+    <string name="ai_perm_section_terminal">TERMINAL</string>
+    <string name="ai_perm_run">Run Terminal Commands</string>
+    <string name="ai_perm_run_sub">Unavailable — no terminal tool is implemented.</string>
+    <string name="ai_perm_destructive">Execute Destructive Commands</string>
+    <string name="ai_perm_destructive_sub">Unavailable — no destructive tool is implemented.</string>
+    <string name="ai_perm_section_external">EXTERNAL ACCESS</string>
+    <string name="ai_perm_network">Allow Network Requests</string>
+    <string name="ai_perm_network_sub">Unavailable — no network tool is implemented.</string>
+    <string name="ai_perm_status_ai_off">AI Assistant is turned off. Saved permissions are kept but not applied until AI is enabled.</string>
+    <string name="ai_perm_note">Permissions are deny-by-default. Only read-only workspace tools exist in this build, and the agent calls them only when you invoke a tool and approve its permission.</string>
+
+    <!-- Settings: projects -->
+    <string name="projects_section_restoration">WORKSPACE RESTORATION</string>
+    <string name="projects_remember_last">Remember Last Project</string>
+    <string name="projects_remember_last_sub">Reopen the last project on launch</string>
+    <string name="projects_restore_files">Restore Last Open Files</string>
+    <string name="projects_restore_files_sub">Reopen tabs from your last session. Unsaved edits are still recovered.</string>
+    <string name="projects_show_missing">Show Missing Projects</string>
+    <string name="projects_show_missing_sub">Keep projects whose folder is unavailable</string>
+    <string name="projects_section_list">PROJECT LIST</string>
+    <string name="projects_sort_by">Sort Projects By</string>
+    <string name="projects_sort_last_opened">Last Opened</string>
+    <string name="projects_sort_status">Status</string>
+
+    <!-- Settings: workspace -->
+    <string name="workspace_validate">Validate Folders on Startup</string>
+    <string name="workspace_validate_sub">Check workspace storage when NX Code opens</string>
+    <string name="workspace_note">Workspaces are stored locally on this device.</string>
+
+    <!-- Project settings -->
+    <string name="project_settings_section_info">Workspace Info</string>
+    <string name="project_settings_section_storage">Storage</string>
+    <string name="project_settings_section_configuration">Configuration</string>
+    <string name="project_settings_section_settings">Settings</string>
+    <string name="project_settings_row_number">Workspace Number</string>
+    <string name="project_settings_row_id">Workspace ID</string>
+    <string name="project_settings_row_status">Status</string>
+    <string name="project_settings_row_created">Created</string>
+    <string name="project_settings_row_modified">Modified</string>
+    <string name="project_settings_row_last_opened">Last Opened</string>
+    <string name="project_settings_row_location">Location</string>
+    <string name="project_settings_no_values">No values yet</string>
+    <string name="project_settings_section_project">Project Configuration</string>
+    <string name="project_settings_dialog_entry">Entry file</string>
+    <string name="project_settings_entry_hint">index.html</string>
+    <string name="project_settings_entry_default">Not set — Run discovers index.html</string>
+    <string name="project_settings_entry_invalid">Enter a file inside the project, such as index.html.</string>
+    <string name="project_settings_entry_not_html">The entry file must end in .html or .htm.</string>
+    <string name="project_settings_entry_missing">That file doesn’t exist in this project yet.</string>
+    <string name="project_settings_no_type_settings">No project-specific settings are available for %1$s projects yet.</string>
+    <string name="project_settings_config_readonly">Read-only values recorded when this project was created or last changed.</string>
+    <string name="project_settings_dialog_name">Project name</string>
+    <string name="project_settings_dialog_description">Description</string>
+    <string name="project_settings_save">Save</string>
+    <string name="toast_settings_saved">Project settings saved.</string>
+
+    <!-- Settings: storage -->
+    <string name="storage_section_overview">STORAGE OVERVIEW</string>
+    <string name="storage_info_unavailable">Storage information unavailable</string>
+    <string name="storage_location_not_set">No storage location set</string>
+    <string name="storage_location_status_checking">Checking access…</string>
+    <string name="storage_location_status_ok">Connected</string>
+    <string name="storage_location_status_no_permission">Access revoked</string>
+    <string name="storage_location_status_missing">Folder unavailable</string>
+    <string name="storage_location_status_unavailable">Couldn’t check folder</string>
+    <string name="storage_location_status_not_set">Not configured</string>
+    <string name="storage_location_guidance_not_set">Choose a folder before creating projects.</string>
+    <string name="storage_location_guidance_no_permission">NX Code no longer has access to this folder. Choose the same folder again to restore access, or pick another location. Existing projects are never moved, deleted, or treated as empty.</string>
+    <string name="storage_location_guidance_missing">This folder no longer exists. Choose another folder. Registered projects stay listed and their files are not changed.</string>
+    <string name="storage_location_guidance_unavailable">The folder could not be checked right now. No files were changed. Try again or choose another folder.</string>
+    <string name="storage_location_change_note">Changing the location affects projects you create later. Existing project folders keep their own location and permissions; nothing is moved or deleted.</string>
+    <string name="storage_section_location">LOCATION</string>
+    <string name="storage_change_location">Change Location</string>
+    <string name="storage_change_location_sub">Choose the folder used for new projects</string>
+    <string name="storage_section_backup">BACKUP</string>
+    <string name="storage_backup_provider">Backup Folder</string>
+    <string name="storage_backup_provider_value">Choose a folder</string>
+    <string name="storage_backup_status">Status</string>
+    <string name="storage_backup_not_connected">No backup yet</string>
+    <string name="storage_backup_now">Backup Now</string>
+    <string name="storage_restore_backup">Restore Backup</string>
+    <string name="storage_backup_note">Workspace backups include registered workspace metadata, editor tabs, and recoverable drafts. App settings (appearance, editor, projects, AI, and terminal preferences) are stored in a separate versioned section and restored only when you choose. Project files, storage locations, folder permissions, AI tool permissions, plugin permissions, and credentials are never included. Backups are written only to the folder you choose.</string>
+    <string name="storage_backup_folder_updated">Backup folder updated</string>
+    <string name="storage_backup_last">Last backup %1$s · %2$d workspaces</string>
+    <string name="storage_backup_progress_backing_up">Creating backup…</string>
+    <string name="storage_backup_progress_reading">Reading backup…</string>
+    <string name="storage_backup_progress_restoring">Restoring…</string>
+    <string name="backup_dialog_success_title">Backup created</string>
+    <string name="backup_dialog_success_message">%1$s\n\n%2$d workspaces captured.</string>
+    <string name="backup_dialog_success_redacted">%1$d detected secrets were masked.</string>
+    <string name="backup_dialog_success_settings">%1$d app settings were included in a separate section.</string>
+    <string name="backup_dialog_success_settings_redacted">%1$d app settings were left out because they looked like credentials.</string>
+    <string name="backup_dialog_success_warnings">Some data could not be captured:\n%1$s</string>
+    <string name="backup_dialog_error_title">Backup failed</string>
+    <string name="backup_error_permission">Access to the backup folder was denied. Choose the folder again.</string>
+    <string name="backup_error_missing">The backup folder no longer exists. Choose another folder.</string>
+    <string name="backup_error_unavailable">The backup folder is unavailable. Your workspaces were not changed.</string>
+    <string name="backup_error_write">The backup file could not be written. Your workspaces were not changed.</string>
+    <string name="restore_dialog_title">Restore backup</string>
+    <string name="restore_dialog_message">Backup from %1$s\n%2$d workspaces · %3$d can be restored · %4$d conflict(s)\n\nExisting workspaces, folders, and drafts are never overwritten.</string>
+    <string name="restore_dialog_conflicts">Conflicts:\n%1$s</string>
+    <string name="restore_dialog_settings_scope">This backup also contains %1$d app settings (appearance, editor, projects, and AI). They are not applied unless you select the option below.</string>
+    <string name="restore_dialog_settings_partial">%1$d settings in this backup are invalid and will be skipped.</string>
+    <string name="restore_dialog_settings_invalid">This backup’s app settings section is invalid and will not be restored. Workspaces can still be restored.</string>
+    <string name="restore_settings_checkbox">Also restore app settings</string>
+    <string name="restore_settings_only_message">This backup contains no workspaces. It does contain app settings you can restore.</string>
+    <string name="restore_settings_only_action">Restore settings</string>
+    <string name="restore_settings_done">%1$d app settings restored.</string>
+    <string name="restore_settings_none">No app settings were changed.</string>
+    <string name="restore_action_skip">Missing only</string>
+    <string name="restore_action_all">Restore all</string>
+    <string name="restore_action_copy">As copies</string>
+    <string name="restore_dialog_cancel">Cancel</string>
+    <string name="restore_conflict_id">ID</string>
+    <string name="restore_conflict_number">number</string>
+    <string name="restore_conflict_folder">folder</string>
+    <string name="restore_conflict_line">%1$s (%2$s)</string>
+    <string name="restore_skipped_conflict">skipped (conflict)</string>
+    <string name="restore_failure_register">registration failed</string>
+    <string name="backup_restored_name_suffix"> (restored)</string>
+    <string name="restore_empty">This backup contains no workspaces.</string>
+    <string name="restore_dialog_done_title">Restore complete</string>
+    <string name="restore_dialog_done_summary">%1$d restored · %2$d skipped · %3$d failed</string>
+    <string name="restore_dialog_nothing_title">Nothing restored</string>
+    <string name="restore_dialog_issues">Issues:\n%1$s</string>
+    <string name="restore_error_unreadable">The selected file could not be read.</string>
+    <string name="restore_error_too_large">The selected file is too large to be a backup.</string>
+    <string name="restore_error_invalid">This file is not a valid NX Code backup.</string>
+    <string name="restore_error_version">This backup was created by a newer version of NX Code.</string>
+    <string name="restore_error_failed">Restore could not be completed. Existing workspaces were not deleted.</string>
+    <string name="backup_warn_root_missing">folder missing</string>
+    <string name="backup_warn_root_no_permission">folder permission revoked</string>
+    <string name="backup_warn_root_unreadable">folder unreadable</string>
+    <string name="backup_warn_root_not_set">no folder attached</string>
+    <string name="backup_warn_manifest_missing">workspace metadata missing</string>
+    <string name="backup_warn_manifest_unreadable">workspace metadata unreadable</string>
+    <string name="backup_warn_manifest_secret">workspace metadata omitted (secret detected)</string>
+    <string name="backup_warn_session_corrupted">editor tabs damaged</string>
+    <string name="backup_warn_session_unreadable">editor tabs unreadable</string>
+    <string name="backup_warn_drafts_partial">some drafts unreadable</string>
+    <string name="backup_warn_drafts_unreadable">drafts unreadable</string>
+    <string name="backup_warn_secrets">detected secrets masked</string>
+    <string name="backup_warn_restored_copy">restored as separate copy</string>
+    <string name="backup_warn_root_dropped">folder not attached (already in use)</string>
+    <string name="backup_warn_editor_exists">existing drafts kept</string>
+    <string name="backup_warn_editor_write_failed">editor recovery data not restored</string>
+    <string name="backup_warn_unknown">some data unavailable</string>
+    <string name="backup_dialog_ok">OK</string>
+
+    <!-- Settings: terminal -->
+    <string name="terminal_settings_section_shell">SHELL</string>
+    <string name="terminal_settings_shell_title">Shell</string>
+    <string name="terminal_settings_shell_value">System shell (/system/bin/sh)\nNX Code uses the platform shell; alternate shells are not supported.</string>
+    <string name="terminal_settings_section_appearance">APPEARANCE</string>
+    <string name="terminal_settings_font_size">Font Size</string>
+    <string name="terminal_settings_font_size_value">%1$d sp</string>
+    <string name="terminal_settings_cd_decrease">Decrease terminal font size</string>
+    <string name="terminal_settings_cd_increase">Increase terminal font size</string>
+    <string name="terminal_settings_section_cursor">CURSOR</string>
+    <string name="terminal_settings_cursor_style">Cursor Style</string>
+    <string name="terminal_settings_cursor_block">Block</string>
+    <string name="terminal_settings_cursor_underline">Underline</string>
+    <string name="terminal_settings_cursor_bar">Bar</string>
+    <string name="terminal_settings_cursor_note">Sets the default cursor shape; programs can override it while they run.</string>
+    <string name="terminal_settings_cursor_blink">Cursor Blink</string>
+    <string name="terminal_settings_cursor_blink_sub">Animate the terminal cursor</string>
+    <string name="terminal_settings_section_session">SESSION</string>
+    <string name="terminal_settings_scrollback">Scrollback</string>
+    <string name="terminal_settings_scrollback_500">500</string>
+    <string name="terminal_settings_scrollback_1000">1,000</string>
+    <string name="terminal_settings_scrollback_5000">5,000</string>
+    <string name="terminal_settings_scrollback_10000">10,000</string>
+    <string name="terminal_settings_scrollback_note">Applies to new sessions. Existing sessions keep their current history.</string>
+    <string name="terminal_settings_session_note">New sessions always start with a blank screen. Opening a session never clears existing history.</string>
+
+    <!-- Settings: plugins -->
+    <string name="plugins_section_builtin">BUILT-IN</string>
+    <string name="plugins_section_community">COMMUNITY</string>
+    <string name="plugins_note">Built-in plugins ship with NX Code and cannot be disabled or removed.</string>
+    <string name="plugin_java_lang">Java Syntax Highlighting</string>
+    <string name="plugin_java_lang_sub">Java syntax highlighting is built into the core editor — no plugin required.</string>
+    <string name="plugin_web_langs">Web Syntax Highlighting</string>
+    <string name="plugin_web_langs_sub">HTML, CSS, and JavaScript highlighting is built into the core editor — no plugin required.</string>
+    <string name="plugin_website_type">Website Project Type</string>
+    <string name="plugin_website_type_sub">Templates for website projects</string>
+    <string name="plugin_nx_themes">NX Code Themes</string>
+    <string name="plugin_nx_themes_sub">Dark and light IDE themes</string>
+    <string name="plugin_blank">Blank Workspace</string>
+    <string name="plugin_blank_sub">Empty workspace with no starter files</string>
+    <string name="plugin_android">Android App</string>
+    <string name="plugin_android_sub">Android project type with workspace configuration</string>
+    <string name="plugin_node">Node.js</string>
+    <string name="plugin_node_sub">Node.js starter files and workspace configuration</string>
+    <string name="plugin_python">Python</string>
+    <string name="plugin_python_sub">Python starter file and workspace configuration</string>
+    <string name="plugin_markdown_preview">Markdown Preview</string>
+    <string name="plugin_markdown_preview_sub">Preview Markdown files</string>
+    <string name="plugin_git_tools">Git Tools</string>
+    <string name="plugin_git_tools_sub">Git status and history views</string>
+    <string name="plugin_rest_client">REST Client</string>
+    <string name="plugin_rest_client_sub">Send requests from the IDE</string>
+    <string name="plugins_uninstall_title">Uninstall %1$s?</string>
+    <string name="plugins_uninstall_message">This removes the plugin from NX Code.</string>
+    <string name="plugins_uninstall_action">Uninstall</string>
+    <string name="plugins_install_action">Install Plugin…</string>
+    <string name="plugins_install_hint">Choose a local .nxplugin file. Packages contain a validated manifest only; plugin code is not executed in this build.</string>
+    <string name="plugins_install_confirm_title">Install %1$s?</string>
+    <string name="plugins_install_confirm_message">ID: %1$s\nVersion: %2$s · Plugin API v%3$d\nDeclared permissions: %4$s\n\nThe plugin is installed disabled with no permissions granted, and does not activate until you enable it. No plugin code runs.</string>
+    <string name="plugins_install_permissions_none">None</string>
+    <string name="plugins_install_cancelled">Install cancelled.</string>
+    <string name="plugins_install_success">Installed %1$s. Enable it to activate its extensions.</string>
+    <string name="plugins_install_error_title">Cannot install plugin</string>
+    <string name="plugins_install_error_invalid">The selected file is not a valid NX Code plugin package.\n\n%1$s</string>
+    <string name="plugins_install_error_incompatible">This plugin targets a plugin API version that this build does not support.\n\n%1$s</string>
+    <string name="plugins_install_confirm_action">Install</string>
+    <string name="plugins_install_error_duplicate">A plugin with this ID is already installed.</string>
+    <string name="plugins_install_error_reserved">This plugin ID is reserved for a plugin that ships with NX Code.\n\n%1$s</string>
+    <string name="plugins_install_error_permission">NX Code could not read the selected file. Check file access and try again.</string>
+    <string name="plugins_install_error_storage">The plugin could not be written to NX Code storage.\n\n%1$s</string>
+    <string name="plugins_install_error_generic">Installation failed.\n\n%1$s</string>
+    <string name="plugin_status_enabled">Enabled</string>
+    <string name="plugin_status_disabled">Disabled</string>
+    <string name="plugin_status_error">Error</string>
+    <string name="plugin_meta">%1$s · %2$s · v%3$s</string>
+    <string name="plugin_meta_perms">%1$s · %2$s · v%3$s · Permissions: %4$s</string>
+    <string name="plugin_meta_placeholder">%1$s · Not yet implemented</string>
+    <string name="toast_plugin_uninstalled">Uninstalled %1$s.</string>
+    <string name="toast_plugin_op_failed">Plugin operation failed.</string>
+
+    <!-- Plugins: details, updates and permissions -->
+    <string name="screen_plugin_details">Plugin details</string>
+    <string name="plugins_details_action">Details</string>
+    <string name="plugin_detail_identity">IDENTITY</string>
+    <string name="plugin_detail_permissions">PERMISSIONS</string>
+    <string name="plugin_detail_actions">ACTIONS</string>
+    <string name="plugin_detail_id">Plugin ID</string>
+    <string name="plugin_detail_version">Version</string>
+    <string name="plugin_detail_type">Type</string>
+    <string name="plugin_detail_api">Plugin API</string>
+    <string name="plugin_detail_compatibility">Compatibility</string>
+    <string name="plugin_detail_package">Package</string>
+    <string name="plugin_detail_type_builtin">Built-in</string>
+    <string name="plugin_detail_type_community">Community</string>
+    <string name="plugin_detail_api_value">v%1$d · supported v%2$d–v%3$d</string>
+    <string name="plugin_detail_compatible">Compatible with this build</string>
+    <string name="plugin_detail_incompatible">Incompatible with this build</string>
+    <string name="plugin_detail_package_verified">Verified (SHA-256)</string>
+    <string name="plugin_detail_package_missing">Missing — uninstall this record or reinstall the package</string>
+    <string name="plugin_detail_package_modified">Modified — uninstall or reinstall the package</string>
+    <string name="plugin_detail_package_bundled">Bundled with NX Code</string>
+    <string name="plugin_detail_status">Status: %1$s</string>
+    <string name="plugin_detail_error">Error: %1$s</string>
+    <string name="plugin_detail_no_permissions">This plugin declares no permissions.</string>
+    <string name="plugin_detail_permission_note">workspace.read is enforced on every plugin file-API call. workspace.write, workspace.create, terminal.execute and network.access are declarations only in this build: no plugin API consumes them and no plugin code runs.</string>
+    <string name="plugin_detail_revoke_all">Revoke all permissions</string>
+    <string name="plugin_detail_enable">Enable plugin</string>
+    <string name="plugin_detail_disable">Disable plugin</string>
+    <string name="plugin_detail_update">Update from package…</string>
+    <string name="plugin_detail_uninstall">Uninstall plugin</string>
+    <string name="plugin_detail_action_error_title">Plugin action failed</string>
+    <string name="plugin_detail_action_error_message">The plugin operation could not be completed.\n\n%1$s</string>
+    <string name="plugin_detail_builtin_note">Built-in plugins ship with NX Code. They cannot be disabled, updated, or uninstalled.</string>
+    <string name="plugin_detail_missing">This plugin is no longer installed.</string>
+    <string name="plugin_detail_description_missing">Plugin details are unavailable.</string>
+    <string name="plugin_permission_workspace_read_sub">Read files directly under a workspace root. Enforced by the plugin file API.</string>
+    <string name="plugin_permission_workspace_write_sub">Modify workspace files. No write API is exposed in this build; the grant is recorded only.</string>
+    <string name="plugin_permission_workspace_create_sub">Create workspace files or folders. No create API is exposed in this build; the grant is recorded only.</string>
+    <string name="plugin_permission_terminal_execute_sub">Run terminal commands. No command-execution API is exposed in this build; the grant is recorded only.</string>
+    <string name="plugin_permission_network_access_sub">Access the network. No network API is exposed in this build; the grant is recorded only.</string>
+    <string name="toast_plugin_permission_granted">Granted %1$s.</string>
+    <string name="toast_plugin_permission_revoked">Revoked %1$s.</string>
+    <string name="plugins_permission_error_title">Permission not changed</string>
+    <string name="plugins_permission_error_not_declared">This plugin does not declare %1$s, so it cannot be granted.</string>
+    <string name="plugins_permission_error_builtin">Permissions are fixed for built-in plugins.</string>
+    <string name="plugins_permission_error_failed">The permission change could not be saved. Try again.\n\n%1$s</string>
+    <string name="plugins_update_confirm_title">Update %1$s?</string>
+    <string name="plugins_update_reinstall_title">Reinstall %1$s?</string>
+    <string name="plugins_update_confirm_message">Installed: v%1$s\nNew package: v%2$s · Plugin API v%3$d\nDeclared permissions: %4$s\n\nExisting grants are kept only for permissions the new package still declares. Newly declared permissions start ungranted. If the update fails, the installed package and record stay unchanged.</string>
+    <string name="plugins_update_confirm_action">Update</string>
+    <string name="plugins_reinstall_confirm_action">Reinstall</string>
+    <string name="plugins_update_success">Updated %1$s to v%2$s.</string>
+    <string name="plugins_reinstall_success">Reinstalled %1$s v%2$s.</string>
+    <string name="plugins_update_error_title">Cannot update plugin</string>
+    <string name="plugins_update_error_missing_package">The installed package is missing or was modified. Uninstall this plugin record, then install the package again.\n\n%1$s</string>
+    <string name="plugins_update_error_downgrade">The selected package is older than the installed version. Downgrades are not allowed.\n\n%1$s</string>
+    <string name="plugins_update_error_protected">Built-in plugins cannot be updated or replaced.</string>
+    <string name="plugins_update_error_wrong_id">This package contains a different plugin (%1$s). Open that plugin\'s details to update it.</string>
+    <string name="plugins_install_error_protected">This plugin ID belongs to a plugin that ships with NX Code and cannot be installed or replaced.</string>
+    <string name="plugins_install_error_package_state">The installed package for this plugin is missing or was modified. Uninstall the plugin and install it again.\n\n%1$s</string>
+    <string name="plugins_install_error_downgrade">The selected package is older than the installed version. Downgrades are not allowed.\n\n%1$s</string>
+
+    <!-- Project Store / Explore -->
+    <string name="explore_title">Project Store</string>
+    <string name="explore_subtitle">Installed plugins, project templates, and guides — all available offline.</string>
+    <string name="explore_search_hint">Search the Store</string>
+    <string name="explore_category_all">All</string>
+    <string name="explore_category_plugins">Plugins</string>
+    <string name="explore_category_websites">Website scripts</string>
+    <string name="explore_category_apps">Apps</string>
+    <string name="explore_category_resources">Resources</string>
+    <string name="explore_section_installed">INSTALLED PLUGINS (%1$d)</string>
+    <string name="explore_section_discover">DISCOVER (%1$d)</string>
+    <string name="explore_installed_empty">No plugins are installed yet. Install a local .nxplugin package to add one.</string>
+    <string name="explore_installed_empty_query">No installed plugins match this search.</string>
+    <string name="explore_installed_meta">%1$s · %2$s · v%3$s</string>
+    <string name="explore_install_banner_title">Community plugins install from local files</string>
+    <string name="explore_install_banner_message">There is no remote catalog in this build. Choose a .nxplugin package you already have — NX Code validates it first and never executes plugin code.</string>
+    <string name="explore_install_action">Install from file…</string>
+    <string name="explore_manage_action">Manage installed plugins</string>
+    <string name="explore_type_plugin">Plugin</string>
+    <string name="explore_type_website">Website script</string>
+    <string name="explore_type_app">App template</string>
+    <string name="explore_type_resource">Guide</string>
+    <string name="explore_type_template">Template</string>
+    <string name="explore_state_installed">Installed</string>
+    <string name="explore_state_not_installed">Not installed in this build</string>
+    <string name="explore_state_available">Ready to create</string>
+    <string name="explore_state_unavailable">Provider disabled</string>
+    <string name="explore_card_action_new_project">New project</string>
+    <string name="explore_card_action_details">Details</string>
+    <string name="explore_no_results_title">No results for “%1$s”</string>
+    <string name="explore_no_results_message">Try a different term or browse another category.</string>
+    <string name="explore_empty_category">There are no entries in this category.</string>
+    <string name="explore_empty_catalog">The Store catalog is empty.</string>
+    <string name="explore_clear_search">Clear search</string>
+    <string name="explore_loading">Loading Store…</string>
+    <string name="explore_error_title">Couldn’t load the Store</string>
+    <string name="explore_error_message">The local catalog could not be read. Your installed plugins are unchanged.</string>
+    <string name="explore_retry">Retry</string>
+    <string name="explore_plugin_remote_title">%1$s is not available for download</string>
+    <string name="explore_plugin_remote_message">This listing is a catalog preview. Remote catalog downloads are not available in this build, so NX Code cannot fetch or install it for you.\n\nIf you already have the plugin package, you can install it from local storage.</string>
+    <string name="explore_template_unavailable_message">This project type is provided by a plugin that is missing or disabled. Enable it in Settings → Plugins, then try again.</string>
+    <string name="explore_open_plugin_settings">Open plugin settings</string>
+    <string name="explore_details_state">Status: %1$s</string>
+    <string name="explore_close">Close</string>
+
+    <!-- Project Store: bundled catalog entries -->
+    <string name="explore_catalog_markdown_title">Markdown Preview</string>
+    <string name="explore_catalog_markdown_summary">Preview Markdown files with formatted headings, lists, and code.</string>
+    <string name="explore_catalog_git_title">Git Tools</string>
+    <string name="explore_catalog_git_summary">Inspect repository status, history, and diffs inside the IDE.</string>
+    <string name="explore_catalog_rest_title">REST Client</string>
+    <string name="explore_catalog_rest_summary">Send HTTP requests and inspect responses from the workspace.</string>
+    <string name="explore_catalog_plugin_details">%1$s\n\n%2$s\n\nThis community plugin is not included in this build. Install a validated local package to add it; remote downloads are not available.</string>
+    <string name="explore_catalog_website_title">Website Starter</string>
+    <string name="explore_catalog_website_summary">Create a website workspace with HTML, CSS, and JavaScript starter files.</string>
+    <string name="explore_catalog_website_details">Uses the built-in Website project type. Choose a technology, name the project, and NX Code creates the starter files in your storage folder.</string>
+    <string name="explore_catalog_android_title">Android App</string>
+    <string name="explore_catalog_android_summary">Scaffold an Android project with a package name and minimum SDK.</string>
+    <string name="explore_catalog_android_details">Uses the built-in Android project type. The workspace is configured with a package name and minimum SDK; building requires an Android toolchain, which is not bundled.</string>
+    <string name="explore_catalog_node_title">Node.js</string>
+    <string name="explore_catalog_node_summary">Start a Node.js workspace with a JavaScript or TypeScript entry point.</string>
+    <string name="explore_catalog_node_details">Uses the built-in Node.js project type with starter files and workspace configuration.</string>
+    <string name="explore_catalog_python_title">Python</string>
+    <string name="explore_catalog_python_summary">Create a Python workspace with a starter script.</string>
+    <string name="explore_catalog_python_details">Uses the built-in Python project type with a starter file and workspace configuration.</string>
+    <string name="explore_catalog_blank_title">Blank Workspace</string>
+    <string name="explore_catalog_blank_summary">Start with an empty workspace and no starter files.</string>
+    <string name="explore_catalog_blank_details">Uses the built-in Blank project type. Add your own files from the explorer after creating the workspace.</string>
+    <string name="explore_catalog_packages_title">Installing plugin packages</string>
+    <string name="explore_catalog_packages_summary">How validated .nxplugin packages are installed and stored.</string>
+    <string name="explore_catalog_packages_details">A package is a UTF-8 JSON manifest (64 KiB maximum). NX Code validates the manifest, API version, id, and permissions, then stores it privately. Plugin code is never executed in this build. Install from Settings → Plugins or use Install from file in the Store.</string>
+    <string name="explore_catalog_permissions_title">Plugin permissions</string>
+    <string name="explore_catalog_permissions_summary">What each declared plugin permission means in this build.</string>
+    <string name="explore_catalog_permissions_details">Plugins install disabled and ungranted. workspace.read is enforced by the plugin file API. workspace.write, workspace.create, terminal.execute, and network.access are declarations only: no plugin API consumes them and no plugin code runs. Grant or revoke permissions from the plugin details screen.</string>
+
+    <!-- Settings: about -->
+    <string name="about_tagline">Professional development environment for Android</string>
+    <string name="about_version">Version</string>
+    <string name="about_build">Build</string>
+    <string name="about_privacy">Privacy Policy</string>
+    <string name="about_terms">Terms of Service</string>
+    <string name="about_cd_logo">NX Code logo</string>
+    <string name="about_value_unknown">—</string>
+    <string name="about_licenses_sub">Third-party notices included in this build</string>
+
+    <string name="about_section_release">RELEASE</string>
+    <string name="about_section_information">INFORMATION AND LEGAL</string>
+    <string name="about_check_updates">Check for Updates</string>
+    <string name="about_check_updates_unavailable">Not configured — this build has no update source to query</string>
+    <string name="about_whats_new">What\'s New</string>
+    <string name="about_whats_new_sub">What ships in the version you have installed</string>
+    <string name="about_follow_us">Follow Us</string>
+    <string name="about_follow_us_unavailable">Not configured — no official social accounts are recorded</string>
+    <string name="about_privacy_unavailable">Not configured — no privacy policy is published for this build</string>
+    <string name="about_terms_unavailable">Not configured — no terms document is published for this build</string>
+    <string name="about_documentation_unavailable">Not configured — no documentation site is published for this build</string>
+
+    <string name="about_us">About Us</string>
+    <string name="about_us_body">NX Code is a local-first development environment for Android. Projects, files, terminals and settings live on your device, and no feature requires an account or a sign-in. Cloud AI providers and the optional local model are things you configure, not things you need in order to work.</string>
+    <string name="about_us_publisher">Publisher: com.nexbytex.nxcode (the application ID this build is signed under)</string>
+    <string name="about_us_unrecorded">No legal entity, postal address or team roster is recorded for this build, so none is claimed here. Official project information is maintained in the about_us_* strings.</string>
+
+    <string name="about_report_problem_sub">Build a diagnostic summary you can send yourself</string>
+    <string name="about_report_problem_note">No support address is configured for this build, so NX Code cannot submit this report for you. Copy the summary below and send it through whichever channel you use.</string>
+    <string name="about_copy">Copy</string>
+    <string name="about_close">Close</string>
+    <string name="about_report_copied">Diagnostic summary copied to the clipboard</string>
+    <string name="about_report_copy_failed">Could not reach the clipboard on this device</string>
+
+    <!-- About: local diagnostic report. Everything here is read from this device and
+         this package; no project contents, file paths or credentials are included. -->
+    <string name="about_report_title">NX Code diagnostic report</string>
+    <string name="diag_field_app">App</string>
+    <string name="diag_field_version">Version</string>
+    <string name="diag_field_build">Build number</string>
+    <string name="diag_field_android">Android</string>
+    <string name="diag_field_device">Device</string>
+    <string name="diag_field_language">System language</string>
+    <string name="diag_field_theme">Theme</string>
+    <string name="diag_field_motion">Reduce motion</string>
+    <string name="diag_field_storage">Storage folder</string>
+    <string name="diag_field_generated">Generated (UTC)</string>
+    <string name="diag_state_configured">Configured</string>
+    <string name="diag_state_not_configured">Not configured</string>
+    <string name="diag_state_on">On</string>
+    <string name="diag_state_off">Off</string>
+
+    <string name="screen_whats_new">What\'s New</string>
+    <string name="whats_new_release_title">Version %1$s (build %2$s)</string>
+    <string name="whats_new_shipped">In this build</string>
+    <string name="whats_new_scope_note">These notes describe the build installed on this device. NX Code keeps no release archive on the device, so earlier versions are not listed and nothing here is reconstructed from memory.</string>
+    <string-array name="whats_new_highlights">
+        <item>Projects home with a registered workspace list, sorting, search and recovery for folders that move or go missing.</item>
+        <item>File explorer over Storage Access Framework, so every operation works on content URIs rather than raw paths.</item>
+        <item>Code editor with tabs, autosaved drafts, undo/redo per tab, find and replace, zoom, syntax highlighting and a coding-character toolbar.</item>
+        <item>Terminal sessions bound to the selected folder, with session switching and adjustable font and cursor.</item>
+        <item>Web preview for site-type projects, with refresh and open-external.</item>
+        <item>Plugin platform with signed-manifest installation, permission grants, updates and an in-app Project Store.</item>
+        <item>AI assistant and AI agent, backed by either a remote provider you configure or a local model you import.</item>
+        <item>Settings for appearance, editor, terminal, AI, storage backup and restore, plugins, notifications and language.</item>
+        <item>Navy glass interface with light and dark themes, five accent colours and a reduce-motion path.</item>
+    </string-array>
+
+    <string name="settings_documentation">Documentation</string>
+    <string name="settings_report_problem">Report a Problem</string>
+    <string name="settings_licenses">Open Source Licenses</string>
+
+    <!-- Settings: third-party licenses -->
+    <string name="screen_licenses">Open Source Licenses</string>
+    <string name="licenses_scope_note">This list covers the third-party components documented for this build. It is not a complete dependency inventory: libraries may bundle additional notices inside their published artifacts.</string>
+    <string name="licenses_loading">Loading third-party notices…</string>
+    <string name="licenses_load_failed">Third-party notices could not be loaded from this build.</string>
+    <string name="settings_default_project_location">Default Project Location</string>
+
+    <string name="settings_stepper_decrease">-</string>
+    <string name="settings_stepper_increase">+</string>
+
+    <!-- Workspace registry: statuses -->
+    <string name="status_unverified">Unverified</string>
+    <string name="status_invalid">Invalid metadata</string>
+    <string name="status_recoverable">Reconnect needed</string>
+
+    <!-- Workspace registry: operation errors -->
+    <string name="workspace_error_no_storage">Choose a storage location first.</string>
+    <string name="workspace_error_permission">Storage permission was denied. Choose the folder again.</string>
+    <string name="workspace_error_storage">Storage operation failed. Check the folder and try again.</string>
+    <string name="workspace_error_name">Enter a project name.</string>
+    <string name="workspace_error_manifest">This folder has invalid workspace metadata.</string>
+    <string name="workspace_error_schema">This workspace was created by a newer version of NX Code.</string>
+    <string name="workspace_error_other_workspace">This folder belongs to a different workspace.</string>
+    <string name="workspace_error_unmarked_folder">This folder has no NX Code workspace metadata. Confirm before attaching it.</string>
+    <string name="workspace_error_not_found">Workspace record not found.</string>
+    <string name="workspace_error_unknown">Something went wrong. Please try again.</string>
+
+    <!-- Workspace registry: recovery -->
+    <string name="recovery_dialog_title">%1$s — %2$s</string>
+    <string name="recovery_missing_message">This project’s folder can’t be found at its last known location. The workspace record is kept, and your files may have been moved or deleted outside NX Code.\n\nLocate the folder to reconnect it, or remove the record. Removing the record never deletes files.</string>
+    <string name="recovery_recoverable_message">NX Code no longer has permission to access this project’s folder. Your files are still on the device.\n\nLocate the folder and confirm access to reconnect it, or remove the record.</string>
+    <string name="recovery_offline_message">This workspace is marked offline. Its folder may be on a storage provider that is currently unreachable.\n\nRetry verification, or locate the folder to reconnect it. Nothing is deleted by either action.</string>
+    <string name="recovery_storage_unavailable_message">The storage provider for this project’s folder is currently unavailable. Your files are not changed.\n\nRetry verification, or locate the folder to reconnect it.</string>
+    <string name="recovery_invalid_message">The workspace metadata in this folder is damaged or belongs to another project. Nothing was changed automatically.\n\nRepair the metadata (a backup is kept first) or choose the correct folder.</string>
+    <string name="recovery_unverified_message">NX Code couldn’t verify this project’s folder. This can be temporary, such as a storage provider that is currently unavailable.\n\nRetry verification, or locate the folder again.</string>
+    <string name="recovery_generic_message">This project isn’t ready to open. Reconnect its folder or retry verification. Your files are not changed by these actions.</string>
+    <string name="recovery_short_missing">Folder not found. Use Locate Folder to reconnect.</string>
+    <string name="recovery_short_recoverable">Storage access lost. Use Locate Folder to restore it.</string>
+    <string name="recovery_short_offline">Workspace offline. Retry verification or reconnect its folder.</string>
+    <string name="recovery_short_storage_unavailable">Storage unavailable. Retry verification or reconnect the folder.</string>
+    <string name="recovery_short_needs_attention">Needs attention. Verify or reconnect this workspace.</string>
+    <string name="recovery_short_invalid">Metadata invalid. Use Repair metadata or choose the correct folder.</string>
+    <string name="recovery_short_unverified">Verification failed. Use Retry verification.</string>
+    <string name="recovery_retry_action">Retry verification</string>
+    <string name="recovery_repair_title">Repair workspace metadata?</string>
+    <string name="recovery_repair_message">NX Code will save a backup of the damaged metadata, then rewrite .nxworkspace.json for “%1$s” using this project’s saved details. Your project files are not deleted.</string>
+    <string name="recovery_repair_action">Repair</string>
+    <string name="unmarked_folder_title">Folder has no workspace metadata</string>
+    <string name="unmarked_folder_message">“%1$s” will be attached to the workspace “%2$s”. Existing files in this folder will not be deleted or changed.</string>
+    <string name="unmarked_folder_action">Attach folder</string>
+
+    <!-- Workspace registry: results -->
+    <string name="toast_workspace_created">Workspace created.</string>
+    <string name="toast_workspace_imported">Workspace opened.</string>
+    <string name="toast_workspace_reconnected">Workspace folder restored.</string>
+    <string name="toast_workspace_repaired">Workspace metadata repaired.</string>
+    <string name="toast_workspace_verified">Workspace verified.</string>
+    <string name="toast_workspace_still_missing">Folder is still missing.</string>
+    <string name="toast_workspace_access_needed">Storage access is still unavailable.</string>
+    <string name="toast_workspace_metadata_invalid">Workspace metadata is still invalid.</string>
+    <string name="toast_workspace_unverified">Workspace could not be verified right now.</string>
+    <string name="toast_folder_selection_cancelled">No folder selected. The workspace was not changed.</string>
+    <string name="home_new_project">New Project</string>
+    <string name="home_open_existing">Open Existing</string>
+    <!-- The two project actions moved behind the add button, so the sheet that holds them needs
+         its own title and each row needs a line that says what it actually does. -->
+    <string name="home_add_action_cd">Add or open a project</string>
+    <string name="home_actions_title">Start a project</string>
+    <string name="home_actions_dismiss_cd">Close project actions</string>
+    <string name="home_new_project_hint">Create a project inside your NX Code folder</string>
+    <string name="home_open_existing_hint">Add a folder that already exists on this device</string>
+    <string name="home_continue_label">CONTINUE WORKING</string>
+    <string name="home_continue_action">Continue</string>
+    <string name="home_continue_detail">%1$s · Opened %2$s</string>
+    <string name="home_continue_cd">Continue working on %1$s</string>
+    <string name="home_project_count_cd">Total projects: %1$d</string>
+    <string name="home_showing_count">Showing %1$d of %2$d</string>
+</resources>

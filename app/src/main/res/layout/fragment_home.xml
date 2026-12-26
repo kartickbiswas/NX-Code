@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  The two project actions used to be a pair of full-width buttons welded to the bottom of the
+  screen: they cost the list a row of height, and "Open Existing" is not something most projects
+  need twice a day. They now live behind one floating action button that raises a sheet, so the
+  list owns the whole height and the actions are still one tap away.
+
+  A CoordinatorLayout is required, not chosen: the bottom sheet slides because its behaviour is
+  resolved by a CoordinatorLayout parent, and the same parent lets the sheet draw over the list
+  without a second window that the app would have to keep in step with the back stack.
+-->
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.nexbytex.nxcode.ui.home.HomeFragment">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/home_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingStart="@dimen/nx_spacing_lg"
+        android:paddingTop="@dimen/nx_spacing_md"
+        android:paddingEnd="@dimen/nx_spacing_lg"
+        android:paddingBottom="@dimen/nx_home_fab_clearance"
+        tools:listitem="@layout/item_workspace" />
+
+    <!-- Press feedback for the sheet: the dim is a sibling that fades in with it, so a tap
+         anywhere above the sheet closes it the same way the back gesture does. -->
+    <View
+        android:id="@+id/home_actions_scrim"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/nx_scrim"
+        android:clickable="true"
+        android:contentDescription="@string/home_actions_dismiss_cd"
+        android:focusable="true"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/home_project_actions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_bottom_sheet"
+        android:elevation="@dimen/nx_sheet_elevation"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/nx_spacing_sm"
+        android:paddingBottom="@dimen/nx_spacing_sm"
+        app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+
+        <TextView
+            android:id="@+id/home_actions_title"
+            style="@style/TextAppearance.NXCode.SectionHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="@dimen/nx_padding_panel"
+            android:paddingEnd="@dimen/nx_padding_panel"
+            android:text="@string/home_actions_title"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+
+        <!-- Rows are the same component the settings screens use, so an action here looks and
+             measures exactly like an action anywhere else in the app. -->
+        <com.nexbytex.nxcode.ui.settings.SettingsRowView
+            android:id="@+id/home_new_project"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="@dimen/nx_padding_panel"
+            android:paddingEnd="@dimen/nx_spacing_sm"
+            app:rowIcon="@drawable/ic_add"
+            app:rowSubtitle="@string/home_new_project_hint"
+            app:rowTitle="@string/home_new_project" />
+
+        <com.nexbytex.nxcode.ui.settings.SettingsRowView
+            android:id="@+id/home_open_existing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="@dimen/nx_padding_panel"
+            android:paddingEnd="@dimen/nx_spacing_sm"
+            app:rowIcon="@drawable/ic_folder"
+            app:rowSubtitle="@string/home_open_existing_hint"
+            app:rowTitle="@string/home_open_existing" />
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/home_add_action"
+        style="@style/Widget.NXCode.FloatingActionButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="@dimen/nx_spacing_md"
+        android:contentDescription="@string/home_add_action_cd"
+        android:src="@drawable/ic_add" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

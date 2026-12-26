@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="top"
+    android:minHeight="@dimen/nx_touch_target_min"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/nx_spacing_xxs"
+    android:paddingTop="@dimen/nx_spacing_xs"
+    android:paddingEnd="@dimen/nx_spacing_xxs"
+    android:paddingBottom="@dimen/nx_spacing_xs">
+
+    <TextView
+        android:id="@+id/agent_step_glyph"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="@dimen/ai_step_indicator_width"
+        android:minHeight="@dimen/ai_step_indicator_width"
+        android:background="@drawable/bg_segment_track"
+        android:padding="@dimen/nx_spacing_xxs"
+        android:gravity="center"
+        android:text="@string/ai_step_pending"
+        android:textColor="@color/nx_on_surface_secondary"
+        android:textSize="14sp" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/nx_spacing_xxs"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/agent_step_title"
+            style="@style/TextAppearance.NXCode.Label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:textColor="@color/nx_on_surface"
+            tools:text="Inspecting project" />
+
+        <TextView
+            android:id="@+id/agent_step_detail"
+            style="@style/TextAppearance.NXCode.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/nx_spacing_xxs"
+            android:lineSpacingExtra="2dp"
+            android:textColor="@color/nx_on_surface_secondary"
+            android:visibility="gone"
+            tools:text="3 files found"
+            tools:visibility="visible" />
+    </LinearLayout>
+</LinearLayout>

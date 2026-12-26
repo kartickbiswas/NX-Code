@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.nexbytex.nxcode.ui.explore.ExploreFragment">
+
+    <include layout="@layout/include_screen_toolbar" />
+
+    <TextView
+        android:id="@+id/explore_subtitle"
+        style="@style/TextAppearance.NXCode.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/nx_spacing_md"
+        android:layout_marginTop="@dimen/nx_spacing_sm"
+        android:layout_marginEnd="@dimen/nx_spacing_md"
+        android:text="@string/explore_subtitle"
+        android:textColor="?attr/colorOnSurfaceVariant" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/explore_search_field"
+        style="@style/Widget.NXCode.TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/nx_spacing_md"
+        android:layout_marginTop="@dimen/nx_spacing_sm"
+        android:layout_marginEnd="@dimen/nx_spacing_md"
+        android:minHeight="@dimen/nx_search_height"
+        app:endIconMode="clear_text"
+        app:startIconDrawable="@drawable/ic_search">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/explore_search_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/explore_search_hint"
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:maxLines="1"
+            android:singleLine="true" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/nx_spacing_xs"
+        android:clipToPadding="false"
+        android:fillViewport="false"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/explore_categories"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/nx_spacing_md"
+            android:paddingEnd="@dimen/nx_spacing_md">
+
+            <TextView
+                android:id="@+id/explore_category_all"
+                style="@style/Widget.NXCode.StoreChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xs"
+                android:text="@string/explore_category_all" />
+
+            <TextView
+                android:id="@+id/explore_category_plugins"
+                style="@style/Widget.NXCode.StoreChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xs"
+                android:text="@string/explore_category_plugins" />
+
+            <TextView
+                android:id="@+id/explore_category_websites"
+                style="@style/Widget.NXCode.StoreChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xs"
+                android:text="@string/explore_category_websites" />
+
+            <TextView
+                android:id="@+id/explore_category_apps"
+                style="@style/Widget.NXCode.StoreChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/nx_spacing_xs"
+                android:text="@string/explore_category_apps" />
+
+            <TextView
+                android:id="@+id/explore_category_resources"
+                style="@style/Widget.NXCode.StoreChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/explore_category_resources" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/explore_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingStart="@dimen/nx_spacing_md"
+            android:paddingTop="@dimen/nx_spacing_xs"
+            android:paddingEnd="@dimen/nx_spacing_md"
+            android:paddingBottom="@dimen/nx_spacing_md"
+            tools:listitem="@layout/item_explore_card" />
+
+        <LinearLayout
+            android:id="@+id/explore_loading"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <ProgressBar
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:indeterminate="true" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_sm"
+                android:text="@string/explore_loading"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/explore_error"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/nx_spacing_lg"
+            android:visibility="gone">
+
+            <TextView
+                style="@style/TextAppearance.NXCode.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/explore_error_title"
+                android:textColor="?attr/colorOnSurface" />
+
+            <TextView
+                style="@style/TextAppearance.NXCode.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_xs"
+                android:gravity="center"
+                android:text="@string/explore_error_message"
+                android:textColor="?attr/colorOnSurfaceVariant" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/explore_retry"
+                style="@style/Widget.NXCode.Button.Outlined"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/nx_spacing_md"
+                android:text="@string/explore_retry" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

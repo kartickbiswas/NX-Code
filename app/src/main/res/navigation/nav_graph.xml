@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/storageSetupFragment">
+
+    <fragment
+        android:id="@+id/storageSetupFragment"
+        android:name="com.nexbytex.nxcode.ui.setup.StorageSetupFragment"
+        android:label="@string/screen_storage_setup" />
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.nexbytex.nxcode.ui.home.HomeFragment"
+        android:label="@string/screen_home" />
+
+    <fragment
+        android:id="@+id/projectsFragment"
+        android:name="com.nexbytex.nxcode.ui.projects.ProjectsFragment"
+        android:label="@string/home_projects_label" />
+
+    <!-- Top-level Store. The Settings row keeps pluginsSettingsFragment so installed
+         plugin management stays a separate destination with a back stack to Settings. -->
+    <fragment
+        android:id="@+id/pluginsFragment"
+        android:name="com.nexbytex.nxcode.ui.explore.ExploreFragment"
+        android:label="@string/explore_title" />
+
+    <fragment
+        android:id="@+id/createProjectFragment"
+        android:name="com.nexbytex.nxcode.ui.create.CreateProjectFragment"
+        android:label="@string/screen_create_project">
+
+        <argument
+            android:name="presetProjectType"
+            android:defaultValue=""
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/openExistingProjectFragment"
+        android:name="com.nexbytex.nxcode.ui.open.OpenExistingProjectFragment"
+        android:label="@string/screen_open_existing_project" />
+
+    <fragment
+        android:id="@+id/ideWorkspaceFragment"
+        android:name="com.nexbytex.nxcode.ui.ide.IdeWorkspaceFragment"
+        android:label="@string/screen_ide_workspace">
+
+        <argument
+            android:name="workspaceId"
+            android:defaultValue="#002"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/explorerFragment"
+        android:name="com.nexbytex.nxcode.ui.explorer.ExplorerFragment"
+        android:label="@string/screen_explorer" />
+
+    <fragment
+        android:id="@+id/codeEditorFragment"
+        android:name="com.nexbytex.nxcode.ui.editor.CodeEditorFragment"
+        android:label="@string/screen_code_editor" />
+
+    <fragment
+        android:id="@+id/terminalFragment"
+        android:name="com.nexbytex.nxcode.ui.terminal.TerminalFragment"
+        android:label="@string/screen_terminal" />
+
+    <fragment
+        android:id="@+id/previewFragment"
+        android:name="com.nexbytex.nxcode.ui.preview.PreviewFragment"
+        android:label="@string/screen_preview" />
+
+    <fragment
+        android:id="@+id/aiAssistantFragment"
+        android:name="com.nexbytex.nxcode.ui.ai.AiAssistantFragment"
+        android:label="@string/screen_ai_assistant" />
+
+    <fragment
+        android:id="@+id/aiAgentFragment"
+        android:name="com.nexbytex.nxcode.ui.ai.AiAgentFragment"
+        android:label="@string/screen_ai_agent" />
+
+    <fragment
+        android:id="@+id/aiPermissionsFragment"
+        android:name="com.nexbytex.nxcode.ui.ai.AiPermissionsFragment"
+        android:label="@string/screen_ai_permissions" />
+
+    <fragment
+        android:id="@+id/projectSettingsFragment"
+        android:name="com.nexbytex.nxcode.ui.settings.ProjectSettingsFragment"
+        android:label="@string/screen_project_settings">
+
+        <argument
+            android:name="workspaceId"
+            android:defaultValue="#002"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/globalSettingsFragment"
+        android:name="com.nexbytex.nxcode.ui.settings.GlobalSettingsFragment"
+        android:label="@string/settings_title" />
+
+    <fragment
+        android:id="@+id/appearanceSettingsFragment"
+        android:name="com.nexbytex.nxcode.ui.settings.AppearanceSettingsFragment"
+        android:label="@string/screen_appearance" />
+
+    <fragment
+        android:id="@+id/languageSettingsFragment"
+        android:name="com.nexbytex.nxcode.ui.settings.LanguageSettingsFragment"
+        android:label="@string/screen_language_settings" />
+
+    <fragment
+        android:id="@+id/notificationsSettingsFragment"
+        android:name="com.nexbytex.nxcode.ui.settings.NotificationsSettingsFragment"
+        android:label="@string/screen_notifications_settings" />
+
+    <fragment
+        android:id="@+id/editorSettingsFragment"
+        android:name="com.nexbytex.nxcode.ui.settings.EditorSettingsFragment"
+        android:label="@string/screen_editor_settings" />
+
+    <fragment
+        android:id="@+id/aiSettingsFragment"
+        android:name="com.nexbytex.nxcode.ui.settings.AiAssistantSettingsFragment"
+        android:label="@string/screen_ai_settings" />
+
+    <fragment
+        android:id="@+id/projectsSettingsFragment"
+        android:name="com.nexbytex.nxcode.ui.settings.ProjectsSettingsFragment"
+        android:label="@string/screen_projects_settings" />
+
+    <fragment
+        android:id="@+id/storageSettingsFragment"
+        android:name="com.nexbytex.nxcode.ui.settings.StorageSettingsFragment"
+        android:label="@string/screen_storage_settings" />
+
+    <fragment
+        android:id="@+id/pluginsSettingsFragment"
+        android:name="com.nexbytex.nxcode.ui.settings.PluginsSettingsFragment"
+        android:label="@string/screen_plugins_settings">
+
+        <argument
+            android:name="autoInstallPackage"
+            android:defaultValue="false"
+            app:argType="boolean" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/pluginDetailsFragment"
+        android:name="com.nexbytex.nxcode.ui.settings.PluginDetailsFragment"
+        android:label="@string/screen_plugin_details">
+
+        <argument
+            android:name="pluginId"
+            android:defaultValue=""
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/terminalSettingsFragment"
+        android:name="com.nexbytex.nxcode.ui.settings.TerminalSettingsFragment"
+        android:label="@string/screen_terminal_settings" />
+
+    <fragment
+        android:id="@+id/aboutSettingsFragment"
+        android:name="com.nexbytex.nxcode.ui.settings.AboutSettingsFragment"
+        android:label="@string/screen_about" />
+
+    <fragment
+        android:id="@+id/licensesFragment"
+        android:name="com.nexbytex.nxcode.ui.settings.LicensesFragment"
+        android:label="@string/screen_licenses" />
+
+    <fragment
+        android:id="@+id/whatsNewFragment"
+        android:name="com.nexbytex.nxcode.ui.settings.WhatsNewFragment"
+        android:label="@string/screen_whats_new" />
+
+    <fragment
+        android:id="@+id/emptyStateFragment"
+        android:name="com.nexbytex.nxcode.ui.states.EmptyStateFragment"
+        android:label="@string/screen_empty_state" />
+
+    <fragment
+        android:id="@+id/errorStateFragment"
+        android:name="com.nexbytex.nxcode.ui.states.ErrorStateFragment"
+        android:label="@string/screen_error_state" />
+
+    <fragment
+        android:id="@+id/loadingStateFragment"
+        android:name="com.nexbytex.nxcode.ui.states.LoadingStateFragment"
+        android:label="@string/screen_loading_state" />
+
+</navigation>

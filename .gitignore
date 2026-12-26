@@ -1,0 +1,63 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android / Gradle build products
+*.apk
+*.aab
+*.ap_
+*.dex
+*.hprof
+mapping/
+release/
+outputs/
+captures/
+
+# Local development artifacts
+*.log
+*.tmp
+*.swp
+*.swo
+/SESSION_HANDOFF.md
+/handoff/
+*.orig
+*.rej
+
+# Local AI and prompt scratch files
+/.ai/
+/ai/
+/.prompts/
+/prompts/
+*.prompt
+*.prompt.md
+
+# Local OpenCode runtime data
+/.opencode/cache/
+/.opencode/logs/
+/.opencode/sessions/
+/.opencode/tmp/
+
+# Signing and secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+google-services.json
+!app/google-services.json.example
+secrets/
+.env
+.env.*
+!.env.example

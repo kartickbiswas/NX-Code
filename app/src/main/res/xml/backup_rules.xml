@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Android auto-backup policy for API 26-30 (fullBackupContent).
+   The API 31+ equivalent lives in data_extraction_rules.xml; keep them in sync.
+
+   Policy: back up settings files only. The workspace registry is excluded because
+   it contains SAF roots and configuration that are local to the user's storage
+   setup. Project content is covered by NX Code's explicit, user-initiated backup
+   flow rather than Android's automatic device backup.
+
+   Secrets never leave the device: API keys (Keystore-encrypted), agent tool
+   grants (deny-by-default approvals) and plugin install metadata are excluded.
+-->
+<full-backup-content>
+    <include domain="sharedpref" path="." />
+
+    <exclude domain="sharedpref" path="nx_ai_credentials.xml" />
+    <exclude domain="sharedpref" path="nx_ai_permissions.xml" />
+    <exclude domain="sharedpref" path="nx_local_model_prefs.xml" />
+    <exclude domain="sharedpref" path="nx_plugin_prefs.xml" />
+</full-backup-content>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Screen toolbar band. Full-bleed, so no corner radius: the depth comes from the gradient,
+  the light that spills into its upper edge, and the darker hairline on its lower edge,
+  which separates the bar from the content without a hard opaque divider.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="@color/nx_glass_surface_bottom"
+                android:startColor="@color/nx_glass_surface_top"
+                android:type="linear" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:centerColor="@android:color/transparent"
+                android:centerY="0.45"
+                android:endColor="@android:color/transparent"
+                android:startColor="@color/nx_glass_inner_light"
+                android:type="linear" />
+        </shape>
+    </item>
+    <item
+        android:height="@dimen/nx_glass_hairline"
+        android:gravity="bottom">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/nx_glass_border" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  Dark theme: the tile is a chip of light, so its glyph is ink, not the accent. This is what
+  stops a settings row reading as a neon symbol floating on a dark box.
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/nx_on_accent" />
+</selector>
