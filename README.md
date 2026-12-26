@@ -9,7 +9,6 @@
   [![Java](https://img.shields.io/badge/Language-Java%2017-ED8B00?logo=openjdk&logoColor=white)](https://www.java.com/)
   [![API](https://img.shields.io/badge/API-26%2B-2F80ED)](https://developer.android.com/studio/releases/platforms)
   [![License](https://img.shields.io/badge/License-Apache%202.0-667085)](LICENSE.md)
-  [![CI](https://github.com/kartickbiswas/NX-Code/actions/workflows/ci.yml/badge.svg)](https://github.com/kartickbiswas/NX-Code/actions/workflows/ci.yml)
   [![GitHub](https://img.shields.io/github/stars/kartickbiswas/NX-Code?style=social)](https://github.com/kartickbiswas/NX-Code)
 
   Project management, file editing, terminal access, preview, plugins, and AI-assisted workflows in a mobile-first IDE.
@@ -105,7 +104,7 @@ Run the `app` configuration on an API 26+ emulator or physical device.
 ./gradlew assembleDebug
 ```
 
-Android CI executes the unit tests, lint checks, and debug assembly through [.github/workflows/ci.yml](.github/workflows/ci.yml).
+The repository includes a [.github/workflows/ci.yml](.github/workflows/ci.yml) workflow for unit tests, Android lint, and debug assembly.
 
 ## Project Structure
 
