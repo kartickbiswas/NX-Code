@@ -13,7 +13,9 @@
 
   Project management, file editing, terminal access, preview, plugins, and AI-assisted workflows in a mobile-first IDE.
 
-  [Documentation](docs/README.md) · [Architecture](docs/architecture/overview.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+  [![CI](https://github.com/kartickbiswas/NX-Code/actions/workflows/ci.yml/badge.svg)](https://github.com/kartickbiswas/NX-Code/actions/workflows/ci.yml)
+
+  [Features](#core-features) · [Quick Start](#quick-start) · [Documentation](docs/README.md) · [Architecture](#architecture) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 </div>
 
 ---
@@ -124,12 +126,14 @@ gradle/                   Dependency catalog and wrapper configuration
 
 ## Architecture
 
-```text
-Activity
-  └── Fragment
-      └── ViewModel
-          └── Repository
-              └── Data Source / Room / SAF Storage
+```mermaid
+flowchart TD
+    A[Activity] --> B[Fragment]
+    B --> C[ViewModel]
+    C --> D[Repository]
+    D --> E[Data source]
+    E --> F[Room database]
+    E --> G[Storage Access Framework]
 ```
 
 Core components remain independent from the plugin platform. Plugins interact through versioned APIs and `PluginContext`, with explicit lifecycle and permission boundaries.
