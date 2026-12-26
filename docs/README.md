@@ -2,6 +2,9 @@
 
 Welcome to the NX Code developer documentation.
 
+The source is hosted at
+[github.com/kartickbiswas/NX-Code](https://github.com/kartickbiswas/NX-Code).
+
 ## System Architecture
 
 - [Architecture overview](architecture/overview.md)

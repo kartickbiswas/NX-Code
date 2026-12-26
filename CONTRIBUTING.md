@@ -5,9 +5,16 @@ Thank you for contributing to NX Code.
 ## Before You Start
 
 - Read [AGENTS.md](AGENTS.md) for project-specific architecture rules.
-- Check the existing issue backlog and recent changes.
+- Review [open issues](https://github.com/kartickbiswas/NX-Code/issues) and [pull requests](https://github.com/kartickbiswas/NX-Code/pulls).
 - Keep pull requests focused and scoped to one concern.
 - Do not commit machine-specific paths, credentials, signing keys, or build outputs.
+
+## Getting the Source
+
+```bash
+git clone https://github.com/kartickbiswas/NX-Code.git
+cd NX-Code
+```
 
 ## Development Setup
 

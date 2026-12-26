@@ -4,6 +4,10 @@
 
 Do not report a suspected vulnerability through a public issue.
 
+Use GitHub's private vulnerability reporting at:
+
+<https://github.com/kartickbiswas/NX-Code/security/advisories/new>
+
 Please report vulnerabilities privately to the repository maintainers with:
 
 - Affected component and version

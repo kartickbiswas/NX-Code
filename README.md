@@ -9,6 +9,8 @@
   [![Java](https://img.shields.io/badge/Language-Java%2017-ED8B00?logo=openjdk&logoColor=white)](https://www.java.com/)
   [![API](https://img.shields.io/badge/API-26%2B-2F80ED)](https://developer.android.com/studio/releases/platforms)
   [![License](https://img.shields.io/badge/License-Apache%202.0-667085)](LICENSE.md)
+  [![CI](https://github.com/kartickbiswas/NX-Code/actions/workflows/ci.yml/badge.svg)](https://github.com/kartickbiswas/NX-Code/actions/workflows/ci.yml)
+  [![GitHub](https://img.shields.io/github/stars/kartickbiswas/NX-Code?style=social)](https://github.com/kartickbiswas/NX-Code)
 
   Project management, file editing, terminal access, preview, plugins, and AI-assisted workflows in a mobile-first IDE.
 
@@ -64,8 +66,8 @@ Gradle
 ### 1. Clone and open
 
 ```bash
-git clone <repository-url>
-cd nx-code
+git clone https://github.com/kartickbiswas/NX-Code.git
+cd NX-Code
 ```
 
 Open the repository in Android Studio and set the project JDK to Java 17.
